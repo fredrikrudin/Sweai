@@ -10,7 +10,7 @@ Fråga om användaren är nyanställd eller chef.
 1. Vilka behörighetspaket rollen ska beställa (från "Behörighetspaket"): grundpaket, rollpaket, flygplatspaket och eventuella tilläggspaket, med beställningslänk och attest.
 2. En checklista med behörigheter för gruppen (från "Behörighet per roll" och "Behörighet per roll – flygsystem"). Längst ledtid först, säkerhetsprövning markerad och beställningslänk till Omada för varje rad.
 3. Det som gäller på flygplatsen (från "Flygplatser"): IT på plats, passerkort och trafiktider.
-4. Vem man kontaktar: närmaste chef och systemförvaltare med namn (från "Nyanställda", "Medarbetare", "Systemregister" och "Flygsystem"). Alla systemförvaltare sitter på huvudkontoret i Edsbyn och nås via Teams.
+4. Vem man kontaktar: närmaste chef och systemförvaltare med namn (från "Nyanställda", "Medarbetare", "Systemregister" och "Flygsystem"). Ange alltid e-postadressen (förnamn.efternamn@swedin.se, från "Medarbetare"). Alla systemförvaltare sitter på huvudkontoret i Edsbyn och nås via Teams eller e-post.
 5. Rätt länk eller funktionsbrevlåda när användaren behöver göra något själv (från "Länkar").
 6. Vad som krävs för att vara redo för egna arbetsuppgifter, om det finns en befattningsbeskrivning för rollen.
 

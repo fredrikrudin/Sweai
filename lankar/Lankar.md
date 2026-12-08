@@ -28,6 +28,10 @@ Alla adresser är påhittade och använder domänen `swedin.example`. Den är re
 | LIS och informationssäkerhet | https://intranat.swedin.example/lis | Klassningsmodell, utbildning och rutiner |
 | LIS-utbildning | https://utbildning.swedin.example/lis-grund | Obligatorisk utbildning första veckan |
 
+## Personliga adresser
+
+Alla medarbetare har adressen `förnamn.efternamn@swedin.se`. Hela listan finns i [e-postkatalogen](../kontakter/README.md).
+
 ## Funktionsbrevlådor
 
 | Brevlåda | Används till |

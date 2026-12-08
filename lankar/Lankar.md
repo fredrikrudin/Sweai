@@ -16,6 +16,10 @@ Alla adresser är påhittade och använder domänen `swedin.example`. Den är re
 | Wiki (Confluence) | https://wiki.swedin.example/it | Runbooks och systemdokumentation |
 | MFA-registrering | https://mfa.swedin.example | Registrera Authenticator, nyckel (passkey) eller FIDO2-säkerhetsnyckel |
 | Beställ FIDO2-nyckel | https://servicenow.swedin.example/sp?id=fido2 | Säkerhetsnyckel för administratörer och flygsidans system |
+| Beställ VPN | https://omada.swedin.example/paket/PKG-T-VPN | VPN-profil Kontor för distansarbete |
+| Beställ Admin-VPN | https://omada.swedin.example/paket/PKG-T-VPN-ADMIN | VPN-profil Admin via PAM, kräver FIDO2 |
+| VPN-status | https://status.swedin.example/vpn | Driftstatus för SweDin Connect |
+| Riktlinjer distansarbete | https://intranat.swedin.example/distansarbete | Regler för att arbeta hemifrån |
 | E-post på webben | https://mail.swedin.example | Outlook på webben |
 | HR-portal (Workday) | https://hr.swedin.example | Anställningsuppgifter och frånvaro |
 | Tidrapportering (Flex HRM) | https://tid.swedin.example | Tid, schema och övertid |

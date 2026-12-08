@@ -185,5 +185,8 @@ PKG-T-CHEF;Tillägg chef;SYS009;Behörighetshantering (IGA);Attestant;0;Nej
 PKG-T-CHEF;Tillägg chef;SYS044;HR-system;Chef;0;Nej
 PKG-T-CHEF;Tillägg chef;SYS045;Tidrapportering;Attestant;0;Nej
 PKG-T-CHEF;Tillägg chef;SYS046;E-handel och inköp;Attestant;2;Nej
+PKG-T-VPN;Tillägg distansarbete (VPN);INF-VPN;Fjärråtkomst (VPN, SweDin Connect);Profil Kontor;1;Nej
+PKG-T-VPN-ADMIN;Tillägg distansarbete för administratörer (VPN);INF-VPN;Fjärråtkomst (VPN, SweDin Connect);Profil Admin;3;Nej
+PKG-T-VPN-ADMIN;Tillägg distansarbete för administratörer (VPN);SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Nej
 PKG-T-KRIS;Tillägg krisledning;FLY023;Krisledning och beredskap;Krisledningsgrupp;15;Ja
 PKG-T-KRIS;Tillägg krisledning;FLY022;Radiokommunikation (Rakel-gränssnitt);Användare;20;Ja

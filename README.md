@@ -21,7 +21,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | Fil | Vad den innehåller |
 | --- | --- |
 | `01_TANK_Canvas_007.docx` | TÄNK-canvasen ifylld för 007, med T, Ä, N och K samt kontrollpunkterna |
-| `02_Organisation_och_system.xlsx` | Hela datamängden på fem flikar: Medarbetare (150 fiktiva personer), Systemregister (59 system med klassning enligt LIS), Behörighet per roll, Flygbolag och Flygplatser |
+| `02_Organisation_och_system.xlsx` | Hela datamängden på fem flikar: Medarbetare (150 fiktiva personer, med distansarbete och VPN-profil), Systemregister (59 system med klassning enligt LIS), Behörighet per roll, Flygbolag och Flygplatser |
 | `03_Systemdokumentation.docx` | Dokumentation enligt ISO/IEC 27001:2022 med klassning enligt LIS (K/R/T 0–3, enligt MSB:s metodstöd) för fem centrala system |
 | `04_Befattningsbeskrivning_Servicedesktekniker.docx` | Roll- och befattningsbeskrivning, behörigheter och vägen till startbanan |
 | `05_Cheatsheet_007_Copilot_Studio.docx` | Så bygger ni 007: fält, kunskapskällor, startfrågor, testpromptar och tips |
@@ -31,6 +31,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `nyanstallda/` | 60 påhittade nyanställda med roll, chef, placering, startdatum, paket att beställa och status. Används av 007 för att slå upp nyanställda och chefernas listor |
 | `externa_appar/` | 15 påhittade externa applikationer, till exempel leverantörs-, flygbolags- och myndighetsportaler, som alltid kräver MFA |
 | `mfa/` | Fiktiv rutin för MFA-onboarding: tillfällig kod dag 1, Authenticator, nyckel (passkey), FIDO2 och vad man gör vid förlorad telefon |
+| `vpn/` | Fiktiv rutin för distansarbete: vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, beställning, första anslutningen och felsökning |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
@@ -38,7 +39,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla tretton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla fjorton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 

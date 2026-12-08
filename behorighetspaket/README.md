@@ -7,7 +7,7 @@ Varje nyanställd på IT får fyra slags paket:
 1. **Grundpaket:** Tilldelas automatiskt vid anställning.
 2. **Rollpaket:** Ett per grupp, med standardbehörigheterna för rollen.
 3. **Flygplatspaket:** Ett per flygplats, med passerkort, körtillstånd och lokal flyginformation.
-4. **Tilläggspaket:** Beställs vid behov, till exempel adminkonto, jour, flygsidan eller chef.
+4. **Tilläggspaket:** Beställs vid behov, till exempel adminkonto, jour, distansarbete (VPN), flygsidan eller chef.
 
 Attesten beror på innehållet:
 
@@ -56,6 +56,8 @@ Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `R
 | PKG-T-CAB | Tillägg CAB-medlem | Tilläggspaket | Utsedda CAB-representanter | 2 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-CAB) |
 | PKG-T-AI | Tillägg AI och Copilot | Tilläggspaket | Medarbetare som arbetar med AI | 2 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-AI) |
 | PKG-T-CHEF | Tillägg chef | Tilläggspaket | Grupp- och enhetschefer | 4 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-CHEF) |
+| PKG-T-VPN | Tillägg distansarbete (VPN) | Tilläggspaket | Medarbetare som arbetar hemifrån | 1 | Chef | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-VPN) |
+| PKG-T-VPN-ADMIN | Tillägg distansarbete för administratörer (VPN) | Tilläggspaket | Administratörer som arbetar hemifrån | 2 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-VPN-ADMIN) |
 | PKG-T-KRIS | Tillägg krisledning | Tilläggspaket | Utsedda i krisledningsgruppen | 2 | Chef, systemägare och säkerhetschef | Ja | 20 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-KRIS) |
 
 ## Vilka paket varje roll får
@@ -86,6 +88,8 @@ Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `R
 | Arkitektur | PKG-GRUND-IT | PKG-R-ARK | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | – |
 | Styrning och leverantörer | PKG-GRUND-IT | PKG-R-GOV | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | – |
 | Alla chefer | PKG-GRUND-IT | Gruppens rollpaket | Efter placering | PKG-T-CHEF |
+
+Medarbetare som arbetar hemifrån får också PKG-T-VPN, och administratörer PKG-T-VPN-ADMIN. Se [VPN-instruktionen](../vpn/VPN_instruktion.md).
 
 ## Innehåll per paket
 
@@ -505,6 +509,23 @@ Attesträtt för behörigheter, tid, inköp och HR. Attest: Chef.
 | SYS044 | HR-system | Chef | 0 | Nej |
 | SYS045 | Tidrapportering | Attestant | 0 | Nej |
 | SYS046 | E-handel och inköp | Attestant | 2 | Nej |
+
+### PKG-T-VPN – Tillägg distansarbete (VPN)
+
+VPN-profil Kontor för interna system hemifrån; klienten installeras automatiskt via Intune. Attest: Chef.
+
+| System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
+| --- | --- | --- | --- | --- |
+| INF-VPN | Fjärråtkomst (VPN, SweDin Connect) | Profil Kontor | 1 | Nej |
+
+### PKG-T-VPN-ADMIN – Tillägg distansarbete för administratörer (VPN)
+
+VPN-profil Admin med FIDO2-nyckel och hopp via PAM; kräver PKG-T-VPN och PKG-T-ADMIN. Attest: Chef, systemägare och säkerhetschef.
+
+| System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
+| --- | --- | --- | --- | --- |
+| INF-VPN | Fjärråtkomst (VPN, SweDin Connect) | Profil Admin | 3 | Nej |
+| SYS010 | Privilegierade konton (PAM) | Användare av adminkonto | 5 | Nej |
 
 ### PKG-T-KRIS – Tillägg krisledning
 

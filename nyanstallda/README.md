@@ -11,7 +11,7 @@ Läget den 8 december 2026:
 
 "Beställ senast" räknas som startdatum minus paketens längsta ledtid i arbetsdagar, plus två dagar för attest.
 
-Den här listan innehåller namn och ska **inte** laddas upp som kunskapskälla till 007. Den är till för demon: visa juryn hur chefer kan se vilka beställningar som är sena.
+Listan är kopplad till 007 som kunskapskällan "Nyanställda". En nyanställd kan skriva sitt namn eller ID och få sin egen checklista, och en chef kan se vilka av sina nyanställda som har sena beställningar. Allt är fiktivt. I verklig drift skulle identitet och chef hämtas från Entra ID och HR-systemet.
 
 Samma data finns som `Nyanstallda.csv` och `Nyanstallda.xlsx`.
 

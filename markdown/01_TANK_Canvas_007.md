@@ -6,7 +6,7 @@
 
 ## T – Trigger
 
-**Vad startar agenten?** En ny medarbetare på IT öppnar 007 i Teams och väljer grupp och flygplats (Edsbyn, Öregrund eller Bohus). Agenten är kopplad till roll och flygplats, inte till person, och hämtar inga uppgifter från HR-systemet.
+**Vad startar agenten?** En ny medarbetare på IT öppnar 007 i Teams och anger namn eller ID. 007 slår upp grupp, flygplats, chef och startdatum i listan över nyanställda, som är fiktiv. En chef kan på samma sätt öppna 007 och se sina nyanställdas status. I verklig drift skulle identiteten komma från Entra ID.
 
 - [x] Vi vet exakt vad som startar agenten
 - [x] Vi vet när agenten ska aktiveras: från dag 1 och fram till startbanan
@@ -31,7 +31,7 @@ Alla systemägare och systemförvaltare sitter på huvudkontoret i Edsbyn och n�
 
 **Vilket resultat ska agenten leverera?** En checklista per roll och flygplats, sorterad så att det som har längst ledtid kommer först. Svar på frågor om system och vem man frågar, dygnet runt. Det leder till kortare tid till startbanan och färre avbrott för kollegorna.
 
-**Vad agenten inte ska göra:** dela ut behörigheter, hantera HR-frågor, spara personuppgifter eller lämna ut uppgifter om system med säkerhetsskydd.
+**Vad agenten inte ska göra:** dela ut behörigheter, hantera HR-frågor, fråga efter personnummer eller lämna ut uppgifter om system med säkerhetsskydd.
 
 - [x] Vi vet vad agenten ska leverera
 - [x] Vi vet vilket problem den löser: nyanställda väntar på behörigheter och vet inte vem de ska fråga

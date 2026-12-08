@@ -12,7 +12,7 @@ Material till TÄNK-tävlingen: "Designa AI-agenter med TÄNK-modellen".
 - det som gäller på den egna flygplatsen
 - uppgift om vem man kontaktar om ett system.
 
-Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
+En chef kan också se vilka av sina nyanställda som har sena beställningar. Agenten delar inte ut behörigheter och frågar aldrig efter personnummer.
 
 **Den viktigaste insikten (K):** 007 kan inte korta säkerhetsprövningen, som tar 15–20 dagar för flygplatssystemen. Men den kan se till att beställningen görs dag 1 i stället för vecka 2. Agenten visar dessutom själv var dokumentationen saknas.
 
@@ -28,7 +28,7 @@ Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
 | `kunskapskallor_007/` | Färdiga filer att ladda upp i Copilot Studio, plus instruktionstexten i `007_instruktioner.txt` |
 | `flygsystem/` | 30 påhittade system för flygplatsdriften med behörighetsroller, klassning enligt LIS och beställningslänkar, samt behörighet per roll. Finns som Markdown och CSV |
 | `behorighetspaket/` | 34 påhittade behörighetspaket (grund, roll, flygplats och tillägg) kopplade till system och roller, med attestregler och beställningslänkar |
-| `nyanstallda/` | 60 påhittade nyanställda med roll, chef, placering, startdatum, paket att beställa och status. Laddas inte upp till 007, eftersom listan innehåller namn |
+| `nyanstallda/` | 60 påhittade nyanställda med roll, chef, placering, startdatum, paket att beställa och status. Används av 007 för att slå upp nyanställda och chefernas listor |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
@@ -36,11 +36,10 @@ Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla nio filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla elva filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 
-Ladda **inte** upp fliken Medarbetare. Agenten behöver bara roller, inte namn.
 
 ## SweDin Airports
 

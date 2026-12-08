@@ -2,7 +2,7 @@
 
 Material till TÄNK-tävlingen: "Designa AI-agenter med TÄNK-modellen".
 
-**Allt är påhittat.** Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
+**Allt är påhittat.** Länkar och e-postadresser använder domänen `swedin.example`, som är reserverad för exempel och aldrig leder någonstans. Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
 
 ## Caset på en minut
 
@@ -26,13 +26,15 @@ Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
 | `04_Befattningsbeskrivning_Servicedesktekniker.docx` | Roll- och befattningsbeskrivning, behörigheter och vägen till startbanan |
 | `05_Cheatsheet_007_Copilot_Studio.docx` | Så bygger ni 007: fält, kunskapskällor, startfrågor, testpromptar och tips |
 | `kunskapskallor_007/` | Färdiga filer att ladda upp i Copilot Studio, plus instruktionstexten i `007_instruktioner.txt` |
+| `flygsystem/` | 30 påhittade system för flygplatsdriften med behörighetsroller, klassning enligt LIS och beställningslänkar, samt behörighet per roll. Finns som Markdown och CSV |
+| `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
 ## Bygg 007 i Copilot Studio på 10 minuter
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp de fem filerna under **Knowledge**: Behorighet_per_roll.xlsx, Systemregister.xlsx, Flygplatser.docx, 03_Systemdokumentation.docx och 04_Befattningsbeskrivning_Servicedesktekniker.docx. Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla åtta filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 
@@ -68,6 +70,6 @@ Huvudkontoret ligger i Edsbyn, och bolaget driver tre flygplatser. Alla systemä
 
 - Det finns bara en befattningsbeskrivning, för servicedesk. Därför är startbanan odefinierad för 22 av 23 grupper.
 - Rollprofiler i IGA saknas för 6 av 23 grupper.
-- Säkerhetsprövning tar 15–20 dagar för flygplatssystemen.
+- Säkerhetsprövning tar 15–20 dagar för flygplatssystemen. 9 av de 30 flygsystemen kräver den.
 - Passerkort beställs utanför IGA, och processen skiljer sig mellan flygplatserna.
 - Ärendehistoriken innehåller personuppgifter i fritext och kan inte användas som källa ännu.

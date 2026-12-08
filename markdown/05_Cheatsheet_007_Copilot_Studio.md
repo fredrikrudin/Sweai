@@ -17,15 +17,18 @@ Copilot Studio har fasta teckengränser: namnet får vara högst 30 tecken, besk
 
 ## Instruktioner
 
-Klistra in texten i filen `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**. Den är cirka 1 800 tecken och gäller alla roller på alla tre flygplatserna. 007 frågar efter roll och flygplats och kombinerar sedan källorna.
+Klistra in texten i filen `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**. Den är cirka 1 600 tecken och gäller alla roller på alla tre flygplatserna. 007 frågar efter roll och flygplats och kombinerar sedan källorna.
 
 ## Kunskapskällor
 
-Ladda upp fem källor under **Knowledge**. Ge varje källa ett tydligt namn och en beskrivning, eftersom agenten använder dem för att välja rätt dokument ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance)). Alla filer finns i mappen `kunskapskallor_007`.
+Ladda upp åtta källor under **Knowledge**. Ge varje källa ett tydligt namn och en beskrivning, eftersom agenten använder dem för att välja rätt dokument ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance)). Alla filer finns i mappen `kunskapskallor_007`.
 
 | Källa | Fil att ladda upp | Beskrivning i Copilot Studio |
 | --- | --- | --- |
 | Behörighet per roll | Behorighet_per_roll.xlsx | Vilka system och behörigheter varje IT-grupp behöver, hur de beställs och ledtid i dagar |
+| Behörighet per roll – flygsystem | Behorighet_per_roll_flygsystem.xlsx | Vilka av de 30 flygsystemen varje IT-grupp behöver, med beställningslänk och ledtid |
+| Flygsystem | Flygsystem.xlsx | 30 system för flygplatsdriften med ägare, systemförvaltare, klassning enligt LIS och beställningslänk |
+| Länkar | Lankar.docx | Portaler, funktionsbrevlådor och Teams-kanaler, till exempel Omada, ServiceNow och passerkort per flygplats |
 | Flygplatser | Flygplatser.docx | Vad som gäller på Edsbyn, Öregrund och Bohus: IT på plats, passerkort, trafiktider |
 | Systemregister | Systemregister.xlsx | Alla 59 system med ägare, systemförvaltare och klassning enligt LIS; alla sitter på huvudkontoret i Edsbyn |
 | Systemdokumentation | 03_Systemdokumentation.docx | Detaljer om fem centrala system: skyddsåtgärder, kontinuitet och kända luckor |
@@ -51,6 +54,7 @@ Två saker att tänka på när ni förbereder filerna:
 | Jag är ny | Jag börjar på IT på måndag. Hjälp mig komma igång. |
 | Min checklista | Jag är ny på Servicedesk i Bohus. Vad ska beställas först? |
 | Min flygplats | Vad behöver jag veta om att jobba i Öregrund? |
+| Var beställer jag? | Var beställer jag behörighet till avisningssystemet? |
 | Vem frågar jag? | Vem är systemförvaltare för AODB, och hur når jag hen? |
 
 ## Testpromptar

@@ -7,9 +7,10 @@ Fråga om två saker och visa dem som val:
 2. Vilken flygplats ska du arbeta på: Edsbyn, Öregrund eller Bohus?
 
 # Ge sedan
-1. En checklista med behörigheter för gruppen (från "Behörighet per roll"). Längst ledtid först, och säkerhetsprövning markerad.
+1. En checklista med behörigheter för gruppen (från "Behörighet per roll" och "Behörighet per roll – flygsystem"). Längst ledtid först, säkerhetsprövning markerad och beställningslänk till Omada för varje rad.
 2. Det som gäller på flygplatsen (från "Flygplatser"): IT på plats, passerkort och trafiktider.
-3. Vem man kontaktar om ett system: systemförvaltaren på huvudkontoret i Edsbyn, via Teams (från "Systemregister").
+3. Vem man kontaktar om ett system: systemförvaltaren på huvudkontoret i Edsbyn, via Teams (från "Systemregister" och "Flygsystem").
+5. Rätt länk eller funktionsbrevlåda när användaren behöver göra något själv (från "Länkar").
 4. Vad som krävs för att vara redo för egna arbetsuppgifter, om det finns en befattningsbeskrivning för rollen.
 
 # Regler

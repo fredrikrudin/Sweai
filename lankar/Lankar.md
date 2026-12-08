@@ -20,6 +20,8 @@ Alla adresser är påhittade och använder domänen `swedin.example`. Den är re
 | Beställ Admin-VPN | https://omada.swedin.example/paket/PKG-T-VPN-ADMIN | VPN-profil Admin via PAM, kräver FIDO2 |
 | VPN-status | https://status.swedin.example/vpn | Driftstatus för SweDin Connect |
 | Riktlinjer distansarbete | https://intranat.swedin.example/distansarbete | Regler för att arbeta hemifrån |
+| Anmäl till säkerhetsprövning | https://servicenow.swedin.example/sp?id=sakerhetsprovning | Chefen anmäler nyanställda till säkerhetsenheten |
+| Befattningsförteckning | https://intranat.swedin.example/sakerhetsskydd/befattningar | Vilka befattningar som har säkerhetsklass |
 | E-post på webben | https://mail.swedin.example | Outlook på webben |
 | HR-portal (Workday) | https://hr.swedin.example | Anställningsuppgifter och frånvaro |
 | Tidrapportering (Flex HRM) | https://tid.swedin.example | Tid, schema och övertid |

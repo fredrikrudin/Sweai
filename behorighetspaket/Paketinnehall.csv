@@ -1,0 +1,189 @@
+﻿Paket-ID;Paket;System-ID;System;Behörighetsroll;Ledtid (dagar);Säkerhetsprövning
+PKG-GRUND-IT;Grundpaket IT;SYS001;E-post och kalender;Användare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS002;Teams;Användare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS003;Intranät;Läsare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS004;Fillagring;Användare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS007;Katalogtjänst och identitet;Användare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS044;HR-system;Medarbetare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS045;Tidrapportering;Medarbetare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS015;Ärendehantering ITSM;Agent (ITIL);0;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS005;Dokumentation och wiki;Läsare;1;Nej
+PKG-GRUND-IT;Grundpaket IT;SYS009;Behörighetshantering (IGA);Beställare;0;Nej
+PKG-GRUND-IT;Grundpaket IT;FLY024;Avvikelserapportering (SMS);Rapportör;0;Nej
+PKG-GRUND-IT;Grundpaket IT;FLY028;Personalplanering markservice;Medarbetare;0;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);SYS014;Fjärrsupport;Supporttekniker;2;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);SYS011;Klienthantering;Helpdeskoperatör;3;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);SYS007;Katalogtjänst och identitet;Helpdeskadministratör;3;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);SYS008;Active Directory;Kontooperatör;3;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);SYS016;Konfigurationsdatabas;Läsbehörighet;2;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);FLY013;Boardingkortsläsare vid gate (BGR);Supporttekniker;5;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
+PKG-R-SD;Rollpaket Servicedesk (1st line);FLY024;Avvikelserapportering (SMS);Rapportör;0;Nej
+PKG-R-KLI;Rollpaket Klient och arbetsplats;SYS011;Klienthantering;Intune-administratör;3;Nej
+PKG-R-KLI;Rollpaket Klient och arbetsplats;SYS012;Klienthantering on-prem;Fullständig administratör;3;Nej
+PKG-R-KLI;Rollpaket Klient och arbetsplats;SYS031;Skydd för klienter och servrar;Läsbehörighet;3;Nej
+PKG-R-KLI;Rollpaket Klient och arbetsplats;SYS014;Fjärrsupport;Supporttekniker;2;Nej
+PKG-R-KLI;Rollpaket Klient och arbetsplats;SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;SYS014;Fjärrsupport;Supporttekniker;2;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;SYS054;Gemensamma incheckningsdiskar (CUPPS);Supporttekniker;7;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;SYS055;Självincheckning och bagagelämning;Supporttekniker;7;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;SYS011;Klienthantering;Helpdeskoperatör;3;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;FLY013;Boardingkortsläsare vid gate (BGR);Supporttekniker;5;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;FLY003;Dockningssystem för flygplan (VDGS);Läsbehörighet;7;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;FLY004;Styrsystem passagerarbryggor;Underhållstekniker;7;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;FLY014;Högtalarsystem och utrop (PA);Systemadministratör;3;Nej
+PKG-R-TERM;Rollpaket Teknisk support i terminal;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-R-MOB;Rollpaket Mobila enheter;SYS013;Mobilhantering iOS;Administratör;3;Nej
+PKG-R-MOB;Rollpaket Mobila enheter;SYS011;Klienthantering;Intune-administratör;3;Nej
+PKG-R-MOB;Rollpaket Mobila enheter;SYS014;Fjärrsupport;Supporttekniker;2;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;SYS023;Nätverkshantering;Nätverksadministratör;5;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;SYS024;Nätverksåtkomstkontroll;Policyadministratör;5;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;SYS025;Brandväggshantering;Regeladministratör;7;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;SYS026;Trådlöst nätverk;Administratör;3;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;SYS022;Nätverksövervakning;Administratör;3;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Nej
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;FLY008;Fordonsspårning flygsidan;Administratör;15;Ja
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;FLY022;Radiokommunikation (Rakel-gränssnitt);Systemadministratör;20;Ja
+PKG-R-NAT;Rollpaket Nätverk och kommunikation;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-R-SRV;Rollpaket Server, lagring och moln;SYS027;Virtualisering;Administratör;3;Nej
+PKG-R-SRV;Rollpaket Server, lagring och moln;SYS028;Molnplattform;Contributor;3;Nej
+PKG-R-SRV;Rollpaket Server, lagring och moln;SYS029;Säkerhetskopiering;Backupadministratör;3;Nej
+PKG-R-SRV;Rollpaket Server, lagring och moln;SYS030;Lagring;Lagringsadministratör;3;Nej
+PKG-R-SRV;Rollpaket Server, lagring och moln;SYS020;Applikationsövervakning;Operatör;2;Nej
+PKG-R-SRV;Rollpaket Server, lagring och moln;SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Nej
+PKG-R-IAM;Rollpaket Identitet och behörighet;SYS007;Katalogtjänst och identitet;Global administratör;5;Nej
+PKG-R-IAM;Rollpaket Identitet och behörighet;SYS008;Active Directory;Domänadministratör;5;Nej
+PKG-R-IAM;Rollpaket Identitet och behörighet;SYS009;Behörighetshantering (IGA);Behörighetsadministratör;3;Nej
+PKG-R-IAM;Rollpaket Identitet och behörighet;SYS010;Privilegierade konton (PAM);PAM-administratör;5;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;SYS019;Händelse- och larmhantering;Operatör;2;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;SYS020;Applikationsövervakning;Operatör;2;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;SYS021;Loggplattform;Sökanvändare;3;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;SYS022;Nätverksövervakning;Operatör;3;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;SYS016;Konfigurationsdatabas;Läsbehörighet;2;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;FLY020;Flygplatsens ledningscentral (APOC);Driftledare;15;Ja
+PKG-R-DC;Rollpaket Driftcentral 24/7;FLY001;Banförhållanderapportering (RCR);Läsbehörighet;5;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;FLY018;NOTAM och flyginformationstjänst (AIS);Läsbehörighet;5;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;FLY019;Väderinformation (METAR/TAF);Läsbehörighet;1;Nej
+PKG-R-DC;Rollpaket Driftcentral 24/7;FLY021;Räddningstjänstens larmsystem (ARFF);Larmoperatör;15;Ja
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;SYS050;Flygplatsdatabas (AODB);Systemadministratör;15;Ja
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;SYS051;Flyginformationsskyltning (FIDS);Systemadministratör;5;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;SYS052;Resursplanering gate och uppställningsplats;Systemadministratör;5;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;SYS053;Samordnad beslutsdata (A-CDM);Systemadministratör;15;Ja
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;SYS038;Integrationsplattform;Läsbehörighet;3;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;FLY017;Slotkoordinering;Administratör;5;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;FLY018;NOTAM och flyginformationstjänst (AIS);Administratör;5;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;FLY005;Turnaroundplanering;Administratör;3;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;FLY001;Banförhållanderapportering (RCR);Systemadministratör;5;Nej
+PKG-R-FIS;Rollpaket Flyginformation och skyltning;FLY019;Väderinformation (METAR/TAF);Administratör;1;Nej
+PKG-R-GATE;Rollpaket Incheckning och gate;SYS054;Gemensamma incheckningsdiskar (CUPPS);Plattformsadministratör;7;Nej
+PKG-R-GATE;Rollpaket Incheckning och gate;SYS055;Självincheckning och bagagelämning;Administratör;7;Nej
+PKG-R-GATE;Rollpaket Incheckning och gate;SYS050;Flygplatsdatabas (AODB);Läsbehörighet;15;Ja
+PKG-R-GATE;Rollpaket Incheckning och gate;SYS056;Bagageavstämning (BRS);Läsbehörighet;15;Ja
+PKG-R-GATE;Rollpaket Incheckning och gate;FLY013;Boardingkortsläsare vid gate (BGR);Administratör;5;Nej
+PKG-R-GATE;Rollpaket Incheckning och gate;FLY003;Dockningssystem för flygplan (VDGS);Systemadministratör;7;Nej
+PKG-R-GATE;Rollpaket Incheckning och gate;FLY004;Styrsystem passagerarbryggor;Systemadministratör;7;Nej
+PKG-R-GATE;Rollpaket Incheckning och gate;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-R-BAG;Rollpaket Bagagesystem;SYS057;Styrsystem bagagehantering;Underhållstekniker;20;Ja
+PKG-R-BAG;Rollpaket Bagagesystem;SYS056;Bagageavstämning (BRS);Systemadministratör;15;Ja
+PKG-R-BAG;Rollpaket Bagagesystem;SYS050;Flygplatsdatabas (AODB);Läsbehörighet;15;Ja
+PKG-R-BAG;Rollpaket Bagagesystem;SYS020;Applikationsövervakning;Läsbehörighet;2;Nej
+PKG-R-BAG;Rollpaket Bagagesystem;FLY015;Hittegods och försenat bagage;Administratör;2;Nej
+PKG-R-BAG;Rollpaket Bagagesystem;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;SYS058;Passersystem;Systemadministratör;20;Ja
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;SYS059;Videoövervakning;Systemadministratör;20;Ja
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Nej
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;SYS024;Nätverksåtkomstkontroll;Helpdesk;5;Nej
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;FLY010;Kortproduktion och ID-kort;Systemadministratör;20;Ja
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;FLY011;Säkerhetskontroll, skannerhantering;Systemadministratör;20;Ja
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;FLY002;Flygfältsbelysning (AGL);Systemadministratör;20;Ja
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;FLY009;Körtillstånd flygsidan;Administratör;2;Nej
+PKG-R-PASS;Rollpaket Passer- och säkerhetssystem;FLY021;Räddningstjänstens larmsystem (ARFF);Systemadministratör;15;Ja
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;SYS043;Affärssystem;Basis-administratör;5;Nej
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;SYS044;HR-system;HR-administratör;5;Nej
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;SYS045;Tidrapportering;Administratör;3;Nej
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;SYS046;E-handel och inköp;Administratör;2;Nej
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;FLY027;Flygplatsavgifter och debitering;Administratör;5;Nej
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;FLY028;Personalplanering markservice;Administratör;3;Nej
+PKG-R-EKHR;Rollpaket Ekonomi- och HR-system;FLY024;Avvikelserapportering (SMS);Administratör;3;Nej
+PKG-R-INT;Rollpaket Integration;SYS038;Integrationsplattform;Utvecklare;3;Nej
+PKG-R-INT;Rollpaket Integration;SYS039;Molnintegration;Logic App Contributor;3;Nej
+PKG-R-INT;Rollpaket Integration;SYS028;Molnplattform;Reader;3;Nej
+PKG-R-INT;Rollpaket Integration;SYS036;Kodlagring;Utvecklare;1;Nej
+PKG-R-INT;Rollpaket Integration;SYS035;Utvecklingsplattform;Basic;1;Nej
+PKG-R-INT;Rollpaket Integration;FLY007;Bränsledepå och tankning;Administratör;5;Nej
+PKG-R-INT;Rollpaket Integration;FLY016;Frakt och cargo;Administratör;15;Ja
+PKG-R-INT;Rollpaket Integration;FLY029;Parkering och taxi;Administratör;2;Nej
+PKG-R-DEV;Rollpaket Utveckling;SYS035;Utvecklingsplattform;Basic;1;Nej
+PKG-R-DEV;Rollpaket Utveckling;SYS036;Kodlagring;Utvecklare;1;Nej
+PKG-R-DEV;Rollpaket Utveckling;SYS037;Kodkvalitet;Användare;1;Nej
+PKG-R-DEV;Rollpaket Utveckling;SYS028;Molnplattform;Contributor;3;Nej
+PKG-R-DEV;Rollpaket Utveckling;SYS018;Releasehantering;Läsbehörighet;1;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;SYS040;Rapportering och analys;Arbetsyteadministratör;1;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;SYS041;Dataplattform;Dataingenjör;3;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;SYS042;AI-utvecklingsplattform;Utvecklare;3;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;SYS006;AI-assistent;Licensierad användare;2;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;SYS036;Kodlagring;Utvecklare;1;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;FLY030;Flygplatsstatistik och rapportering;Administratör;1;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;FLY012;Kömätning och passagerarflöde;Administratör;2;Nej
+PKG-R-DATA;Rollpaket Data, analys och AI;FLY020;Flygplatsens ledningscentral (APOC);Administratör;15;Ja
+PKG-R-DATA;Rollpaket Data, analys och AI;FLY026;Bullermätning och miljöövervakning;Administratör;2;Nej
+PKG-R-INC;Rollpaket Incident och problem;SYS015;Ärendehantering ITSM;Processägare;1;Nej
+PKG-R-INC;Rollpaket Incident och problem;SYS019;Händelse- och larmhantering;Läsbehörighet;2;Nej
+PKG-R-INC;Rollpaket Incident och problem;SYS016;Konfigurationsdatabas;Läsbehörighet;2;Nej
+PKG-R-CHG;Rollpaket Ändring och CAB;SYS017;Ändringshantering;Change manager;1;Nej
+PKG-R-CHG;Rollpaket Ändring och CAB;SYS016;Konfigurationsdatabas;Läsbehörighet;2;Nej
+PKG-R-CHG;Rollpaket Ändring och CAB;SYS018;Releasehantering;Läsbehörighet;1;Nej
+PKG-R-REL;Rollpaket Release;SYS018;Releasehantering;Releaseansvarig;1;Nej
+PKG-R-REL;Rollpaket Release;SYS017;Ändringshantering;Implementatör;1;Nej
+PKG-R-REL;Rollpaket Release;SYS035;Utvecklingsplattform;Intressent;1;Nej
+PKG-R-CMDB;Rollpaket CMDB och konfiguration;SYS016;Konfigurationsdatabas;CMDB-administratör;2;Nej
+PKG-R-CMDB;Rollpaket CMDB och konfiguration;SYS047;Arkitekturregister;Läsare;1;Nej
+PKG-R-CMDB;Rollpaket CMDB och konfiguration;SYS048;Licenshantering;Läsbehörighet;2;Nej
+PKG-R-SEC;Rollpaket IT-säkerhet;SYS032;Säkerhetsövervakning (SIEM);Responder;7;Nej
+PKG-R-SEC;Rollpaket IT-säkerhet;SYS031;Skydd för klienter och servrar;Säkerhetsadministratör;3;Nej
+PKG-R-SEC;Rollpaket IT-säkerhet;SYS033;Sårbarhetsskanning;Skanningsoperatör;5;Nej
+PKG-R-SEC;Rollpaket IT-säkerhet;SYS034;Informationsskydd;Granskare;3;Nej
+PKG-R-SEC;Rollpaket IT-säkerhet;SYS021;Loggplattform;Power user;3;Nej
+PKG-R-SEC;Rollpaket IT-säkerhet;FLY023;Krisledning och beredskap;Administratör;15;Ja
+PKG-R-SEC;Rollpaket IT-säkerhet;FLY022;Radiokommunikation (Rakel-gränssnitt);Användare;20;Ja
+PKG-R-SEC;Rollpaket IT-säkerhet;FLY011;Säkerhetskontroll, skannerhantering;Övervakning;20;Ja
+PKG-R-ARK;Rollpaket Arkitektur;SYS047;Arkitekturregister;Redaktör;1;Nej
+PKG-R-ARK;Rollpaket Arkitektur;SYS005;Dokumentation och wiki;Redaktör;1;Nej
+PKG-R-ARK;Rollpaket Arkitektur;SYS016;Konfigurationsdatabas;Läsbehörighet;2;Nej
+PKG-R-ARK;Rollpaket Arkitektur;SYS028;Molnplattform;Reader;3;Nej
+PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS048;Licenshantering;Licensanalytiker;2;Nej
+PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS049;Upphandling och avtal;Handläggare;2;Nej
+PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS046;E-handel och inköp;Attestant;2;Nej
+PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS043;Affärssystem;Attestant;5;Nej
+PKG-P-EDS;Flygplatspaket Edsbyn;SYS058;Passersystem;Tillträde zon kontor och terminal Edsbyn;5;Ja
+PKG-P-EDS;Flygplatspaket Edsbyn;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-P-EDS;Flygplatspaket Edsbyn;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
+PKG-P-EDS;Flygplatspaket Edsbyn;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
+PKG-P-ORE;Flygplatspaket Öregrund;SYS058;Passersystem;Tillträde zon kontor och terminal Öregrund;5;Ja
+PKG-P-ORE;Flygplatspaket Öregrund;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-P-ORE;Flygplatspaket Öregrund;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
+PKG-P-ORE;Flygplatspaket Öregrund;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
+PKG-P-BOH;Flygplatspaket Bohus;SYS058;Passersystem;Tillträde zon kontor och terminal Bohus;5;Ja
+PKG-P-BOH;Flygplatspaket Bohus;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-P-BOH;Flygplatspaket Bohus;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
+PKG-P-BOH;Flygplatspaket Bohus;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
+PKG-T-ADMIN;Tillägg adminkonto;SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Nej
+PKG-T-JOUR;Tillägg jour och beredskap;SYS019;Händelse- och larmhantering;Läsbehörighet;2;Nej
+PKG-T-JOUR;Tillägg jour och beredskap;SYS020;Applikationsövervakning;Läsbehörighet;2;Nej
+PKG-T-JOUR;Tillägg jour och beredskap;FLY020;Flygplatsens ledningscentral (APOC);Läsbehörighet;15;Ja
+PKG-T-JOUR;Tillägg jour och beredskap;FLY021;Räddningstjänstens larmsystem (ARFF);Larmoperatör;15;Ja
+PKG-T-FLYGSIDA;Tillägg flygsidan;SYS058;Passersystem;Tillträde zon flygsida;20;Ja
+PKG-T-FLYGSIDA;Tillägg flygsidan;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
+PKG-T-FLYGSIDA;Tillägg flygsidan;FLY008;Fordonsspårning flygsidan;Trafikledare flygsida;15;Ja
+PKG-T-CAB;Tillägg CAB-medlem;SYS017;Ändringshantering;CAB-medlem;1;Nej
+PKG-T-CAB;Tillägg CAB-medlem;SYS016;Konfigurationsdatabas;Läsbehörighet;2;Nej
+PKG-T-AI;Tillägg AI och Copilot;SYS006;AI-assistent;Licensierad användare;2;Nej
+PKG-T-AI;Tillägg AI och Copilot;SYS042;AI-utvecklingsplattform;Utvecklare;3;Nej
+PKG-T-CHEF;Tillägg chef;SYS009;Behörighetshantering (IGA);Attestant;0;Nej
+PKG-T-CHEF;Tillägg chef;SYS044;HR-system;Chef;0;Nej
+PKG-T-CHEF;Tillägg chef;SYS045;Tidrapportering;Attestant;0;Nej
+PKG-T-CHEF;Tillägg chef;SYS046;E-handel och inköp;Attestant;2;Nej
+PKG-T-KRIS;Tillägg krisledning;FLY023;Krisledning och beredskap;Krisledningsgrupp;15;Ja
+PKG-T-KRIS;Tillägg krisledning;FLY022;Radiokommunikation (Rakel-gränssnitt);Användare;20;Ja

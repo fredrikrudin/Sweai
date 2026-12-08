@@ -27,6 +27,7 @@ Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
 | `05_Cheatsheet_007_Copilot_Studio.docx` | Så bygger ni 007: fält, kunskapskällor, startfrågor, testpromptar och tips |
 | `kunskapskallor_007/` | Färdiga filer att ladda upp i Copilot Studio, plus instruktionstexten i `007_instruktioner.txt` |
 | `flygsystem/` | 30 påhittade system för flygplatsdriften med behörighetsroller, klassning enligt LIS och beställningslänkar, samt behörighet per roll. Finns som Markdown och CSV |
+| `behorighetspaket/` | 34 påhittade behörighetspaket (grund, roll, flygplats och tillägg) kopplade till system och roller, med attestregler och beställningslänkar |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
@@ -34,7 +35,7 @@ Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla åtta filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla nio filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 

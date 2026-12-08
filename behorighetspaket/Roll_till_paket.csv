@@ -1,0 +1,25 @@
+﻿Roll (grupp);Grundpaket;Rollpaket;Flygplatspaket;Tilläggspaket
+Servicedesk (1st line);PKG-GRUND-IT;PKG-R-SD;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-JOUR
+Klient och arbetsplats;PKG-GRUND-IT;PKG-R-KLI;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-ADMIN
+Teknisk support i terminal;PKG-GRUND-IT;PKG-R-TERM;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-FLYGSIDA
+Mobila enheter;PKG-GRUND-IT;PKG-R-MOB;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Nätverk och kommunikation;PKG-GRUND-IT;PKG-R-NAT;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-ADMIN, PKG-T-JOUR, PKG-T-FLYGSIDA
+Server, lagring och moln;PKG-GRUND-IT;PKG-R-SRV;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-ADMIN, PKG-T-JOUR
+Identitet och behörighet;PKG-GRUND-IT;PKG-R-IAM;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-ADMIN
+Driftcentral 24/7;PKG-GRUND-IT;PKG-R-DC;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-JOUR
+Flyginformation och skyltning;PKG-GRUND-IT;PKG-R-FIS;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-JOUR
+Incheckning och gate;PKG-GRUND-IT;PKG-R-GATE;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-FLYGSIDA
+Bagagesystem;PKG-GRUND-IT;PKG-R-BAG;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-JOUR, PKG-T-FLYGSIDA
+Passer- och säkerhetssystem;PKG-GRUND-IT;PKG-R-PASS;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-ADMIN, PKG-T-FLYGSIDA
+Ekonomi- och HR-system;PKG-GRUND-IT;PKG-R-EKHR;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Integration;PKG-GRUND-IT;PKG-R-INT;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Utveckling;PKG-GRUND-IT;PKG-R-DEV;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Data, analys och AI;PKG-GRUND-IT;PKG-R-DATA;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-AI
+Incident och problem;PKG-GRUND-IT;PKG-R-INC;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Ändring och CAB;PKG-GRUND-IT;PKG-R-CHG;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-CAB
+Release;PKG-GRUND-IT;PKG-R-REL;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-CAB
+CMDB och konfiguration;PKG-GRUND-IT;PKG-R-CMDB;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+IT-säkerhet;PKG-GRUND-IT;PKG-R-SEC;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-KRIS
+Arkitektur;PKG-GRUND-IT;PKG-R-ARK;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Styrning och leverantörer;PKG-GRUND-IT;PKG-R-GOV;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Alla chefer;PKG-GRUND-IT;Gruppens rollpaket;Efter placering;PKG-T-CHEF

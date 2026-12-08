@@ -21,11 +21,12 @@ Klistra in texten i filen `kunskapskallor_007/007_instruktioner.txt` i fältet *
 
 ## Kunskapskällor
 
-Ladda upp åtta källor under **Knowledge**. Ge varje källa ett tydligt namn och en beskrivning, eftersom agenten använder dem för att välja rätt dokument ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance)). Alla filer finns i mappen `kunskapskallor_007`.
+Ladda upp nio källor under **Knowledge**. Ge varje källa ett tydligt namn och en beskrivning, eftersom agenten använder dem för att välja rätt dokument ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance)). Alla filer finns i mappen `kunskapskallor_007`.
 
 | Källa | Fil att ladda upp | Beskrivning i Copilot Studio |
 | --- | --- | --- |
 | Behörighet per roll | Behorighet_per_roll.xlsx | Vilka system och behörigheter varje IT-grupp behöver, hur de beställs och ledtid i dagar |
+| Behörighetspaket | Behorighetspaket.xlsx | Paket som samlar behörigheter per roll, flygplats och tillägg, med attest, ledtid och beställningslänk |
 | Behörighet per roll – flygsystem | Behorighet_per_roll_flygsystem.xlsx | Vilka av de 30 flygsystemen varje IT-grupp behöver, med beställningslänk och ledtid |
 | Flygsystem | Flygsystem.xlsx | 30 system för flygplatsdriften med ägare, systemförvaltare, klassning enligt LIS och beställningslänk |
 | Länkar | Lankar.docx | Portaler, funktionsbrevlådor och Teams-kanaler, till exempel Omada, ServiceNow och passerkort per flygplats |
@@ -55,6 +56,7 @@ Två saker att tänka på när ni förbereder filerna:
 | Min checklista | Jag är ny på Servicedesk i Bohus. Vad ska beställas först? |
 | Min flygplats | Vad behöver jag veta om att jobba i Öregrund? |
 | Var beställer jag? | Var beställer jag behörighet till avisningssystemet? |
+| Mina paket | Jag är ny på Bagagesystem i Öregrund. Vilka paket ska min chef beställa? |
 | Vem frågar jag? | Vem är systemförvaltare för AODB, och hur når jag hen? |
 
 ## Testpromptar

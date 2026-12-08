@@ -29,6 +29,8 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `flygsystem/` | 30 påhittade system för flygplatsdriften med behörighetsroller, klassning enligt LIS och beställningslänkar, samt behörighet per roll. Finns som Markdown och CSV |
 | `behorighetspaket/` | 34 påhittade behörighetspaket (grund, roll, flygplats och tillägg) kopplade till system och roller, med attestregler och beställningslänkar |
 | `nyanstallda/` | 60 påhittade nyanställda med roll, chef, placering, startdatum, paket att beställa och status. Används av 007 för att slå upp nyanställda och chefernas listor |
+| `externa_appar/` | 15 påhittade externa applikationer, till exempel leverantörs-, flygbolags- och myndighetsportaler, som alltid kräver MFA |
+| `mfa/` | Fiktiv rutin för MFA-onboarding: tillfällig kod dag 1, Authenticator, nyckel (passkey), FIDO2 och vad man gör vid förlorad telefon |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
@@ -36,7 +38,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla elva filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla tretton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 

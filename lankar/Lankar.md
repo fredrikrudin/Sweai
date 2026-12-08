@@ -14,6 +14,8 @@ Alla adresser är påhittade och använder domänen `swedin.example`. Den är re
 | Intranät | https://intranat.swedin.example | Nyheter, rutiner och organisation |
 | Intranät, ny på IT | https://intranat.swedin.example/it/ny-pa-it | Välkomstsida för nyanställda på IT |
 | Wiki (Confluence) | https://wiki.swedin.example/it | Runbooks och systemdokumentation |
+| MFA-registrering | https://mfa.swedin.example | Registrera Authenticator, nyckel (passkey) eller FIDO2-säkerhetsnyckel |
+| Beställ FIDO2-nyckel | https://servicenow.swedin.example/sp?id=fido2 | Säkerhetsnyckel för administratörer och flygsidans system |
 | E-post på webben | https://mail.swedin.example | Outlook på webben |
 | HR-portal (Workday) | https://hr.swedin.example | Anställningsuppgifter och frånvaro |
 | Tidrapportering (Flex HRM) | https://tid.swedin.example | Tid, schema och övertid |

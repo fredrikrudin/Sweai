@@ -157,15 +157,15 @@ PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS048;Licenshantering;Licensanal
 PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS049;Upphandling och avtal;Handläggare;2;Nej
 PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS046;E-handel och inköp;Attestant;2;Nej
 PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS043;Affärssystem;Attestant;5;Nej
-PKG-P-EDS;Flygplatspaket Edsbyn;SYS058;Passersystem;Tillträde zon kontor och terminal Edsbyn;5;Ja
+PKG-P-EDS;Flygplatspaket Edsbyn;SYS058;Passersystem;Tillträde zon kontor och terminal Edsbyn;5;Nej
 PKG-P-EDS;Flygplatspaket Edsbyn;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
 PKG-P-EDS;Flygplatspaket Edsbyn;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
 PKG-P-EDS;Flygplatspaket Edsbyn;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
-PKG-P-ORE;Flygplatspaket Öregrund;SYS058;Passersystem;Tillträde zon kontor och terminal Öregrund;5;Ja
+PKG-P-ORE;Flygplatspaket Öregrund;SYS058;Passersystem;Tillträde zon kontor och terminal Öregrund;5;Nej
 PKG-P-ORE;Flygplatspaket Öregrund;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
 PKG-P-ORE;Flygplatspaket Öregrund;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
 PKG-P-ORE;Flygplatspaket Öregrund;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej
-PKG-P-BOH;Flygplatspaket Bohus;SYS058;Passersystem;Tillträde zon kontor och terminal Bohus;5;Ja
+PKG-P-BOH;Flygplatspaket Bohus;SYS058;Passersystem;Tillträde zon kontor och terminal Bohus;5;Nej
 PKG-P-BOH;Flygplatspaket Bohus;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
 PKG-P-BOH;Flygplatspaket Bohus;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej
 PKG-P-BOH;Flygplatspaket Bohus;SYS051;Flyginformationsskyltning (FIDS);Läsbehörighet;5;Nej

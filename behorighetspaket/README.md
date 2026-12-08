@@ -47,9 +47,9 @@ Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `R
 | PKG-R-SEC | Rollpaket IT-säkerhet | Rollpaket | IT-säkerhet | 8 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-SEC) |
 | PKG-R-ARK | Rollpaket Arkitektur | Rollpaket | Arkitektur | 4 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-ARK) |
 | PKG-R-GOV | Rollpaket Styrning och leverantörer | Rollpaket | Styrning och leverantörer | 4 | Chef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-GOV) |
-| PKG-P-EDS | Flygplatspaket Edsbyn | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Ja | 5 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-EDS) |
-| PKG-P-ORE | Flygplatspaket Öregrund | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Ja | 5 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-ORE) |
-| PKG-P-BOH | Flygplatspaket Bohus | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Ja | 5 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-BOH) |
+| PKG-P-EDS | Flygplatspaket Edsbyn | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-EDS) |
+| PKG-P-ORE | Flygplatspaket Öregrund | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-ORE) |
+| PKG-P-BOH | Flygplatspaket Bohus | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-BOH) |
 | PKG-T-ADMIN | Tillägg adminkonto | Tilläggspaket | Tekniker med administratörsroll | 1 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-ADMIN) |
 | PKG-T-JOUR | Tillägg jour och beredskap | Tilläggspaket | Alla som går jour | 4 | Chef, systemägare och säkerhetschef | Ja | 15 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-JOUR) |
 | PKG-T-FLYGSIDA | Tillägg flygsidan | Tilläggspaket | Tekniker som arbetar på flygsidan | 3 | Chef, systemägare och säkerhetschef | Ja | 20 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-FLYGSIDA) |
@@ -421,7 +421,7 @@ Passerkort och tillträde till huvudkontoret och driftcentralen, ansökan om kö
 
 | System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
 | --- | --- | --- | --- | --- |
-| SYS058 | Passersystem | Tillträde zon kontor och terminal Edsbyn | 5 | Ja |
+| SYS058 | Passersystem | Tillträde zon kontor och terminal Edsbyn | 5 | Nej |
 | FLY009 | Körtillstånd flygsidan | Sökande | 2 | Nej |
 | FLY014 | Högtalarsystem och utrop (PA) | Utropare | 3 | Nej |
 | SYS051 | Flyginformationsskyltning (FIDS) | Läsbehörighet | 5 | Nej |
@@ -432,7 +432,7 @@ Passerkort och tillträde till terminalen och flygsidan i Öregrund, ansökan om
 
 | System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
 | --- | --- | --- | --- | --- |
-| SYS058 | Passersystem | Tillträde zon kontor och terminal Öregrund | 5 | Ja |
+| SYS058 | Passersystem | Tillträde zon kontor och terminal Öregrund | 5 | Nej |
 | FLY009 | Körtillstånd flygsidan | Sökande | 2 | Nej |
 | FLY014 | Högtalarsystem och utrop (PA) | Utropare | 3 | Nej |
 | SYS051 | Flyginformationsskyltning (FIDS) | Läsbehörighet | 5 | Nej |
@@ -443,7 +443,7 @@ Passerkort och tillträde till terminalen och flygsidan i Bohus, ansökan om kö
 
 | System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
 | --- | --- | --- | --- | --- |
-| SYS058 | Passersystem | Tillträde zon kontor och terminal Bohus | 5 | Ja |
+| SYS058 | Passersystem | Tillträde zon kontor och terminal Bohus | 5 | Nej |
 | FLY009 | Körtillstånd flygsidan | Sökande | 2 | Nej |
 | FLY014 | Högtalarsystem och utrop (PA) | Utropare | 3 | Nej |
 | SYS051 | Flyginformationsskyltning (FIDS) | Läsbehörighet | 5 | Nej |

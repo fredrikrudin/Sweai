@@ -1,48 +1,48 @@
 ﻿Roll (grupp);ID;System;Behörighetsroll;Typ;Beställs via;Ledtid (dagar);Kräver säkerhetsprövning;Beställningslänk
-Alla i IT;FLY024;Avvikelserapportering (SMS);Rapportör;Grundbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.example/bestall/FLY024
-Alla i IT;FLY028;Personalplanering markservice;Medarbetare;Grundbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.example/bestall/FLY028
-Servicedesk (1st line);FLY013;Boardingkortsläsare vid gate (BGR);Supporttekniker;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY013
-Servicedesk (1st line);FLY014;Högtalarsystem och utrop (PA);Utropare;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.example/bestall/FLY014
-Servicedesk (1st line);FLY024;Avvikelserapportering (SMS);Rapportör;Rollbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.example/bestall/FLY024
-Teknisk support i terminal;FLY013;Boardingkortsläsare vid gate (BGR);Supporttekniker;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY013
-Teknisk support i terminal;FLY003;Dockningssystem för flygplan (VDGS);Läsbehörighet;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.example/bestall/FLY003
-Teknisk support i terminal;FLY004;Styrsystem passagerarbryggor;Underhållstekniker;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.example/bestall/FLY004
-Teknisk support i terminal;FLY014;Högtalarsystem och utrop (PA);Systemadministratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.example/bestall/FLY014
-Teknisk support i terminal;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY009
-Driftcentral 24/7;FLY020;Flygplatsens ledningscentral (APOC);Driftledare;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY020
-Driftcentral 24/7;FLY001;Banförhållanderapportering (RCR);Läsbehörighet;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY001
-Driftcentral 24/7;FLY018;NOTAM och flyginformationstjänst (AIS);Läsbehörighet;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY018
-Driftcentral 24/7;FLY019;Väderinformation (METAR/TAF);Läsbehörighet;Rollbehörighet;ServiceNow-beställning;1;Nej;https://omada.swedin.example/bestall/FLY019
-Driftcentral 24/7;FLY021;Räddningstjänstens larmsystem (ARFF);Larmoperatör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY021
-Nätverk och kommunikation;FLY008;Fordonsspårning flygsidan;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY008
-Nätverk och kommunikation;FLY022;Radiokommunikation (Rakel-gränssnitt);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.example/bestall/FLY022
-Nätverk och kommunikation;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY009
-Flyginformation och skyltning;FLY017;Slotkoordinering;Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY017
-Flyginformation och skyltning;FLY018;NOTAM och flyginformationstjänst (AIS);Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY018
-Flyginformation och skyltning;FLY005;Turnaroundplanering;Administratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.example/bestall/FLY005
-Flyginformation och skyltning;FLY001;Banförhållanderapportering (RCR);Systemadministratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY001
-Flyginformation och skyltning;FLY019;Väderinformation (METAR/TAF);Administratör;Rollbehörighet;ServiceNow-beställning;1;Nej;https://omada.swedin.example/bestall/FLY019
-Incheckning och gate;FLY013;Boardingkortsläsare vid gate (BGR);Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY013
-Incheckning och gate;FLY003;Dockningssystem för flygplan (VDGS);Systemadministratör;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.example/bestall/FLY003
-Incheckning och gate;FLY004;Styrsystem passagerarbryggor;Systemadministratör;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.example/bestall/FLY004
-Incheckning och gate;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY009
-Bagagesystem;FLY015;Hittegods och försenat bagage;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY015
-Bagagesystem;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY009
-Passer- och säkerhetssystem;FLY010;Kortproduktion och ID-kort;Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.example/bestall/FLY010
-Passer- och säkerhetssystem;FLY011;Säkerhetskontroll, skannerhantering;Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.example/bestall/FLY011
-Passer- och säkerhetssystem;FLY002;Flygfältsbelysning (AGL);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.example/bestall/FLY002
-Passer- och säkerhetssystem;FLY009;Körtillstånd flygsidan;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY009
-Passer- och säkerhetssystem;FLY021;Räddningstjänstens larmsystem (ARFF);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY021
-Integration;FLY007;Bränsledepå och tankning;Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY007
-Integration;FLY016;Frakt och cargo;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY016
-Integration;FLY029;Parkering och taxi;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY029
-Data, analys och AI;FLY030;Flygplatsstatistik och rapportering;Administratör;Rollbehörighet;ServiceNow-beställning;1;Nej;https://omada.swedin.example/bestall/FLY030
-Data, analys och AI;FLY012;Kömätning och passagerarflöde;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY012
-Data, analys och AI;FLY020;Flygplatsens ledningscentral (APOC);Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY020
-Data, analys och AI;FLY026;Bullermätning och miljöövervakning;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.example/bestall/FLY026
-Ekonomi- och HR-system;FLY027;Flygplatsavgifter och debitering;Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.example/bestall/FLY027
-Ekonomi- och HR-system;FLY028;Personalplanering markservice;Administratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.example/bestall/FLY028
-Ekonomi- och HR-system;FLY024;Avvikelserapportering (SMS);Administratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.example/bestall/FLY024
-IT-säkerhet;FLY023;Krisledning och beredskap;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.example/bestall/FLY023
-IT-säkerhet;FLY022;Radiokommunikation (Rakel-gränssnitt);Användare;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.example/bestall/FLY022
-IT-säkerhet;FLY011;Säkerhetskontroll, skannerhantering;Övervakning;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.example/bestall/FLY011
+Alla i IT;FLY024;Avvikelserapportering (SMS);Rapportör;Grundbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.flyg/bestall/FLY024
+Alla i IT;FLY028;Personalplanering markservice;Medarbetare;Grundbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.flyg/bestall/FLY028
+Servicedesk (1st line);FLY013;Boardingkortsläsare vid gate (BGR);Supporttekniker;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY013
+Servicedesk (1st line);FLY014;Högtalarsystem och utrop (PA);Utropare;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.flyg/bestall/FLY014
+Servicedesk (1st line);FLY024;Avvikelserapportering (SMS);Rapportör;Rollbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.flyg/bestall/FLY024
+Teknisk support i terminal;FLY013;Boardingkortsläsare vid gate (BGR);Supporttekniker;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY013
+Teknisk support i terminal;FLY003;Dockningssystem för flygplan (VDGS);Läsbehörighet;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.flyg/bestall/FLY003
+Teknisk support i terminal;FLY004;Styrsystem passagerarbryggor;Underhållstekniker;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.flyg/bestall/FLY004
+Teknisk support i terminal;FLY014;Högtalarsystem och utrop (PA);Systemadministratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.flyg/bestall/FLY014
+Teknisk support i terminal;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY009
+Driftcentral 24/7;FLY020;Flygplatsens ledningscentral (APOC);Driftledare;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY020
+Driftcentral 24/7;FLY001;Banförhållanderapportering (RCR);Läsbehörighet;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY001
+Driftcentral 24/7;FLY018;NOTAM och flyginformationstjänst (AIS);Läsbehörighet;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY018
+Driftcentral 24/7;FLY019;Väderinformation (METAR/TAF);Läsbehörighet;Rollbehörighet;ServiceNow-beställning;1;Nej;https://omada.swedin.flyg/bestall/FLY019
+Driftcentral 24/7;FLY021;Räddningstjänstens larmsystem (ARFF);Larmoperatör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY021
+Nätverk och kommunikation;FLY008;Fordonsspårning flygsidan;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY008
+Nätverk och kommunikation;FLY022;Radiokommunikation (Rakel-gränssnitt);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY022
+Nätverk och kommunikation;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY009
+Flyginformation och skyltning;FLY017;Slotkoordinering;Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY017
+Flyginformation och skyltning;FLY018;NOTAM och flyginformationstjänst (AIS);Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY018
+Flyginformation och skyltning;FLY005;Turnaroundplanering;Administratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.flyg/bestall/FLY005
+Flyginformation och skyltning;FLY001;Banförhållanderapportering (RCR);Systemadministratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY001
+Flyginformation och skyltning;FLY019;Väderinformation (METAR/TAF);Administratör;Rollbehörighet;ServiceNow-beställning;1;Nej;https://omada.swedin.flyg/bestall/FLY019
+Incheckning och gate;FLY013;Boardingkortsläsare vid gate (BGR);Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY013
+Incheckning och gate;FLY003;Dockningssystem för flygplan (VDGS);Systemadministratör;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.flyg/bestall/FLY003
+Incheckning och gate;FLY004;Styrsystem passagerarbryggor;Systemadministratör;Rollbehörighet;Omada med chefsattest;7;Nej;https://omada.swedin.flyg/bestall/FLY004
+Incheckning och gate;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY009
+Bagagesystem;FLY015;Hittegods och försenat bagage;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY015
+Bagagesystem;FLY009;Körtillstånd flygsidan;Sökande;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY009
+Passer- och säkerhetssystem;FLY010;Kortproduktion och ID-kort;Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY010
+Passer- och säkerhetssystem;FLY011;Säkerhetskontroll, skannerhantering;Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY011
+Passer- och säkerhetssystem;FLY002;Flygfältsbelysning (AGL);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY002
+Passer- och säkerhetssystem;FLY009;Körtillstånd flygsidan;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY009
+Passer- och säkerhetssystem;FLY021;Räddningstjänstens larmsystem (ARFF);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY021
+Integration;FLY007;Bränsledepå och tankning;Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY007
+Integration;FLY016;Frakt och cargo;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY016
+Integration;FLY029;Parkering och taxi;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY029
+Data, analys och AI;FLY030;Flygplatsstatistik och rapportering;Administratör;Rollbehörighet;ServiceNow-beställning;1;Nej;https://omada.swedin.flyg/bestall/FLY030
+Data, analys och AI;FLY012;Kömätning och passagerarflöde;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY012
+Data, analys och AI;FLY020;Flygplatsens ledningscentral (APOC);Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY020
+Data, analys och AI;FLY026;Bullermätning och miljöövervakning;Administratör;Rollbehörighet;ServiceNow-beställning;2;Nej;https://omada.swedin.flyg/bestall/FLY026
+Ekonomi- och HR-system;FLY027;Flygplatsavgifter och debitering;Administratör;Rollbehörighet;Omada med chefsattest;5;Nej;https://omada.swedin.flyg/bestall/FLY027
+Ekonomi- och HR-system;FLY028;Personalplanering markservice;Administratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.flyg/bestall/FLY028
+Ekonomi- och HR-system;FLY024;Avvikelserapportering (SMS);Administratör;Rollbehörighet;Omada med chefsattest;3;Nej;https://omada.swedin.flyg/bestall/FLY024
+IT-säkerhet;FLY023;Krisledning och beredskap;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY023
+IT-säkerhet;FLY022;Radiokommunikation (Rakel-gränssnitt);Användare;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY022
+IT-säkerhet;FLY011;Säkerhetskontroll, skannerhantering;Övervakning;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY011

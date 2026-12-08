@@ -49,8 +49,8 @@ Omada Identity styr vem som får vilken behörighet i alla system. Det är därf
 | Uppgift | Värde |
 | --- | --- |
 | Produkt | Omada Identity |
-| Systemägare | Dariush Farahani (dariush.farahani@swedin.se), enhetschef Infrastruktur och drift |
-| Systemförvaltare | Daniel Engström (daniel.engstrom@swedin.se), Identitet och behörighet |
+| Systemägare | Dariush Farahani (dariush.farahani@swedin.flyg), enhetschef Infrastruktur och drift |
+| Systemförvaltare | Daniel Engström (daniel.engstrom@swedin.flyg), Identitet och behörighet |
 | Information | Användarkonton, rollprofiler, beställningar och attester |
 | Behörighetsroller | Beställare, Attestant, Behörighetsadministratör |
 | Kontinuitet | Max 8 timmars avbrott (RTO), max 4 timmars dataförlust (RPO) |
@@ -74,8 +74,8 @@ ServiceNow ITSM är där alla incidenter, beställningar och problem registreras
 | Uppgift | Värde |
 | --- | --- |
 | Produkt | ServiceNow ITSM (molntjänst) |
-| Systemägare | Jonas Dahl (jonas.dahl@swedin.se), enhetschef IT-servicestyrning |
-| Systemförvaltare | Pim Tran (pim.tran@swedin.se), Incident och problem |
+| Systemägare | Jonas Dahl (jonas.dahl@swedin.flyg), enhetschef IT-servicestyrning |
+| Systemförvaltare | Pim Tran (pim.tran@swedin.flyg), Incident och problem |
 | Information | Ärenden, kommunikation med användare, kopplingar till konfigurationsdatabasen |
 | Behörighetsroller | Självservice, Agent (ITIL), Processägare, Administratör |
 | Kontinuitet | Max 1 timmes avbrott (RTO), max 15 minuters dataförlust (RPO) |
@@ -98,8 +98,8 @@ Microsoft Intune styr konfiguration, uppdateringar och säkerhetsinställningar 
 | Uppgift | Värde |
 | --- | --- |
 | Produkt | Microsoft Intune (molntjänst) |
-| Systemägare | Deepa Patel (deepa.patel@swedin.se), enhetschef Användarservice |
-| Systemförvaltare | Frida Hedlund (frida.hedlund@swedin.se), Klient och arbetsplats |
+| Systemägare | Deepa Patel (deepa.patel@swedin.flyg), enhetschef Användarservice |
+| Systemförvaltare | Frida Hedlund (frida.hedlund@swedin.flyg), Klient och arbetsplats |
 | Information | Enhetsinventering, konfigurationsprofiler, regler för efterlevnad, skript |
 | Behörighetsroller | Läsbehörighet, Helpdeskoperatör, Intune-administratör |
 | Kontinuitet | Max 24 timmars avbrott (RTO), konfigurationen säkerhetskopieras varje dygn (RPO 24 timmar) |
@@ -122,8 +122,8 @@ AODB är navet för all flyginformation och skickar data vidare till skyltning, 
 | Uppgift | Värde |
 | --- | --- |
 | Produkt | Amadeus Airport Operational Database |
-| Systemägare | Elin Åkesson (elin.akesson@swedin.se), enhetschef Flygplatssystem |
-| Systemförvaltare | Gustav Westerlund (gustav.westerlund@swedin.se), Flyginformation och skyltning |
+| Systemägare | Elin Åkesson (elin.akesson@swedin.flyg), enhetschef Flygplatssystem |
+| Systemförvaltare | Gustav Westerlund (gustav.westerlund@swedin.flyg), Flyginformation och skyltning |
 | Information | Flygplan, ankomst- och avgångstider, gate och uppställningsplatser, flygbolagsdata |
 | Behörighetsroller | Läsbehörighet, Operativ användare, Systemadministratör |
 | Kontinuitet | Max 15 minuters avbrott (RTO), ingen dataförlust (RPO 0, synkron spegling) |
@@ -147,8 +147,8 @@ Passersystemet styr tillträdet till flygsidan och andra skyddade områden, och 
 | Uppgift | Värde |
 | --- | --- |
 | Produkt | Genetec Synergis |
-| Systemägare | Elin Åkesson (elin.akesson@swedin.se), enhetschef Flygplatssystem |
-| Systemförvaltare | Yonas Haile (yonas.haile@swedin.se), Passer- och säkerhetssystem |
+| Systemägare | Elin Åkesson (elin.akesson@swedin.flyg), enhetschef Flygplatssystem |
+| Systemförvaltare | Yonas Haile (yonas.haile@swedin.flyg), Passer- och säkerhetssystem |
 | Information | Passerkort, tillträdeszoner, passagehistorik, läsare och dörrmiljö |
 | Behörighetsroller | Operatör, Behörighetshandläggare, Systemadministratör |
 | Kontinuitet | Max 5 minuters avbrott (RTO); dörrcentraler fungerar lokalt vid nätavbrott |

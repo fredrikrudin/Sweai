@@ -2,7 +2,7 @@
 
 Material till TÄNK-tävlingen: "Designa AI-agenter med TÄNK-modellen".
 
-**Allt är påhittat.** Personliga e-postadresser följer formatet `förnamn.efternamn@swedin.se`. Länkar och funktionsbrevlådor använder domänen `swedin.example`, som är reserverad för exempel och aldrig leder någonstans. Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
+**Allt är påhittat.** Alla adresser, länkar och e-post använder den påhittade domänen `swedin.flyg`. Personliga adresser har formatet `förnamn.efternamn@swedin.flyg`. Eftersom `.flyg` inte är en riktig toppdomän kan adresserna aldrig nå en verklig sida eller brevlåda. Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
 
 ## Caset på en minut
 
@@ -33,7 +33,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `mfa/` | Fiktiv rutin för MFA-onboarding: tillfällig kod dag 1, Authenticator, nyckel (passkey), FIDO2 och vad man gör vid förlorad telefon |
 | `vpn/` | Fiktiv rutin för distansarbete: vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, beställning, första anslutningen och felsökning |
 | `sakerhetsprovning/` | Säkerhetsklasser, statusar för registerkontroll och vad chef och nyanställd gör när prövningen inte är klar, med hänvisning till säkerhetsskyddslagen |
-| `kontakter/` | E-postkatalog med adresser för alla 210 personer (förnamn.efternamn@swedin.se) och en lista över chefer |
+| `kontakter/` | E-postkatalog med adresser för alla 210 personer (förnamn.efternamn@swedin.flyg) och en lista över chefer |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 

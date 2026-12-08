@@ -1,6 +1,6 @@
 # Distansarbete och VPN – SweDin Airports
 
-Den som arbetar hemifrån använder VPN-klienten **SweDin Connect** för att nå interna system. Rutinen, klienten och adresserna är påhittade och tillhör TÄNK-tävlingen. Adresserna använder domänen `swedin.example` och leder aldrig någonstans.
+Den som arbetar hemifrån använder VPN-klienten **SweDin Connect** för att nå interna system. Rutinen, klienten och adresserna är påhittade och tillhör TÄNK-tävlingen. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
 
 **Kortversion:** Chefen beställer paketet PKG-T-VPN i Omada. Klienten installeras automatiskt på din dator via Intune inom ett dygn. Du ansluter med ditt vanliga konto och MFA. E-post, Teams och andra molntjänster fungerar utan VPN.
 
@@ -28,7 +28,7 @@ Vem som arbetar hemifrån framgår av kolumnerna *Distansarbete* och *VPN-profil
 ### Före start (chefen)
 
 1. Kom överens med den nyanställda om distansarbete och anteckna det i HR-systemet.
-2. Beställ **PKG-T-VPN** i Omada: https://omada.swedin.example/paket/PKG-T-VPN. För administratörer beställs även **PKG-T-VPN-ADMIN**, **PKG-T-ADMIN** och en FIDO2-nyckel.
+2. Beställ **PKG-T-VPN** i Omada: https://omada.swedin.flyg/paket/PKG-T-VPN. För administratörer beställs även **PKG-T-VPN-ADMIN**, **PKG-T-ADMIN** och en FIDO2-nyckel.
 3. Attesten tar normalt en arbetsdag och Admin-profilen tre arbetsdagar.
 
 ### Första gången (den nyanställda)
@@ -37,7 +37,7 @@ Vem som arbetar hemifrån framgår av kolumnerna *Distansarbete* och *VPN-profil
 2. Starta datorn på kontoret första dagen och låt den vara ansluten minst en timme. Intune installerar då **SweDin Connect** och VPN-profilen automatiskt.
 3. Kontrollera att **SweDin Connect** finns i aktivitetsfältet. Om den saknas: öppna **Företagsportalen** och installera den därifrån.
 4. Hemma: klicka på **SweDin Connect → Anslut**, logga in med ditt konto och godkänn i Authenticator. Med Admin-profilen rör du vid FIDO2-nyckeln i stället.
-5. Testa genom att öppna https://intranat.swedin.example/it/ny-pa-it. Sidan visar *Ansluten via VPN* högst upp.
+5. Testa genom att öppna https://intranat.swedin.flyg/it/ny-pa-it. Sidan visar *Ansluten via VPN* högst upp.
 
 ## Regler för hemarbete
 
@@ -53,13 +53,13 @@ Vem som arbetar hemifrån framgår av kolumnerna *Distansarbete* och *VPN-profil
 | --- | --- |
 | SweDin Connect saknas | Öppna Företagsportalen och installera klienten, eller anslut datorn på kontoret en timme |
 | "Enheten uppfyller inte kraven" | Datorn saknar uppdateringar. Starta om och kör Windows Update, vänta 30 minuter och försök igen |
-| Ingen MFA-förfrågan kommer | Kontrollera att Authenticator är registrerad på https://mfa.swedin.example |
+| Ingen MFA-förfrågan kommer | Kontrollera att Authenticator är registrerad på https://mfa.swedin.flyg |
 | Admin-profilen nekar inloggning | Kontrollera att FIDO2-nyckeln är registrerad och att PKG-T-VPN-ADMIN är attesterat |
-| Allt annat | Servicedesk, anknytning 100 eller servicedesk@swedin.example, dygnet runt |
+| Allt annat | Servicedesk, anknytning 100 eller servicedesk@swedin.flyg, dygnet runt |
 
 ## Länkar
 
-- Beställ VPN: https://omada.swedin.example/paket/PKG-T-VPN
-- Beställ Admin-VPN: https://omada.swedin.example/paket/PKG-T-VPN-ADMIN
-- Status för VPN-tjänsten: https://status.swedin.example/vpn
-- Riktlinjer för distansarbete: https://intranat.swedin.example/distansarbete
+- Beställ VPN: https://omada.swedin.flyg/paket/PKG-T-VPN
+- Beställ Admin-VPN: https://omada.swedin.flyg/paket/PKG-T-VPN-ADMIN
+- Status för VPN-tjänsten: https://status.swedin.flyg/vpn
+- Riktlinjer för distansarbete: https://intranat.swedin.flyg/distansarbete

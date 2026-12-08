@@ -10,8 +10,8 @@ Servicedesktekniker är den första kontaktvägen till IT för alla medarbetare 
 | --- | --- |
 | Enhet | Användarservice |
 | Grupp | Servicedesk (1st line), 15 medarbetare |
-| Närmaste chef | Maria Lundgren (maria.lundgren@swedin.se), gruppchef |
-| Enhetschef | Deepa Patel (deepa.patel@swedin.se) |
+| Närmaste chef | Maria Lundgren (maria.lundgren@swedin.flyg), gruppchef |
+| Enhetschef | Deepa Patel (deepa.patel@swedin.flyg) |
 | Arbetstid | Schema med dag-, kvälls- och helgpass |
 | Placering | Huvudkontoret i Edsbyn, med möjlighet till distansarbete; vissa pass på plats i terminalen |
 

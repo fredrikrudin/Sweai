@@ -17,48 +17,48 @@ Attesten beror på innehållet:
 
 Paket med administratörsroller eller säkerhetsprövning omprövas var sjätte månad, övriga var tolfte.
 
-Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `Roll_till_paket.csv`. Länkarna går till den fiktiva Omada-portalen på `swedin.example`.
+Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `Roll_till_paket.csv`. Länkarna går till den fiktiva Omada-portalen på `swedin.flyg`.
 
 ## Alla paket
 
 | Paket-ID | Paket | Typ | Målgrupp | Antal | Attest | Säkerhetsprövning | Ledtid | Omprövning | Beställ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PKG-GRUND-IT | Grundpaket IT | Grundpaket | Alla i IT | 12 | Ingen (automatiskt) | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-GRUND-IT) |
-| PKG-R-SD | Rollpaket Servicedesk (1st line) | Rollpaket | Servicedesk (1st line) | 8 | Chef och systemägare | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-SD) |
-| PKG-R-KLI | Rollpaket Klient och arbetsplats | Rollpaket | Klient och arbetsplats | 5 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-KLI) |
-| PKG-R-TERM | Rollpaket Teknisk support i terminal | Rollpaket | Teknisk support i terminal | 10 | Chef och systemägare | Nej | 7 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-TERM) |
-| PKG-R-MOB | Rollpaket Mobila enheter | Rollpaket | Mobila enheter | 3 | Chef och systemägare | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-MOB) |
-| PKG-R-NAT | Rollpaket Nätverk och kommunikation | Rollpaket | Nätverk och kommunikation | 9 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-NAT) |
-| PKG-R-SRV | Rollpaket Server, lagring och moln | Rollpaket | Server, lagring och moln | 6 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-SRV) |
-| PKG-R-IAM | Rollpaket Identitet och behörighet | Rollpaket | Identitet och behörighet | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-IAM) |
-| PKG-R-DC | Rollpaket Driftcentral 24/7 | Rollpaket | Driftcentral 24/7 | 11 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-DC) |
-| PKG-R-FIS | Rollpaket Flyginformation och skyltning | Rollpaket | Flyginformation och skyltning | 10 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-FIS) |
-| PKG-R-GATE | Rollpaket Incheckning och gate | Rollpaket | Incheckning och gate | 8 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-GATE) |
-| PKG-R-BAG | Rollpaket Bagagesystem | Rollpaket | Bagagesystem | 6 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-BAG) |
-| PKG-R-PASS | Rollpaket Passer- och säkerhetssystem | Rollpaket | Passer- och säkerhetssystem | 9 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-PASS) |
-| PKG-R-EKHR | Rollpaket Ekonomi- och HR-system | Rollpaket | Ekonomi- och HR-system | 7 | Chef och systemägare | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-EKHR) |
-| PKG-R-INT | Rollpaket Integration | Rollpaket | Integration | 8 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-INT) |
-| PKG-R-DEV | Rollpaket Utveckling | Rollpaket | Utveckling | 5 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-DEV) |
-| PKG-R-DATA | Rollpaket Data, analys och AI | Rollpaket | Data, analys och AI | 9 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-DATA) |
-| PKG-R-INC | Rollpaket Incident och problem | Rollpaket | Incident och problem | 3 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-INC) |
-| PKG-R-CHG | Rollpaket Ändring och CAB | Rollpaket | Ändring och CAB | 3 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-CHG) |
-| PKG-R-REL | Rollpaket Release | Rollpaket | Release | 3 | Chef | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-REL) |
-| PKG-R-CMDB | Rollpaket CMDB och konfiguration | Rollpaket | CMDB och konfiguration | 3 | Chef och systemägare | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-CMDB) |
-| PKG-R-SEC | Rollpaket IT-säkerhet | Rollpaket | IT-säkerhet | 8 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-SEC) |
-| PKG-R-ARK | Rollpaket Arkitektur | Rollpaket | Arkitektur | 4 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-ARK) |
-| PKG-R-GOV | Rollpaket Styrning och leverantörer | Rollpaket | Styrning och leverantörer | 4 | Chef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-R-GOV) |
-| PKG-P-EDS | Flygplatspaket Edsbyn | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-EDS) |
-| PKG-P-ORE | Flygplatspaket Öregrund | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-ORE) |
-| PKG-P-BOH | Flygplatspaket Bohus | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-P-BOH) |
-| PKG-T-ADMIN | Tillägg adminkonto | Tilläggspaket | Tekniker med administratörsroll | 1 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-ADMIN) |
-| PKG-T-JOUR | Tillägg jour och beredskap | Tilläggspaket | Alla som går jour | 4 | Chef, systemägare och säkerhetschef | Ja | 15 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-JOUR) |
-| PKG-T-FLYGSIDA | Tillägg flygsidan | Tilläggspaket | Tekniker som arbetar på flygsidan | 3 | Chef, systemägare och säkerhetschef | Ja | 20 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-FLYGSIDA) |
-| PKG-T-CAB | Tillägg CAB-medlem | Tilläggspaket | Utsedda CAB-representanter | 2 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-CAB) |
-| PKG-T-AI | Tillägg AI och Copilot | Tilläggspaket | Medarbetare som arbetar med AI | 2 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-AI) |
-| PKG-T-CHEF | Tillägg chef | Tilläggspaket | Grupp- och enhetschefer | 4 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-CHEF) |
-| PKG-T-VPN | Tillägg distansarbete (VPN) | Tilläggspaket | Medarbetare som arbetar hemifrån | 1 | Chef | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-VPN) |
-| PKG-T-VPN-ADMIN | Tillägg distansarbete för administratörer (VPN) | Tilläggspaket | Administratörer som arbetar hemifrån | 2 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-VPN-ADMIN) |
-| PKG-T-KRIS | Tillägg krisledning | Tilläggspaket | Utsedda i krisledningsgruppen | 2 | Chef, systemägare och säkerhetschef | Ja | 20 | 6 månader | [Beställ](https://omada.swedin.example/paket/PKG-T-KRIS) |
+| PKG-GRUND-IT | Grundpaket IT | Grundpaket | Alla i IT | 12 | Ingen (automatiskt) | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-GRUND-IT) |
+| PKG-R-SD | Rollpaket Servicedesk (1st line) | Rollpaket | Servicedesk (1st line) | 8 | Chef och systemägare | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-SD) |
+| PKG-R-KLI | Rollpaket Klient och arbetsplats | Rollpaket | Klient och arbetsplats | 5 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-KLI) |
+| PKG-R-TERM | Rollpaket Teknisk support i terminal | Rollpaket | Teknisk support i terminal | 10 | Chef och systemägare | Nej | 7 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-TERM) |
+| PKG-R-MOB | Rollpaket Mobila enheter | Rollpaket | Mobila enheter | 3 | Chef och systemägare | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-MOB) |
+| PKG-R-NAT | Rollpaket Nätverk och kommunikation | Rollpaket | Nätverk och kommunikation | 9 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-NAT) |
+| PKG-R-SRV | Rollpaket Server, lagring och moln | Rollpaket | Server, lagring och moln | 6 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-SRV) |
+| PKG-R-IAM | Rollpaket Identitet och behörighet | Rollpaket | Identitet och behörighet | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-IAM) |
+| PKG-R-DC | Rollpaket Driftcentral 24/7 | Rollpaket | Driftcentral 24/7 | 11 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-DC) |
+| PKG-R-FIS | Rollpaket Flyginformation och skyltning | Rollpaket | Flyginformation och skyltning | 10 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-FIS) |
+| PKG-R-GATE | Rollpaket Incheckning och gate | Rollpaket | Incheckning och gate | 8 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-GATE) |
+| PKG-R-BAG | Rollpaket Bagagesystem | Rollpaket | Bagagesystem | 6 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-BAG) |
+| PKG-R-PASS | Rollpaket Passer- och säkerhetssystem | Rollpaket | Passer- och säkerhetssystem | 9 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-PASS) |
+| PKG-R-EKHR | Rollpaket Ekonomi- och HR-system | Rollpaket | Ekonomi- och HR-system | 7 | Chef och systemägare | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-EKHR) |
+| PKG-R-INT | Rollpaket Integration | Rollpaket | Integration | 8 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-INT) |
+| PKG-R-DEV | Rollpaket Utveckling | Rollpaket | Utveckling | 5 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-DEV) |
+| PKG-R-DATA | Rollpaket Data, analys och AI | Rollpaket | Data, analys och AI | 9 | Chef, systemägare och säkerhetschef | Ja | 15 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-DATA) |
+| PKG-R-INC | Rollpaket Incident och problem | Rollpaket | Incident och problem | 3 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-INC) |
+| PKG-R-CHG | Rollpaket Ändring och CAB | Rollpaket | Ändring och CAB | 3 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-CHG) |
+| PKG-R-REL | Rollpaket Release | Rollpaket | Release | 3 | Chef | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-REL) |
+| PKG-R-CMDB | Rollpaket CMDB och konfiguration | Rollpaket | CMDB och konfiguration | 3 | Chef och systemägare | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-CMDB) |
+| PKG-R-SEC | Rollpaket IT-säkerhet | Rollpaket | IT-säkerhet | 8 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-SEC) |
+| PKG-R-ARK | Rollpaket Arkitektur | Rollpaket | Arkitektur | 4 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-ARK) |
+| PKG-R-GOV | Rollpaket Styrning och leverantörer | Rollpaket | Styrning och leverantörer | 4 | Chef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-GOV) |
+| PKG-P-EDS | Flygplatspaket Edsbyn | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-P-EDS) |
+| PKG-P-ORE | Flygplatspaket Öregrund | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-P-ORE) |
+| PKG-P-BOH | Flygplatspaket Bohus | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-P-BOH) |
+| PKG-T-ADMIN | Tillägg adminkonto | Tilläggspaket | Tekniker med administratörsroll | 1 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-ADMIN) |
+| PKG-T-JOUR | Tillägg jour och beredskap | Tilläggspaket | Alla som går jour | 4 | Chef, systemägare och säkerhetschef | Ja | 15 | 6 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-JOUR) |
+| PKG-T-FLYGSIDA | Tillägg flygsidan | Tilläggspaket | Tekniker som arbetar på flygsidan | 3 | Chef, systemägare och säkerhetschef | Ja | 20 | 6 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-FLYGSIDA) |
+| PKG-T-CAB | Tillägg CAB-medlem | Tilläggspaket | Utsedda CAB-representanter | 2 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-CAB) |
+| PKG-T-AI | Tillägg AI och Copilot | Tilläggspaket | Medarbetare som arbetar med AI | 2 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-AI) |
+| PKG-T-CHEF | Tillägg chef | Tilläggspaket | Grupp- och enhetschefer | 4 | Chef | Nej | 2 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-CHEF) |
+| PKG-T-VPN | Tillägg distansarbete (VPN) | Tilläggspaket | Medarbetare som arbetar hemifrån | 1 | Chef | Nej | 1 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-VPN) |
+| PKG-T-VPN-ADMIN | Tillägg distansarbete för administratörer (VPN) | Tilläggspaket | Administratörer som arbetar hemifrån | 2 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-VPN-ADMIN) |
+| PKG-T-KRIS | Tillägg krisledning | Tilläggspaket | Utsedda i krisledningsgruppen | 2 | Chef, systemägare och säkerhetschef | Ja | 20 | 6 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-T-KRIS) |
 
 ## Vilka paket varje roll får
 

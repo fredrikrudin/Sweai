@@ -1,6 +1,6 @@
 # Säkerhetsprövning och registerkontroll – SweDin Airports
 
-SweDin Airports bedriver säkerhetskänslig verksamhet, eftersom flygplatserna är samhällsviktiga. Vissa befattningar placeras därför i säkerhetsklass och kräver registerkontroll. Rutinen nedan är påhittad och tillhör TÄNK-tävlingen. Lagstiftningen den hänvisar till finns på riktigt. Adresserna använder domänen `swedin.example` och leder aldrig någonstans.
+SweDin Airports bedriver säkerhetskänslig verksamhet, eftersom flygplatserna är samhällsviktiga. Vissa befattningar placeras därför i säkerhetsklass och kräver registerkontroll. Rutinen nedan är påhittad och tillhör TÄNK-tävlingen. Lagstiftningen den hänvisar till finns på riktigt. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
 
 **Kortversion:** Har din befattning en säkerhetsklass måste säkerhetsprövningen vara klar innan du får tillgång till system med säkerhetsskydd. Det tar ungefär 15–20 arbetsdagar. Fram till dess arbetar du med allt annat, och din chef planerar vad du gör under tiden.
 
@@ -34,8 +34,8 @@ Vilken säkerhetsklass en person har och hur långt registerkontrollen har kommi
 
 ### Chefen
 
-1. Kontrollera i befattningsförteckningen om rollen har säkerhetsklass: https://intranat.swedin.example/sakerhetsskydd/befattningar
-2. Anmäl den nyanställda till säkerhetsenheten via https://servicenow.swedin.example/sp?id=sakerhetsprovning så snart anställningsavtalet är klart, och helst minst fyra veckor före start.
+1. Kontrollera i befattningsförteckningen om rollen har säkerhetsklass: https://intranat.swedin.flyg/sakerhetsskydd/befattningar
+2. Anmäl den nyanställda till säkerhetsenheten via https://servicenow.swedin.flyg/sp?id=sakerhetsprovning så snart anställningsavtalet är klart, och helst minst fyra veckor före start.
 3. Planera de första veckorna så att den nyanställda arbetar med kontorssystem, utbildningar och medlyssning tills prövningen är klar.
 4. Beställ rollpaketet i Omada som vanligt. Behörigheter till system med säkerhetsskydd ligger kvar som *väntar på säkerhetsprövning* och aktiveras först när statusen är Genomförd.
 
@@ -43,15 +43,15 @@ Vilken säkerhetsklass en person har och hur långt registerkontrollen har kommi
 
 1. Fyll i **samtycke till registerkontroll** när säkerhetsenheten skickar det. Utan samtycke kan kontrollen inte göras.
 2. Boka säkerhetsprövningsintervjun med säkerhetsenheten i Edsbyn. För säkerhetsklass 2 är intervjun obligatorisk.
-3. Gå LIS-utbildningen och säkerhetsskyddsutbildningen: https://utbildning.swedin.example/sakerhetsskydd
+3. Gå LIS-utbildningen och säkerhetsskyddsutbildningen: https://utbildning.swedin.flyg/sakerhetsskydd
 4. Under tiden kan du inte få passerkort till flygsidan och inte nå system med säkerhetsskydd. Du kan arbeta med allt annat.
 
 ### Om något dröjer
 
-- Status *Ej påbörjad* en vecka efter start: kontakta sakerhetsprovning@swedin.example.
+- Status *Ej påbörjad* en vecka efter start: kontakta sakerhetsprovning@swedin.flyg.
 - Säkerhetsenheten lämnar aldrig ut skäl eller detaljer om en prövning, varken till kollegor eller till 007. Frågor om ett beslut går bara till säkerhetsenheten och närmaste chef.
 
 ## Kontakt
 
-- Säkerhetsenheten, huvudkontoret i Edsbyn: sakerhetsprovning@swedin.example
-- Befattningsförteckning och rutiner: https://intranat.swedin.example/sakerhetsskydd
+- Säkerhetsenheten, huvudkontoret i Edsbyn: sakerhetsprovning@swedin.flyg
+- Befattningsförteckning och rutiner: https://intranat.swedin.flyg/sakerhetsskydd

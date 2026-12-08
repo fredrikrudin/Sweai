@@ -1,0 +1,73 @@
+# 007 – onboarding på IT hos SweDin Airports
+
+Material till TÄNK-tävlingen: "Designa AI-agenter med TÄNK-modellen".
+
+**Allt är påhittat.** Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
+
+## Caset på en minut
+
+**007** är en onboardingagent i Copilot Studio. Den hjälper nyanställda på IT från första dagen fram till *startbanan*, alltså tills de kan ta egna arbetsuppgifter. Den nyanställda väljer grupp och flygplats och får då:
+
+- en checklista med behörigheter, sorterad så att det som har längst ledtid kommer först
+- det som gäller på den egna flygplatsen
+- uppgift om vem man kontaktar om ett system.
+
+Agenten delar inte ut behörigheter och hanterar inga personuppgifter.
+
+**Den viktigaste insikten (K):** 007 kan inte korta säkerhetsprövningen, som tar 15–20 dagar för flygplatssystemen. Men den kan se till att beställningen görs dag 1 i stället för vecka 2. Agenten visar dessutom själv var dokumentationen saknas.
+
+## Innehåll
+
+| Fil | Vad den innehåller |
+| --- | --- |
+| `01_TANK_Canvas_007.docx` | TÄNK-canvasen ifylld för 007, med T, Ä, N och K samt kontrollpunkterna |
+| `02_Organisation_och_system.xlsx` | Hela datamängden på fem flikar: Medarbetare (150 fiktiva personer), Systemregister (59 system med klassning enligt LIS), Behörighet per roll, Flygbolag och Flygplatser |
+| `03_Systemdokumentation.docx` | Dokumentation enligt ISO/IEC 27001:2022 med klassning enligt LIS (K/R/T 0–3, enligt MSB:s metodstöd) för fem centrala system |
+| `04_Befattningsbeskrivning_Servicedesktekniker.docx` | Roll- och befattningsbeskrivning, behörigheter och vägen till startbanan |
+| `05_Cheatsheet_007_Copilot_Studio.docx` | Så bygger ni 007: fält, kunskapskällor, startfrågor, testpromptar och tips |
+| `kunskapskallor_007/` | Färdiga filer att ladda upp i Copilot Studio, plus instruktionstexten i `007_instruktioner.txt` |
+| `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
+
+## Bygg 007 i Copilot Studio på 10 minuter
+
+1. Skapa en ny agent och ge den namnet **007**.
+2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
+3. Ladda upp de fem filerna under **Knowledge**: Behorighet_per_roll.xlsx, Systemregister.xlsx, Flygplatser.docx, 03_Systemdokumentation.docx och 04_Befattningsbeskrivning_Servicedesktekniker.docx. Ge varje källa en beskrivning enligt cheatsheetet.
+4. Lägg in startfrågorna från cheatsheetet.
+5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
+
+Ladda **inte** upp fliken Medarbetare. Agenten behöver bara roller, inte namn.
+
+## SweDin Airports
+
+Huvudkontoret ligger i Edsbyn, och bolaget driver tre flygplatser. Alla systemägare och systemförvaltare sitter på huvudkontoret.
+
+| Flygplats | Trafik | IT på plats |
+| --- | --- | --- |
+| Edsbyn (huvudkontor) | Dygnet runt, med charter | Servicedesk och driftcentral dygnet runt |
+| Öregrund | 06–22 | 2 fälttekniker dagtid |
+| Bohus | 05.30–23 | 3 fälttekniker dagtid |
+
+| Flygbolag | Bas | Utrikes |
+| --- | --- | --- |
+| Hälsinge Air | Edsbyn | Oslo, Helsingfors, Köpenhamn |
+| Skärgårdsvingar | Öregrund | Mariehamn, Åbo, Tallinn, Riga |
+| Nordstjärnan Charter | Edsbyn | Gran Canaria, Antalya, Chania, Hurghada, Alicante, Málaga, Phuket (vinter) |
+
+## IT-avdelningen (150 personer)
+
+- **IT-chef (CIO)**
+- **Stab:** IT-säkerhet, Arkitektur, Styrning och leverantörer
+- **Användarservice:** Servicedesk (1st line), Klient och arbetsplats, Teknisk support i terminal, Mobila enheter
+- **Infrastruktur och drift:** Nätverk och kommunikation; Server, lagring och moln; Identitet och behörighet; Driftcentral 24/7
+- **Flygplatssystem:** Flyginformation och skyltning, Incheckning och gate, Bagagesystem, Passer- och säkerhetssystem
+- **Verksamhetssystem:** Ekonomi- och HR-system; Integration; Utveckling; Data, analys och AI
+- **IT-servicestyrning:** Incident och problem, Ändring och CAB, Release, CMDB och konfiguration
+
+## Kända luckor (till K-rutan)
+
+- Det finns bara en befattningsbeskrivning, för servicedesk. Därför är startbanan odefinierad för 22 av 23 grupper.
+- Rollprofiler i IGA saknas för 6 av 23 grupper.
+- Säkerhetsprövning tar 15–20 dagar för flygplatssystemen.
+- Passerkort beställs utanför IGA, och processen skiljer sig mellan flygplatserna.
+- Ärendehistoriken innehåller personuppgifter i fritext och kan inte användas som källa ännu.

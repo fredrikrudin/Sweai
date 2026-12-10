@@ -33,7 +33,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `mfa/` | Fiktiv rutin för MFA-onboarding: tillfällig kod dag 1, Authenticator, nyckel (passkey), FIDO2 och vad man gör vid förlorad telefon |
 | `vpn/` | Fiktiv rutin för distansarbete: vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, beställning, första anslutningen och felsökning |
 | `sakerhetsprovning/` | Säkerhetsklasser, statusar för registerkontroll och vad chef och nyanställd gör när prövningen inte är klar, med hänvisning till säkerhetsskyddslagen |
-| `kontakter/` | E-postkatalog med adresser för alla 210 personer (förnamn.efternamn@swedin.flyg) och en lista över chefer |
+| `kontakter/` | Kontaktkatalog med e-post (förnamn.efternamn@swedin.flyg) och fiktiva mobilnummer för alla 210 personer, och en lista över chefer |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 

@@ -18,7 +18,7 @@
 | Satu Salonen | Avisningsledare | Markservice och ramp | Edsbyn | Administratör i FLY006 Avisningshantering | satu.salonen@swedin.flyg |
 | Vera Hägglund | Debiteringshandläggare | Ekonomi | Edsbyn | Administratör i FLY027 Flygplatsavgifter och debitering | vera.hagglund@swedin.flyg |
 | Jorge Sepúlveda | Personalplanerare | HR | Edsbyn | Administratör i FLY028 Personalplanering markservice | jorge.sepulveda@swedin.flyg |
-| Sofie Sandström | Parkeringsansvarig | Kommersiell verksamhet | Edsbyn | Administratör i FLY029 Parkering och taxi | sofie.sandstrom@swedin.flyg |
+| Leif Karlsson | Parkeringsansvarig | Kommersiell verksamhet | Edsbyn | Administratör i FLY029 Parkering och taxi | leif.karlsson@swedin.flyg |
 | Sofie Åberg | Flygsäkerhetschef | Flygsäkerhet och miljö | Edsbyn | Administratör i FLY024 Avvikelserapportering (SMS) | sofie.aberg@swedin.flyg |
 | Ulf Olsson | Viltansvarig | Flygsäkerhet och miljö | Edsbyn | Administratör i FLY025 Fågel- och viltrapportering | ulf.olsson@swedin.flyg |
 | Marjo Salonen | Miljöhandläggare | Flygsäkerhet och miljö | Edsbyn | Administratör i FLY026 Bullermätning och miljöövervakning | marjo.salonen@swedin.flyg |
@@ -28,7 +28,7 @@
 
 | Avdelning | Chef | E-post | Antal inklusive chef |
 | --- | --- | --- | --- |
-| Flygplatsledning | Göran Svedin | goran.svedin@swedin.flyg | 4 |
+| Flygplatsledning (driftdirektör) | Göran Svedin | goran.svedin@swedin.flyg | 4 |
 | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 8 |
 | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 18 |
 | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 11 |
@@ -38,6 +38,7 @@
 | Ekonomi | Mikael Mattsson | mikael.mattsson@swedin.flyg | 5 |
 | HR | Sofie Ek | sofie.ek@swedin.flyg | 4 |
 | Kommunikation | Kari Turunen | kari.turunen@swedin.flyg | 3 |
+| Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 4 |
 | Flygsäkerhet och miljö | Sofie Åberg | sofie.aberg@swedin.flyg | 4 |
 | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 4 |
 
@@ -133,9 +134,9 @@
 | V086 | Kari Turunen | kari.turunen@swedin.flyg | 079-9234723 | iOS | Authenticator (nummermatchning) | Kommunikationschef | Kommunikation | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2024-09-19 | 2953417074318 | Nej |
 | V087 | Nathalie Jansson | nathalie.jansson@swedin.flyg | 079-7801424 | iOS | Authenticator (nummermatchning) | Kommunikatör | Kommunikation | Kari Turunen | kari.turunen@swedin.flyg | 079-9234723 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2022-01-14 | 2945197100004 | Nej |
 | V088 | Ulla Viklund | ulla.viklund@swedin.flyg | 079-6318158 | iOS | Authenticator (nummermatchning) | Kommunikatör | Kommunikation | Kari Turunen | kari.turunen@swedin.flyg | 079-9234723 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2021-02-08 | 2993307155338 | Nej |
-| V089 | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | iOS | Authenticator + nyckel (passkey) | Parkeringsansvarig | Kommersiell verksamhet | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | Administratör i FLY029 Parkering och taxi | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-06-09 | 2970744167810 | Nej |
+| V089 | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | iOS | Authenticator (nummermatchning) | Kommersiell chef | Kommersiell verksamhet | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-06-09 | 2970744167810 | Nej |
 | V090 | Ida Wallgren | ida.wallgren@swedin.flyg | 079-0094008 | iOS | Authenticator (nummermatchning) | Affärsutvecklare | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-09-28 | 2934024530695 | Nej |
-| V091 | Leif Karlsson | leif.karlsson@swedin.flyg | 079-0571783 | Android | Authenticator (nummermatchning) | Hyresgästansvarig | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2022-03-22 | 2949501750404 | Nej |
+| V091 | Leif Karlsson | leif.karlsson@swedin.flyg | 079-0571783 | Android | Authenticator + nyckel (passkey) | Parkeringsansvarig | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | Administratör i FLY029 Parkering och taxi | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2022-03-22 | 2949501750404 | Nej |
 | V092 | Kent Östlund | kent.ostlund@swedin.flyg | 079-5524798 | iOS | Authenticator (nummermatchning) | Hyresgästansvarig | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2026-11-05 | 2901778622242 | Nej |
 | V093 | Sofie Åberg | sofie.aberg@swedin.flyg | 079-8885902 | iOS | Authenticator + nyckel (passkey) | Flygsäkerhetschef | Flygsäkerhet och miljö | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | Administratör i FLY024 Avvikelserapportering (SMS) | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2008-10-15 | 2916298394906 | Nej |
 | V094 | Ulf Olsson | ulf.olsson@swedin.flyg | 079-4489528 | iOS | Authenticator + nyckel (passkey) | Viltansvarig | Flygsäkerhet och miljö | Sofie Åberg | sofie.aberg@swedin.flyg | 079-8885902 | Edsbyn | Administratör i FLY025 Fågel- och viltrapportering | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2018-04-09 | 2992513721245 | Nej |
@@ -145,5 +146,4 @@
 | V098 | Leif Dahlgren | leif.dahlgren@swedin.flyg | 079-9210574 | iOS | Authenticator + nyckel (passkey) | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | Edsbyn | Administratör i FLY009 Körtillstånd flygsidan | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2014-09-19 | Ja | 2014-09-23 | 2968606104806 | Nej |
 | V099 | Stefan Pettersson | stefan.pettersson@swedin.flyg | 079-2773282 | iOS | Authenticator (nummermatchning) | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2020-10-14 | Ja | 2020-10-23 | 2949364793587 | Nej |
 | V100 | Björn Östlund | bjorn.ostlund@swedin.flyg | 079-7664110 | iOS | Authenticator (nummermatchning) | Säkerhetshandläggare | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2011-07-10 | Ja | 2011-08-08 | 2942850077826 | Nej |
-
 Samma data finns som `Verksamhet.xlsx`, `Verksamhet.csv` och som bladet Verksamhet i `02_Organisation_och_system.xlsx` och `Kontaktkatalog.xlsx`.

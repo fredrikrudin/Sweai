@@ -4,6 +4,7 @@ Påhittad nätverksarkitektur för SweDin Airports: vilka zoner som finns, vilka
 
 - [PortWarden NAC – nätverksåtkomst och nivåer](PortWarden_NAC.md)
 - [Förslag på säkerhetstester](Sakerhetstester.md)
+- [Mall för klassning enligt LIS, säkerhetsskyddslagen och NIS2](Mall_klassning_LIS_SSL_NIS2.md)
 
 All data finns som CSV i den här mappen, samlad i `Sakerhet.xlsx` och som egna blad i `02_Organisation_och_system.xlsx`. Systemlistorna (systemregister, flygsystem, externa appar och SaaS) har fått kolumnen *Zon*.
 

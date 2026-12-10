@@ -75,6 +75,16 @@ Huvudkontoret ligger i Edsbyn, och bolaget driver tre flygplatser. Alla systemä
 - **Verksamhetssystem:** Ekonomi- och HR-system; Integration; Utveckling; Data, analys och AI
 - **IT-servicestyrning:** Incident och problem, Ändring och CAB, Release, CMDB och konfiguration
 
+## Licenser
+
+| Licens | Antal | Vilka |
+| --- | --- | --- |
+| Microsoft 365 E5 | 242 | All IT-personal (210), chefer, verksamhetsadministratörer, ledningscentralen och säkerhetsenheten |
+| Microsoft 365 F3 | 68 | Övrig personal i verksamheten, till exempel säkerhetskontrollanter, brandmän, rampagenter och kundvärdar |
+| Microsoft Entra ID P1 | 21 | Sys-adm-kontona (fornamn.efternamn@swedin.onmicro.flyg) |
+
+Licenserna finns i kolumnerna *Licens* och *Licens adm-konto*. Gäster har inga egna licenser.
+
 ## Kända luckor
 
 - Det finns bara en befattningsbeskrivning, för servicedesk. Därför är startbanan odefinierad för 22 av 23 grupper.

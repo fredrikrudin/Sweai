@@ -17,21 +17,22 @@
 
 ## Syfte
 
-syfte
+Leder gruppen Servicedesk (1st line), som ansvarar för första linjens support i telefon, chatt och portal. Har personal-, budget- och arbetsmiljöansvar och ser till att gruppen levererar enligt avtalade servicenivåer.
 
 ## Huvuduppgifter
 
-- u
-- p
-- p
-- g
+- Planerar bemanning, kompetens och schema i gruppen
+- Attesterar behörighetsbeställningar för gruppens medarbetare i Omada
+- Följer upp ärenden, servicenivåer och risker och rapporterar till enhetschefen
+- Leder introduktion av nyanställda och utser fadder
+- Deltar i CAB och i större incidenter som rör gruppens system
 
 ## Kompetens och krav
 
-- k
-- o
-- m
-- p
+- Erfarenhet av ledarskap i IT-verksamhet
+- God kunskap om gruppens område: första linjens support i telefon, chatt och portal
+- ITIL Foundation
+- Grundkunskap om LIS, säkerhetsskyddslagen och NIS2
 
 ## Behov av behörighet
 

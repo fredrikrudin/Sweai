@@ -9,13 +9,13 @@ Mappen innehåller färdiga filer att ladda upp i Copilot Studio när man bygger
 | --- | --- | --- |
 | Behörighet per roll | Behorighet_per_roll.xlsx | Vilka system och behörigheter varje IT-grupp behöver, hur de beställs och ledtid i dagar |
 | Nyanställda | Nyanstallda.xlsx | 60 fiktiva nyanställda med grupp, chef, flygplats, startdatum, paket, sista beställningsdag och status |
-| Medarbetare | Medarbetare.xlsx | 150 fiktiva medarbetare på IT med titel, grupp och närmaste chef |
+| Medarbetare | Medarbetare.xlsx | 80 fiktiva medarbetare på IT med titel, grupp och närmaste chef |
 | Externa applikationer | Externa_applikationer.xlsx | 15 externa appar och leverantörsportaler med MFA-metod, vem som skapar kontot och ledtid |
 | MFA för nyanställda | MFA_onboarding.docx | Hur man registrerar MFA dag 1: tillfällig kod, Authenticator, nyckel (passkey) och FIDO2, samt vad man gör om telefonen försvinner |
 | Distansarbete och VPN | VPN_instruktion.docx | Vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, hur VPN beställs och kommer igång, samt felsökning |
 | Säkerhetsprövning och registerkontroll | Sakerhetsprovning_och_registerkontroll.docx | Säkerhetsklasser, statusar för registerkontroll och vad man gör om prövningen inte är klar |
 | Gäster | Gaster.xlsx | 40 fiktiva gäster (konsulter, leverantörer, flygbolag, revisorer) med bolag, roll, värd, gästpaket, giltighet och MFA |
-| Verksamhet | Verksamhet.xlsx | 100 fiktiva medarbetare utanför IT med chef, placering och verksamhetsadministratörer per system |
+| Verksamhet | Verksamhet.xlsx | 176 fiktiva medarbetare utanför IT, varav 76 flyttade från IT, med chef, grupp, placering och verksamhetsadministratörer per system |
 | SaaS-tjänster | SaaS_tjanster.xlsx | 5 molntjänster med SSO, licenser, verksamhetsägare och systemförvaltare |
 | Behörighetspaket | Behorighetspaket.xlsx | Paket som samlar behörigheter per roll, flygplats och tillägg, med attest, ledtid och beställningslänk |
 | Behörighet per roll – flygsystem | Behorighet_per_roll_flygsystem.xlsx | Vilka av de 30 flygsystemen varje IT-grupp behöver, med beställningslänk och ledtid |

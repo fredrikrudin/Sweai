@@ -157,6 +157,22 @@ PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS048;Licenshantering;Licensanal
 PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS049;Upphandling och avtal;Handläggare;2;Nej
 PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS046;E-handel och inköp;Attestant;2;Nej
 PKG-R-GOV;Rollpaket Styrning och leverantörer;SYS043;Affärssystem;Attestant;5;Nej
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS032;Säkerhetsövervakning (SIEM);Responder;7;Ja
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS033;Sårbarhetsskanning;Administratör;5;Ja
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS031;Skydd för klienter och servrar;Säkerhetsoperatör;3;Nej
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS021;Loggplattform;Power user;3;Nej
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS025;Brandväggshantering;Läsbehörighet;7;Ja
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS024;Nätverksåtkomstkontroll;Helpdesk;5;Ja
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS022;Nätverksövervakning;Läsbehörighet;3;Nej
+PKG-R-CYB;Rollpaket Cybersäkerhet;SYS010;Privilegierade konton (PAM);Användare av adminkonto;5;Ja
+PKG-R-CYB;Rollpaket Cybersäkerhet;FLY011;Säkerhetskontroll, skannerhantering;Övervakning;20;Ja
+PKG-R-CYB;Rollpaket Cybersäkerhet;FLY023;Krisledning och beredskap;Läsbehörighet;15;Ja
+PKG-R-DPO;Rollpaket Dataskydd;SYS034;Informationsskydd;Granskare;3;Nej
+PKG-R-DPO;Rollpaket Dataskydd;SYS049;Upphandling och avtal;Läsbehörighet;2;Nej
+PKG-R-DPO;Rollpaket Dataskydd;SYS047;Arkitekturregister;Läsare;1;Nej
+PKG-R-DPO;Rollpaket Dataskydd;SYS021;Loggplattform;Sökanvändare;3;Nej
+PKG-R-DPO;Rollpaket Dataskydd;SYS040;Rapportering och analys;Läsare;1;Nej
+PKG-R-DPO;Rollpaket Dataskydd;FLY024;Avvikelserapportering (SMS);Utredare;0;Nej
 PKG-P-EDS;Flygplatspaket Edsbyn;SYS058;Passersystem;Tillträde zon kontor och terminal Edsbyn;5;Nej
 PKG-P-EDS;Flygplatspaket Edsbyn;FLY009;Körtillstånd flygsidan;Sökande;2;Nej
 PKG-P-EDS;Flygplatspaket Edsbyn;FLY014;Högtalarsystem och utrop (PA);Utropare;3;Nej

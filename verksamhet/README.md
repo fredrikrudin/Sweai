@@ -1,11 +1,20 @@
 # Verksamhet – SweDin Airports
 
-100 påhittade medarbetare som arbetar på flygplatserna men inte på IT, till exempel inom säkerhetskontroll, räddningstjänst, terminal, ramp, teknik, ledningscentral och stödfunktioner. De har samma kolumner som IT-personalen: e-post, mobil, mobiltyp, MFA, chef, placering, distansarbete, säkerhetsklass, registerkontroll, säkerhetskontroll med datum och badgenummer.
+176 påhittade medarbetare som arbetar på flygplatserna men inte på IT-avdelningen, till exempel inom säkerhetskontroll, räddningstjänst, terminal, ramp, teknik, ledningscentral, flygplatssystem, digitalisering och stödfunktioner. De har samma kolumner som IT-personalen: e-post, mobil, mobiltyp, MFA, chef, placering, distansarbete, säkerhetsklass, registerkontroll, säkerhetskontroll med datum och badgenummer. Kolumnen *Grupp* visar gruppen inom avdelningen.
 
-- **Placering:** 71 i Edsbyn, 15 i Bohus och 14 i Öregrund.
-- **MFA:** Personal på flygsidan utan tjänstetelefon har FIDO2-nyckel, kontorspersonal har Authenticator och de med adminroll har nyckel (passkey).
-- **Mobiltyp:** 80 iOS och 20 Android.
-- **Sys-adm-konto:** Ingen har ett sådant; det är bara för IT.
+76 av dem flyttades från IT-avdelningen, som minskades till 80 medarbetare. De behåller sina ID (P-nummer), titlar, grupper, licenser och behörighetspaket:
+
+- **Flygplatssystem** (ny avdelning, 25): flyginformation och skyltning, incheckning och gate, bagagesystem samt passer- och säkerhetssystem. Leds av chefen för flygplatssystem under driftdirektören.
+- **Digitalisering och verksamhetssystem** (ny avdelning, 25): ekonomi- och HR-system, integration, utveckling samt data, analys och AI.
+- **Driftcentral 24/7** (12) ingår nu i Ledningscentral (APOC), **Teknisk support i terminal** (7) i Teknik och fastighet och **Styrning och leverantörer** (6) i Ekonomi.
+- En enterprisearkitekt är nu verksamhetsarkitekt i Flygplatsledning.
+
+Sammanställning:
+
+- **Avdelningar:** Flygplatssystem (25), Digitalisering och verksamhetssystem (25), Ledningscentral (APOC) (20), Säkerhetskontroll (18), Teknik och fastighet (16), Terminal och kundservice (13), Markservice och ramp (13), Räddningstjänst (11), Ekonomi (11), Flygplatsledning (5), HR (4), Kommersiell verksamhet (4), Flygsäkerhet och miljö (4), Säkerhetsenhet (4), Kommunikation (3).
+- **Placering:** 147 i Edsbyn, 15 i Bohus, 14 i Öregrund.
+- **Mobiltyp:** 137 iOS, 39 Android.
+- **Sys-adm-konto:** 4 har ett, alla bland dem som flyttades från IT. Verksamhetsadministratörerna nedan har inget, vilket är ett känt fel att testa.
 
 ## Verksamhetsadministratörer
 
@@ -146,6 +155,82 @@
 | V098 | Leif Dahlgren | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | Edsbyn | Microsoft 365 E5 | leif.dahlgren@swedin.flyg |
 | V099 | Stefan Pettersson | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | Edsbyn | Microsoft 365 E5 | stefan.pettersson@swedin.flyg |
 | V100 | Björn Östlund | Säkerhetshandläggare | Säkerhetsenhet | Mikael Sandström | Edsbyn | Microsoft 365 E5 | bjorn.ostlund@swedin.flyg |
+| P010 | Yousef Khalil | Verksamhetsarkitekt | Flygplatsledning | Göran Svedin | Edsbyn | Microsoft 365 E5 | yousef.khalil@swedin.flyg |
+| P014 | Ulrika Laaksonen | Chef styrning och leverantörer | Ekonomi | Mikael Mattsson | Edsbyn | Microsoft 365 E5 | ulrika.laaksonen@swedin.flyg |
+| P015 | Yousef Mansour | IT-controller | Ekonomi | Ulrika Laaksonen | Edsbyn | Microsoft 365 E5 | yousef.mansour@swedin.flyg |
+| P016 | Burak Aydin | IT-controller | Ekonomi | Ulrika Laaksonen | Edsbyn | Microsoft 365 E5 | burak.aydin@swedin.flyg |
+| P017 | Ida Björk | Avtals- och leverantörsansvarig | Ekonomi | Ulrika Laaksonen | Edsbyn | Microsoft 365 E5 | ida.bjork@swedin.flyg |
+| P018 | Oskar Sundqvist | Avtals- och leverantörsansvarig | Ekonomi | Ulrika Laaksonen | Edsbyn | Microsoft 365 E5 | oskar.sundqvist@swedin.flyg |
+| P019 | Baran Kaya | Licensansvarig | Ekonomi | Ulrika Laaksonen | Edsbyn | Microsoft 365 E5 | baran.kaya@swedin.flyg |
+| P044 | Aino Virtanen | Gruppchef | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 E5 | aino.virtanen@swedin.flyg |
+| P045 | Dragan Jovanović | Fälttekniker | Teknik och fastighet | Aino Virtanen | Edsbyn | Microsoft 365 E5 | dragan.jovanovic@swedin.flyg |
+| P046 | Anan Pham | Fälttekniker | Teknik och fastighet | Aino Virtanen | Edsbyn | Microsoft 365 E5 | anan.pham@swedin.flyg |
+| P047 | Linh Nguyen | Fälttekniker | Teknik och fastighet | Aino Virtanen | Edsbyn | Microsoft 365 E5 | linh.nguyen@swedin.flyg |
+| P048 | Johanna Björk | Fälttekniker | Teknik och fastighet | Aino Virtanen | Edsbyn | Microsoft 365 E5 | johanna.bjork@swedin.flyg |
+| P049 | Sanjay Patel | Fälttekniker | Teknik och fastighet | Aino Virtanen | Edsbyn | Microsoft 365 E5 | sanjay.patel@swedin.flyg |
+| P050 | Amra Kovačević | Fälttekniker | Teknik och fastighet | Aino Virtanen | Edsbyn | Microsoft 365 E5 | amra.kovacevic@swedin.flyg |
+| P078 | Hao Li | Gruppchef | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | hao.li@swedin.flyg |
+| P079 | Linnea Dahl | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | linnea.dahl@swedin.flyg |
+| P080 | Karin Hedlund | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | karin.hedlund@swedin.flyg |
+| P081 | Camila Muñoz | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | camila.munoz@swedin.flyg |
+| P082 | Martin Hedlund | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | martin.hedlund@swedin.flyg |
+| P083 | Anders Forsberg | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | anders.forsberg@swedin.flyg |
+| P084 | Oskar Hellberg | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | oskar.hellberg@swedin.flyg |
+| P085 | Per Hedlund | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | per.hedlund@swedin.flyg |
+| P086 | Anna Lindqvist | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | anna.lindqvist@swedin.flyg |
+| P087 | Yasmin Khalil | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | yasmin.khalil@swedin.flyg |
+| P088 | Lin Zhang | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | lin.zhang@swedin.flyg |
+| P089 | Rebwar Rashid | Driftoperatör | Ledningscentral (APOC) | Hao Li | Edsbyn | Microsoft 365 E5 | rebwar.rashid@swedin.flyg |
+| P090 | Elin Åkesson | Chef flygplatssystem | Flygplatssystem | Göran Svedin | Edsbyn | Microsoft 365 E5 | elin.akesson@swedin.flyg |
+| P091 | Rahul Reddy | Gruppchef | Flygplatssystem | Elin Åkesson | Edsbyn | Microsoft 365 E5 | rahul.reddy@swedin.flyg |
+| P092 | Nikos Papadopoulos | Systemförvaltare | Flygplatssystem | Rahul Reddy | Edsbyn | Microsoft 365 E5 | nikos.papadopoulos@swedin.flyg |
+| P093 | Daniel Dahl | Systemtekniker | Flygplatssystem | Rahul Reddy | Edsbyn | Microsoft 365 E5 | daniel.dahl@swedin.flyg |
+| P094 | Gustav Westerlund | Systemförvaltare | Flygplatssystem | Rahul Reddy | Edsbyn | Microsoft 365 E5 | gustav.westerlund@swedin.flyg |
+| P095 | Omar Saleh | Systemtekniker | Flygplatssystem | Rahul Reddy | Edsbyn | Microsoft 365 E5 | omar.saleh@swedin.flyg |
+| P096 | Anna Hedlund | Systemförvaltare | Flygplatssystem | Rahul Reddy | Edsbyn | Microsoft 365 E5 | anna.hedlund@swedin.flyg |
+| P097 | Magnus Khalil | Gruppchef | Flygplatssystem | Elin Åkesson | Edsbyn | Microsoft 365 E5 | magnus.khalil@swedin.flyg |
+| P098 | Camilla Holm | Systemtekniker | Flygplatssystem | Magnus Khalil | Edsbyn | Microsoft 365 E5 | camilla.holm@swedin.flyg |
+| P099 | Hanna Virtanen | Systemförvaltare | Flygplatssystem | Magnus Khalil | Edsbyn | Microsoft 365 E5 | hanna.virtanen@swedin.flyg |
+| P100 | Mikael Engström | Systemtekniker | Flygplatssystem | Magnus Khalil | Edsbyn | Microsoft 365 E5 | mikael.engstrom@swedin.flyg |
+| P101 | Elin Holm | Systemförvaltare | Flygplatssystem | Magnus Khalil | Edsbyn | Microsoft 365 E5 | elin.holm@swedin.flyg |
+| P102 | Timo Heikkinen | Systemtekniker | Flygplatssystem | Magnus Khalil | Edsbyn | Microsoft 365 E5 | timo.heikkinen@swedin.flyg |
+| P103 | Mikael Bergström | Gruppchef | Flygplatssystem | Elin Åkesson | Edsbyn | Microsoft 365 E5 | mikael.bergstrom@swedin.flyg |
+| P104 | Mohamed Abdullahi | Systemtekniker bagage | Flygplatssystem | Mikael Bergström | Edsbyn | Microsoft 365 E5 | mohamed.abdullahi@swedin.flyg |
+| P105 | Burak Yilmaz | Automationsingenjör | Flygplatssystem | Mikael Bergström | Edsbyn | Microsoft 365 E5 | burak.yilmaz@swedin.flyg |
+| P106 | Krzysztof Kowalski | Systemtekniker bagage | Flygplatssystem | Mikael Bergström | Edsbyn | Microsoft 365 E5 | krzysztof.kowalski@swedin.flyg |
+| P107 | Helena Sandberg | Automationsingenjör | Flygplatssystem | Mikael Bergström | Edsbyn | Microsoft 365 E5 | helena.sandberg@swedin.flyg |
+| P108 | Anna Sundqvist | Systemtekniker bagage | Flygplatssystem | Mikael Bergström | Edsbyn | Microsoft 365 E5 | anna.sundqvist@swedin.flyg |
+| P109 | Lena Holm | Automationsingenjör | Flygplatssystem | Mikael Bergström | Edsbyn | Microsoft 365 E5 | lena.holm@swedin.flyg |
+| P110 | Timo Virtanen | Teamledare | Flygplatssystem | Elin Åkesson | Edsbyn | Microsoft 365 E5 | timo.virtanen@swedin.flyg |
+| P111 | Yonas Haile | Systemtekniker | Flygplatssystem | Timo Virtanen | Edsbyn | Microsoft 365 E5 | yonas.haile@swedin.flyg |
+| P112 | Fredrik Sundqvist | Systemförvaltare | Flygplatssystem | Timo Virtanen | Edsbyn | Microsoft 365 E5 | fredrik.sundqvist@swedin.flyg |
+| P113 | Tiina Salminen | Systemtekniker | Flygplatssystem | Timo Virtanen | Edsbyn | Microsoft 365 E5 | tiina.salminen@swedin.flyg |
+| P114 | Johanna Holm | Systemförvaltare | Flygplatssystem | Timo Virtanen | Edsbyn | Microsoft 365 E5 | johanna.holm@swedin.flyg |
+| P115 | Oskar Falk | Chef digitalisering och verksamhetssystem | Digitalisering och verksamhetssystem | Göran Svedin | Edsbyn | Microsoft 365 E5 | oskar.falk@swedin.flyg |
+| P116 | Ida Westerlund | Teamledare | Digitalisering och verksamhetssystem | Oskar Falk | Edsbyn | Microsoft 365 E5 | ida.westerlund@swedin.flyg |
+| P117 | Gustav Sjöberg | Systemförvaltare | Digitalisering och verksamhetssystem | Ida Westerlund | Edsbyn | Microsoft 365 E5 | gustav.sjoberg@swedin.flyg |
+| P118 | Matilda Lundgren | Systemförvaltare | Digitalisering och verksamhetssystem | Ida Westerlund | Edsbyn | Microsoft 365 E5 | matilda.lundgren@swedin.flyg |
+| P119 | Oskar Wiśniewski | Systemförvaltare | Digitalisering och verksamhetssystem | Ida Westerlund | Edsbyn | Microsoft 365 E5 | oskar.wisniewski@swedin.flyg |
+| P120 | Karl Holm | Systemförvaltare | Digitalisering och verksamhetssystem | Ida Westerlund | Edsbyn | Microsoft 365 E5 | karl.holm@swedin.flyg |
+| P121 | Shirin Farahani | Teamledare | Digitalisering och verksamhetssystem | Oskar Falk | Edsbyn | Microsoft 365 E5 | shirin.farahani@swedin.flyg |
+| P122 | Viktor Heikkinen | Integrationsutvecklare | Digitalisering och verksamhetssystem | Shirin Farahani | Edsbyn | Microsoft 365 E5 | viktor.heikkinen@swedin.flyg |
+| P123 | Dilan Barzani | Integrationsutvecklare | Digitalisering och verksamhetssystem | Shirin Farahani | Edsbyn | Microsoft 365 E5 | dilan.barzani@swedin.flyg |
+| P124 | Sara Rahman | Integrationsutvecklare | Digitalisering och verksamhetssystem | Shirin Farahani | Edsbyn | Microsoft 365 E5 | sara.rahman@swedin.flyg |
+| P125 | Camilla Engström | Integrationsutvecklare | Digitalisering och verksamhetssystem | Shirin Farahani | Edsbyn | Microsoft 365 E5 | camilla.engstrom@swedin.flyg |
+| P126 | Yasmin Rahman | Gruppchef | Digitalisering och verksamhetssystem | Oskar Falk | Edsbyn | Microsoft 365 E5 | yasmin.rahman@swedin.flyg |
+| P127 | Sara Bergström | Systemutvecklare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | sara.bergstrom@swedin.flyg |
+| P128 | Fredrik Hedlund | Testare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | fredrik.hedlund@swedin.flyg |
+| P129 | Martin Lindqvist | Systemutvecklare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | martin.lindqvist@swedin.flyg |
+| P130 | Arash Tehrani | Testare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | arash.tehrani@swedin.flyg |
+| P131 | Niklas Falk | Systemutvecklare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | niklas.falk@swedin.flyg |
+| P132 | Shirin Karimi | Testare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | shirin.karimi@swedin.flyg |
+| P133 | Magnus Sjöberg | Systemutvecklare | Digitalisering och verksamhetssystem | Yasmin Rahman | Edsbyn | Microsoft 365 E5 | magnus.sjoberg@swedin.flyg |
+| P134 | Dawit Haile | Gruppchef | Digitalisering och verksamhetssystem | Oskar Falk | Edsbyn | Microsoft 365 E5 | dawit.haile@swedin.flyg |
+| P135 | Dilan Rashid | Dataingenjör | Digitalisering och verksamhetssystem | Dawit Haile | Edsbyn | Microsoft 365 E5 | dilan.rashid@swedin.flyg |
+| P136 | Linnea Holm | Dataanalytiker | Digitalisering och verksamhetssystem | Dawit Haile | Edsbyn | Microsoft 365 E5 | linnea.holm@swedin.flyg |
+| P137 | Sanjay Reddy | AI-specialist | Digitalisering och verksamhetssystem | Dawit Haile | Edsbyn | Microsoft 365 E5 | sanjay.reddy@swedin.flyg |
+| P138 | Karin Forsberg | Dataingenjör | Digitalisering och verksamhetssystem | Dawit Haile | Edsbyn | Microsoft 365 E5 | karin.forsberg@swedin.flyg |
+| P139 | Ida Norberg | Dataanalytiker | Digitalisering och verksamhetssystem | Dawit Haile | Edsbyn | Microsoft 365 E5 | ida.norberg@swedin.flyg |
 
 Alla kolumner finns i `Verksamhet.csv` och `Verksamhet.xlsx`.
 
@@ -161,6 +246,7 @@ Alla kolumner finns i `Verksamhet.csv` och `Verksamhet.xlsx`.
 | MFA | MFA-metod enligt roll |
 | Titel | Befattning |
 | Avdelning | Avdelning i verksamheten |
+| Grupp | Grupp eller avdelning |
 | Närmaste chef | Närmaste chef |
 | Chefens e-post | Chefens e-post |
 | Chefens mobil | Chefens mobil |
@@ -176,6 +262,7 @@ Alla kolumner finns i `Verksamhet.csv` och `Verksamhet.xlsx`.
 | Datum säkerhetskontroll | Datum då säkerhetskontrollen blev klar |
 | Badgenummer | Passerkortets nummer, EAN-13 med prefix 29 |
 | Sys-adm-konto | Om personen har ett separat adminkonto (Ja/Nej) |
+| Sys-adm-adress | Adminkontots adress, fornamn.efternamn@swedin.onmicro.flyg |
 | Licens | Microsoft 365-licens (E5 eller F3) |
 | Licens adm-konto | Licens på adminkontot (Entra ID P1) |
 | Kostnadsställe | Kostnadsställe, KS-41xx för IT och KS-51xx för verksamheten |

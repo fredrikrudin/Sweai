@@ -17,21 +17,22 @@
 
 ## Syfte
 
-syfte
+Leder gruppen Nätverk och kommunikation, som ansvarar för LAN, WLAN, WAN, brandväggar, NAC och radio. Har personal-, budget- och arbetsmiljöansvar och ser till att gruppen levererar enligt avtalade servicenivåer.
 
 ## Huvuduppgifter
 
-- u
-- p
-- p
-- g
+- Planerar bemanning, kompetens och schema i gruppen
+- Attesterar behörighetsbeställningar för gruppens medarbetare i Omada
+- Följer upp ärenden, servicenivåer och risker och rapporterar till enhetschefen
+- Leder introduktion av nyanställda och utser fadder
+- Deltar i CAB och i större incidenter som rör gruppens system
 
 ## Kompetens och krav
 
-- k
-- o
-- m
-- p
+- Erfarenhet av ledarskap i IT-verksamhet
+- God kunskap om gruppens område: LAN, WLAN, WAN, brandväggar, NAC och radio
+- ITIL Foundation
+- Grundkunskap om LIS, säkerhetsskyddslagen och NIS2
 - Säkerhetsprövning och placering i säkerhetsklass 3 enligt säkerhetsskyddslagen (2018:585), med registerkontroll
 
 ## Behov av behörighet

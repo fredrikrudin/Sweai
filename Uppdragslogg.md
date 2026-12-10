@@ -55,6 +55,9 @@ Sammanställning av uppgifterna jag har fått i den här konversationen och vad 
 | 42 | Kontrollera att det finns aktuell md för varje område, dataset och funktion | Lade till README i `organisation/`, `systemregister/`, `flygplatser/` och `kunskapskallor_007/`, uppdaterade tabellerna med alla kolumner och en kolumnbeskrivning för varje CSV |
 | 43 | Lägg till licens | Lade till `LICENSE` med CC BY-NC 4.0 |
 | 44 | Fiktiva rollbeskrivningar, en md per roll, med behov av behörighet, IT-verktyg och åtkomst | Lade till `roller/` med 115 rollbeskrivningar och `Rollkatalog.csv`, genererade från datan i repot |
+| 45 | En grupp för cybersäkerhet med 3 personer | Lade till gruppen Cybersäkerhet i staben (teamledare, cybersäkerhetsspecialist och OT-säkerhetsspecialist) med rollpaketet PKG-R-CYB, konton, enheter och utbildningar |
+| 46 | Dataskyddsombud och 2 biträden inom IT | Lade till gruppen Dataskydd i staben med rollpaketet PKG-R-DPO |
+| 47 | Minska IT till 80 personer och flytta övriga till verksamheten | Flyttade 76 personer: enheterna Flygplatssystem och Verksamhetssystem, Driftcentral 24/7, Teknisk support i terminal, Styrning och leverantörer och en arkitekt. Verksamheten har nu 176 personer och kolumnerna Grupp och Sys-adm-adress |
 
 ## Var materialet finns
 

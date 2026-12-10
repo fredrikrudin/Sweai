@@ -75,7 +75,7 @@ Alla anställda har fått kolumnerna *Slutdatum*, *Avslutsorsak* och *Planerat r
 
 ## 3. Enheter
 
-573 enheter: datorer och mobiler för anställda, beställda enheter för nyanställda och delade enheter för frontlinjepersonal (iPad i säkerhetskontroll och terminal, handdatorer på rampen och surfplattor i räddningstjänsten). Personal med F3-licens har ingen egen dator. Modellnamnen är exempel på vanliga enheter; serienummer är påhittade. Kolumnen *NAC-nivå* visar vilken nivå enheten får i [PortWarden NAC](../sakerhet/PortWarden_NAC.md).
+573 enheter: datorer och mobiler för anställda, beställda enheter för nyanställda och delade enheter för frontlinjepersonal (iPad i säkerhetskontroll och terminal, handdatorer på rampen och surfplattor i räddningstjänsten). Personal med F3-licens har ingen egen dator. Modellnamnen är exempel på vanliga enheter; serienummer är påhittade. Kolumnen *NAC-nivå* visar vilken nivå enheten får i [PortWarden NAC](../sakerhet/PortWarden_NAC.md). Kolumnen *NAC-nivå* visar vilken nivå enheten får i [PortWarden NAC](../sakerhet/PortWarden_NAC.md).
 
 | Efterlevnad i Intune | Antal |
 | --- | --- |
@@ -90,27 +90,27 @@ Alla anställda har fått kolumnerna *Slutdatum*, *Avslutsorsak* och *Planerat r
 
 | Grupp | Typ | Regel eller underhåll | Beskrivning | Antal medlemmar |
 | --- | --- | --- | --- | --- |
-| SG-Alla-anstallda | Dynamisk | user.employeeType -eq "Anställd" | Alla anställda | 310 |
-| SG-IT | Dynamisk | user.department -startsWith "IT" | IT-avdelningen, inklusive nyanställda | 210 |
-| SG-Verksamhet | Dynamisk | user.employeeType -eq "Anställd" -and user.department -notStartsWith "IT" | Personal utanför IT | 100 |
+| SG-Alla-anstallda | Dynamisk | user.employeeType -eq "Anställd" | Alla anställda | 316 |
+| SG-IT | Dynamisk | user.department -startsWith "IT" | IT-avdelningen, inklusive nyanställda | 108 |
+| SG-Verksamhet | Dynamisk | user.employeeType -eq "Anställd" -and user.department -notStartsWith "IT" | Personal utanför IT | 208 |
 | SG-Gaster | Dynamisk | user.userType -eq "Guest" | Alla gästkonton | 40 |
-| SG-Licens-E5 | Dynamisk | user.extensionAttribute1 -eq "E5" | Tilldelar Microsoft 365 E5 (gruppbaserad licens) | 242 |
+| SG-Licens-E5 | Dynamisk | user.extensionAttribute1 -eq "E5" | Tilldelar Microsoft 365 E5 (gruppbaserad licens) | 248 |
 | SG-Licens-F3 | Dynamisk | user.extensionAttribute1 -eq "F3" | Tilldelar Microsoft 365 F3 (gruppbaserad licens) | 68 |
-| SG-Licens-P1-Adm | Dynamisk | user.userPrincipalName -endsWith "@swedin.onmicro.flyg" -and user.userType -eq "Member" | Tilldelar Entra ID P1 till sys-adm-konton | 21 |
-| SG-Adm-konton | Dynamisk | user.userPrincipalName -endsWith "@swedin.onmicro.flyg" -and user.userType -eq "Member" | Alla sys-adm-konton | 21 |
-| SG-Har-adm-konto | Tilldelad | Underhålls av identitet och behörighet | Ordinarie konton för personer som också har ett sys-adm-konto | 21 |
-| SG-MFA-FIDO2 | Tilldelad | Underhålls via Omada utifrån roll | Kräver FIDO2-säkerhetsnyckel | 131 |
-| SG-MFA-Passkey | Tilldelad | Underhålls via Omada utifrån roll | Kräver nyckel (passkey) i Authenticator | 56 |
-| SG-MFA-Authenticator | Tilldelad | Underhålls via Omada utifrån roll | Authenticator med nummermatchning | 123 |
-| SG-VPN-Kontor | Tilldelad | Medlemskap via paketet PKG-T-VPN | VPN-profil Kontor | 104 |
-| SG-VPN-Admin | Tilldelad | Medlemskap via paketet PKG-T-VPN-ADMIN | VPN-profil Admin | 27 |
+| SG-Licens-P1-Adm | Dynamisk | user.userPrincipalName -endsWith "@swedin.onmicro.flyg" -and user.userType -eq "Member" | Tilldelar Entra ID P1 till sys-adm-konton | 23 |
+| SG-Adm-konton | Dynamisk | user.userPrincipalName -endsWith "@swedin.onmicro.flyg" -and user.userType -eq "Member" | Alla sys-adm-konton | 23 |
+| SG-Har-adm-konto | Tilldelad | Underhålls av identitet och behörighet | Ordinarie konton för personer som också har ett sys-adm-konto | 23 |
+| SG-MFA-FIDO2 | Tilldelad | Underhålls via Omada utifrån roll | Kräver FIDO2-säkerhetsnyckel | 134 |
+| SG-MFA-Passkey | Tilldelad | Underhålls via Omada utifrån roll | Kräver nyckel (passkey) i Authenticator | 57 |
+| SG-MFA-Authenticator | Tilldelad | Underhålls via Omada utifrån roll | Authenticator med nummermatchning | 125 |
+| SG-VPN-Kontor | Tilldelad | Medlemskap via paketet PKG-T-VPN | VPN-profil Kontor | 106 |
+| SG-VPN-Admin | Tilldelad | Medlemskap via paketet PKG-T-VPN-ADMIN | VPN-profil Admin | 29 |
 | SG-Sakerhetsklass-2 | Tilldelad | Underhålls av säkerhetsenheten | Placerade i säkerhetsklass 2 | 16 |
-| SG-Sakerhetsklass-3 | Tilldelad | Underhålls av säkerhetsenheten | Placerade i säkerhetsklass 3 | 183 |
-| SG-Flygsida | Tilldelad | Underhålls via Omada utifrån roll | Arbetar på flygsidan | 99 |
-| SG-Plats-Edsbyn | Dynamisk | user.officeLocation -eq "Edsbyn" | Placerade i Edsbyn | 256 |
+| SG-Sakerhetsklass-3 | Tilldelad | Underhålls av säkerhetsenheten | Placerade i säkerhetsklass 3 | 187 |
+| SG-Flygsida | Tilldelad | Underhålls via Omada utifrån roll | Arbetar på flygsidan | 101 |
+| SG-Plats-Edsbyn | Dynamisk | user.officeLocation -eq "Edsbyn" | Placerade i Edsbyn | 262 |
 | SG-Plats-Oregrund | Dynamisk | user.officeLocation -eq "Öregrund" | Placerade i Öregrund | 21 |
 | SG-Plats-Bohus | Dynamisk | user.officeLocation -eq "Bohus" | Placerade i Bohus | 33 |
-| SG-Onboarding | Dynamisk | user.employeeHireDate -ge (now - 90d) | Nyanställda de första 90 dagarna | 60 |
+| SG-Onboarding | Dynamisk | user.employeeHireDate -ge (now - 90d) | Nyanställda de första 90 dagarna | 61 |
 | SG-Offboarding | Tilldelad | Läggs till av HR-integrationen när slutdatum registreras | Anställda med registrerat slutdatum | 15 |
 
 | ID | Regel | Gäller | Appar | Krav | Undantag | Läge |

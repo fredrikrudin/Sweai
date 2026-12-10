@@ -17,21 +17,22 @@
 
 ## Syfte
 
-syfte
+Leder en av IT-avdelningens tre enheter och ingår i IT-ledningen. Ansvarar för enhetens budget, personal, leveranser och informationssäkerhet.
 
 ## Huvuduppgifter
 
-- u
-- p
-- p
-- g
+- Leder gruppchefer och teamledare i enheten
+- Ansvarar för enhetens budget, avtal och prioriteringar
+- Är systemägare på IT för enhetens system och godkänner klassning enligt LIS
+- Ingår i IT-ledningen och krisledningsgruppen vid behov
+- Följer upp servicenivåer och risker mot verksamheten
 
 ## Kompetens och krav
 
-- k
-- o
-- m
-- p
+- Flerårig erfarenhet som chef inom IT
+- Erfarenhet av budget och leverantörsstyrning
+- Kunskap om ISO/IEC 27001, säkerhetsskyddslagen och NIS2
+- Förmåga att samarbeta med flygplatsernas ledning
 - Säkerhetsprövning och placering i säkerhetsklass 3 enligt säkerhetsskyddslagen (2018:585), med registerkontroll
 
 ## Behov av behörighet
@@ -80,8 +81,8 @@ Flygplatspaket (PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH) beställs efter placering.
 | MFA | Authenticator (nummermatchning) (i testdatan: Authenticator (nummermatchning) (1)) |
 | Mobiltyp i testdatan | Android (1) |
 | Microsoft 365 | Outlook, Teams, OneDrive, SharePoint och intranät, Excel och Power BI |
-| Externa appar | – |
-| SaaS-tjänster | VendorVault (SAAS005) |
+| Externa appar | EXT013 Utbildningsportal flygplatssäkerhet |
+| SaaS-tjänster | – |
 | Ärenden och beställningar | ServiceNow (it.swedin.flyg) och Omada (omada.swedin.flyg) |
 
 ## Åtkomst

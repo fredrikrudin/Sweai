@@ -1,6 +1,6 @@
 # Rollbeskrivningar – SweDin Airports
 
-Fiktiva rollbeskrivningar för alla roller i testdatan: 68 roller på IT och 47 i verksamheten, en Markdown-fil per roll. Varje beskrivning innehåller:
+Fiktiva rollbeskrivningar för alla roller i testdatan: 40 roller på IT-avdelningen (80 medarbetare) och 81 i verksamheten, en Markdown-fil per roll. Varje beskrivning innehåller:
 
 - **Om rollen:** grupp, chef, antal, placering och kostnadsställe
 - **Syfte, huvuduppgifter och kompetens**
@@ -25,26 +25,17 @@ Grupp- och enhetschefer har en fil per grupp eller enhet, eftersom behörigheter
 | [Säkerhetsskyddsspecialist](it/sakerhetsskyddsspecialist.md) | IT-säkerhet | 1 | E5 | Ja | 20 |
 | [Säkerhetsanalytiker (SOC)](it/sakerhetsanalytiker_soc.md) | IT-säkerhet | 2 | E5 | Ja | 20 |
 | [Chefsarkitekt](it/chefsarkitekt.md) | Arkitektur | 1 | E5 | Nej | 3 |
-| [Enterprisearkitekt](it/enterprisearkitekt.md) | Arkitektur | 2 | E5 | Nej | 3 |
+| [Enterprisearkitekt](it/enterprisearkitekt.md) | Arkitektur | 1 | E5 | Nej | 3 |
 | [Lösningsarkitekt](it/losningsarkitekt.md) | Arkitektur | 3 | E5 | Nej | 3 |
-| [Chef styrning och leverantörer](it/chef_styrning_och_leverantorer.md) | Styrning och leverantörer | 1 | E5 | Nej | 5 |
-| [IT-controller](it/it_controller.md) | Styrning och leverantörer | 2 | E5 | Nej | 5 |
-| [Avtals- och leverantörsansvarig](it/avtals_och_leverantorsansvarig.md) | Styrning och leverantörer | 2 | E5 | Nej | 5 |
-| [Licensansvarig](it/licensansvarig.md) | Styrning och leverantörer | 1 | E5 | Nej | 5 |
 | [Enhetschef](it/enhetschef_anvandarservice.md) | Användarservice | 1 | E5 | Ja | 20 |
-| [Enhetschef](it/enhetschef_infrastruktur_och_drift.md) | Infrastruktur och drift | 1 | E5 | Ja | 20 |
-| [Enhetschef](it/enhetschef_flygplatssystem.md) | Flygplatssystem | 1 | E5 | Ja | 20 |
-| [Enhetschef](it/enhetschef_verksamhetssystem.md) | Verksamhetssystem | 1 | E5 | Ja | 20 |
-| [Enhetschef](it/enhetschef_it_servicestyrning.md) | IT-servicestyrning | 1 | E5 | Ja | 20 |
 | [Gruppchef](it/gruppchef_servicedesk_1st_line.md) | Servicedesk (1st line) | 1 | E5 | Nej | 15 |
 | [Servicedesktekniker](it/servicedesktekniker.md) | Servicedesk (1st line) | 14 | E5 | Nej | 15 |
 | [Gruppchef](it/gruppchef_klient_och_arbetsplats.md) | Klient och arbetsplats | 1 | E5 | Ja | 5 |
 | [Klienttekniker](it/klienttekniker.md) | Klient och arbetsplats | 4 | E5 | Ja | 5 |
 | [Intune-specialist](it/intune_specialist.md) | Klient och arbetsplats | 3 | E5 | Ja | 5 |
-| [Gruppchef](it/gruppchef_teknisk_support_i_terminal.md) | Teknisk support i terminal | 1 | E5 | Ja | 20 |
-| [Fälttekniker](it/falttekniker.md) | Teknisk support i terminal | 6 | E5 | Ja | 20 |
 | [Teamledare](it/teamledare_mobila_enheter.md) | Mobila enheter | 1 | E5 | Nej | 3 |
 | [Mobilitetsspecialist](it/mobilitetsspecialist.md) | Mobila enheter | 3 | E5 | Nej | 3 |
+| [Enhetschef](it/enhetschef_infrastruktur_och_drift.md) | Infrastruktur och drift | 1 | E5 | Ja | 20 |
 | [Gruppchef](it/gruppchef_natverk_och_kommunikation.md) | Nätverk och kommunikation | 1 | E5 | Ja | 20 |
 | [Nätverkstekniker](it/natverkstekniker.md) | Nätverk och kommunikation | 4 | E5 | Ja | 20 |
 | [Nätverksspecialist](it/natverksspecialist.md) | Nätverk och kommunikation | 3 | E5 | Ja | 20 |
@@ -53,31 +44,7 @@ Grupp- och enhetschefer har en fil per grupp eller enhet, eftersom behörigheter
 | [Molnspecialist](it/molnspecialist.md) | Server, lagring och moln | 4 | E5 | Ja | 15 |
 | [Teamledare](it/teamledare_identitet_och_behorighet.md) | Identitet och behörighet | 1 | E5 | Ja | 5 |
 | [IAM-specialist](it/iam_specialist.md) | Identitet och behörighet | 4 | E5 | Ja | 5 |
-| [Gruppchef](it/gruppchef_driftcentral_24_7.md) | Driftcentral 24/7 | 1 | E5 | Ja | 15 |
-| [Driftoperatör](it/driftoperator.md) | Driftcentral 24/7 | 11 | E5 | Ja | 15 |
-| [Gruppchef](it/gruppchef_flyginformation_och_skyltning.md) | Flyginformation och skyltning | 1 | E5 | Ja | 15 |
-| [Systemförvaltare](it/systemforvaltare_flyginformation_och_skyltning.md) | Flyginformation och skyltning | 3 | E5 | Ja | 15 |
-| [Systemtekniker](it/systemtekniker_flyginformation_och_skyltning.md) | Flyginformation och skyltning | 2 | E5 | Ja | 15 |
-| [Gruppchef](it/gruppchef_incheckning_och_gate.md) | Incheckning och gate | 1 | E5 | Ja | 20 |
-| [Systemtekniker](it/systemtekniker_incheckning_och_gate.md) | Incheckning och gate | 3 | E5 | Ja | 20 |
-| [Systemförvaltare](it/systemforvaltare_incheckning_och_gate.md) | Incheckning och gate | 2 | E5 | Ja | 20 |
-| [Gruppchef](it/gruppchef_bagagesystem.md) | Bagagesystem | 1 | E5 | Ja | 20 |
-| [Systemtekniker bagage](it/systemtekniker_bagage.md) | Bagagesystem | 3 | E5 | Ja | 20 |
-| [Automationsingenjör](it/automationsingenjor.md) | Bagagesystem | 3 | E5 | Ja | 20 |
-| [Teamledare](it/teamledare_passer_och_sakerhetssystem.md) | Passer- och säkerhetssystem | 1 | E5 | Ja | 20 |
-| [Systemtekniker](it/systemtekniker_passer_och_sakerhetssystem.md) | Passer- och säkerhetssystem | 2 | E5 | Ja | 20 |
-| [Systemförvaltare](it/systemforvaltare_passer_och_sakerhetssystem.md) | Passer- och säkerhetssystem | 2 | E5 | Ja | 20 |
-| [Teamledare](it/teamledare_ekonomi_och_hr_system.md) | Ekonomi- och HR-system | 1 | E5 | Nej | 5 |
-| [Systemförvaltare](it/systemforvaltare_ekonomi_och_hr_system.md) | Ekonomi- och HR-system | 4 | E5 | Nej | 5 |
-| [Teamledare](it/teamledare_integration.md) | Integration | 1 | E5 | Ja | 15 |
-| [Integrationsutvecklare](it/integrationsutvecklare.md) | Integration | 4 | E5 | Ja | 15 |
-| [Gruppchef](it/gruppchef_utveckling.md) | Utveckling | 1 | E5 | Nej | 3 |
-| [Systemutvecklare](it/systemutvecklare.md) | Utveckling | 4 | E5 | Nej | 3 |
-| [Testare](it/testare.md) | Utveckling | 3 | E5 | Nej | 3 |
-| [Gruppchef](it/gruppchef_data_analys_och_ai.md) | Data, analys och AI | 1 | E5 | Ja | 15 |
-| [Dataingenjör](it/dataingenjor.md) | Data, analys och AI | 2 | E5 | Ja | 15 |
-| [Dataanalytiker](it/dataanalytiker.md) | Data, analys och AI | 2 | E5 | Ja | 15 |
-| [AI-specialist](it/ai_specialist.md) | Data, analys och AI | 1 | E5 | Ja | 15 |
+| [Enhetschef](it/enhetschef_it_servicestyrning.md) | IT-servicestyrning | 1 | E5 | Ja | 20 |
 | [Teamledare](it/teamledare_incident_och_problem.md) | Incident och problem | 1 | E5 | Nej | 2 |
 | [Incidentansvarig](it/incidentansvarig.md) | Incident och problem | 2 | E5 | Nej | 2 |
 | [Problemansvarig](it/problemansvarig.md) | Incident och problem | 1 | E5 | Nej | 2 |
@@ -87,6 +54,11 @@ Grupp- och enhetschefer har en fil per grupp eller enhet, eftersom behörigheter
 | [Releaseansvarig](it/releaseansvarig.md) | Release | 1 | E5 | Nej | 2 |
 | [Teamledare](it/teamledare_cmdb_och_konfiguration.md) | CMDB och konfiguration | 1 | E5 | Nej | 2 |
 | [Konfigurationsansvarig](it/konfigurationsansvarig.md) | CMDB och konfiguration | 1 | E5 | Nej | 2 |
+| [Teamledare](it/teamledare_cybersakerhet.md) | Cybersäkerhet | 1 | E5 | Ja | 20 |
+| [Cybersäkerhetsspecialist](it/cybersakerhetsspecialist.md) | Cybersäkerhet | 1 | E5 | Ja | 20 |
+| [OT-säkerhetsspecialist](it/ot_sakerhetsspecialist.md) | Cybersäkerhet | 1 | E5 | Ja | 20 |
+| [Dataskyddsombud (DPO)](it/dataskyddsombud_dpo.md) | Dataskydd | 1 | E5 | Nej | 20 |
+| [Biträdande dataskyddsombud](it/bitradande_dataskyddsombud.md) | Dataskydd | 2 | E5 | Nej | 20 |
 
 ## Verksamheten
 
@@ -139,3 +111,37 @@ Grupp- och enhetschefer har en fil per grupp eller enhet, eftersom behörigheter
 | [Säkerhetschef](verksamhet/sakerhetschef.md) | Säkerhetsenhet | 1 | E5 | Ja | 20 |
 | [Passerkortshandläggare](verksamhet/passerkortshandlaggare.md) | Säkerhetsenhet | 2 | E5 | Ja | 20 |
 | [Säkerhetshandläggare](verksamhet/sakerhetshandlaggare.md) | Säkerhetsenhet | 1 | E5 | Ja | 20 |
+| [Verksamhetsarkitekt](verksamhet/verksamhetsarkitekt.md) | Flygplatsledning | 1 | E5 | Nej | 0 |
+| [Chef styrning och leverantörer](verksamhet/chef_styrning_och_leverantorer.md) | Styrning och leverantörer | 1 | E5 | Nej | 5 |
+| [IT-controller](verksamhet/it_controller.md) | Styrning och leverantörer | 2 | E5 | Nej | 5 |
+| [Avtals- och leverantörsansvarig](verksamhet/avtals_och_leverantorsansvarig.md) | Styrning och leverantörer | 2 | E5 | Nej | 5 |
+| [Licensansvarig](verksamhet/licensansvarig.md) | Styrning och leverantörer | 1 | E5 | Nej | 5 |
+| [Gruppchef](verksamhet/gruppchef_teknisk_support_i_terminal.md) | Teknisk support i terminal | 1 | E5 | Ja | 20 |
+| [Fälttekniker](verksamhet/falttekniker.md) | Teknisk support i terminal | 6 | E5 | Ja | 20 |
+| [Gruppchef](verksamhet/gruppchef_driftcentral_24_7.md) | Driftcentral 24/7 | 1 | E5 | Ja | 15 |
+| [Driftoperatör](verksamhet/driftoperator.md) | Driftcentral 24/7 | 11 | E5 | Ja | 15 |
+| [Chef flygplatssystem](verksamhet/chef_flygplatssystem.md) | Avdelningsledning | 1 | E5 | Ja | 15 |
+| [Gruppchef](verksamhet/gruppchef_flyginformation_och_skyltning.md) | Flyginformation och skyltning | 1 | E5 | Ja | 15 |
+| [Systemförvaltare](verksamhet/systemforvaltare_flyginformation_och_skyltning.md) | Flyginformation och skyltning | 3 | E5 | Ja | 15 |
+| [Systemtekniker](verksamhet/systemtekniker_flyginformation_och_skyltning.md) | Flyginformation och skyltning | 2 | E5 | Ja | 15 |
+| [Gruppchef](verksamhet/gruppchef_incheckning_och_gate.md) | Incheckning och gate | 1 | E5 | Ja | 20 |
+| [Systemtekniker](verksamhet/systemtekniker_incheckning_och_gate.md) | Incheckning och gate | 3 | E5 | Ja | 20 |
+| [Systemförvaltare](verksamhet/systemforvaltare_incheckning_och_gate.md) | Incheckning och gate | 2 | E5 | Ja | 20 |
+| [Gruppchef](verksamhet/gruppchef_bagagesystem.md) | Bagagesystem | 1 | E5 | Ja | 20 |
+| [Systemtekniker bagage](verksamhet/systemtekniker_bagage.md) | Bagagesystem | 3 | E5 | Ja | 20 |
+| [Automationsingenjör](verksamhet/automationsingenjor.md) | Bagagesystem | 3 | E5 | Ja | 20 |
+| [Teamledare](verksamhet/teamledare_passer_och_sakerhetssystem.md) | Passer- och säkerhetssystem | 1 | E5 | Ja | 20 |
+| [Systemtekniker](verksamhet/systemtekniker_passer_och_sakerhetssystem.md) | Passer- och säkerhetssystem | 2 | E5 | Ja | 20 |
+| [Systemförvaltare](verksamhet/systemforvaltare_passer_och_sakerhetssystem.md) | Passer- och säkerhetssystem | 2 | E5 | Ja | 20 |
+| [Chef digitalisering och verksamhetssystem](verksamhet/chef_digitalisering_och_verksamhetssystem.md) | Avdelningsledning | 1 | E5 | Ja | 15 |
+| [Teamledare](verksamhet/teamledare_ekonomi_och_hr_system.md) | Ekonomi- och HR-system | 1 | E5 | Nej | 5 |
+| [Systemförvaltare](verksamhet/systemforvaltare_ekonomi_och_hr_system.md) | Ekonomi- och HR-system | 4 | E5 | Nej | 5 |
+| [Teamledare](verksamhet/teamledare_integration.md) | Integration | 1 | E5 | Ja | 15 |
+| [Integrationsutvecklare](verksamhet/integrationsutvecklare.md) | Integration | 4 | E5 | Ja | 15 |
+| [Gruppchef](verksamhet/gruppchef_utveckling.md) | Utveckling | 1 | E5 | Nej | 3 |
+| [Systemutvecklare](verksamhet/systemutvecklare.md) | Utveckling | 4 | E5 | Nej | 3 |
+| [Testare](verksamhet/testare.md) | Utveckling | 3 | E5 | Nej | 3 |
+| [Gruppchef](verksamhet/gruppchef_data_analys_och_ai.md) | Data, analys och AI | 1 | E5 | Ja | 15 |
+| [Dataingenjör](verksamhet/dataingenjor.md) | Data, analys och AI | 2 | E5 | Ja | 15 |
+| [Dataanalytiker](verksamhet/dataanalytiker.md) | Data, analys och AI | 2 | E5 | Ja | 15 |
+| [AI-specialist](verksamhet/ai_specialist.md) | Data, analys och AI | 1 | E5 | Ja | 15 |

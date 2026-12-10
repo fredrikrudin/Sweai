@@ -26,7 +26,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `04_Befattningsbeskrivning_Servicedesktekniker.docx` | Roll- och befattningsbeskrivning, behörigheter och vägen till startbanan |
 | `05_Cheatsheet_007_Copilot_Studio.docx` | Så bygger ni 007: fält, kunskapskällor, startfrågor, testpromptar och tips |
 | `kunskapskallor_007/` | Färdiga filer att ladda upp i Copilot Studio, plus instruktionstexten i `007_instruktioner.txt` |
-| `organisation/` | IT-avdelningens 150 medarbetare med organisation, chefer och sammanställning av licenser, säkerhetsklass och distansarbete |
+| `organisation/` | IT-avdelningens 80 medarbetare med organisation, chefer och sammanställning av licenser, säkerhetsklass och distansarbete |
 | `systemregister/` | De 59 IT-systemen med zon, ägare, systemförvaltare och klassning enligt LIS, samt behörighet per roll |
 | `flygplatser/` | De tre flygplatserna och de tre fiktiva flygbolagen |
 | `roller/` | 115 fiktiva rollbeskrivningar, en md per roll (68 på IT och 47 i verksamheten), med uppgifter, kompetens, behörighetspaket, system och behörighetsroller, IT-verktyg, NAC-nivå, zoner, fysisk åtkomst och säkerhetsskydd, samt `Rollkatalog.csv` |
@@ -37,9 +37,9 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `mfa/` | Fiktiv rutin för MFA-onboarding: tillfällig kod dag 1, Authenticator, nyckel (passkey), FIDO2 och vad man gör vid förlorad telefon |
 | `vpn/` | Fiktiv rutin för distansarbete: vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, beställning, första anslutningen och felsökning |
 | `sakerhetsprovning/` | Säkerhetsklasser, statusar för registerkontroll och vad chef och nyanställd gör när prövningen inte är klar, med hänvisning till säkerhetsskyddslagen |
-| `kontakter/` | Kontaktkatalog med e-post (förnamn.efternamn@swedin.flyg) och fiktiva mobilnummer för alla 210 personer, och en lista över chefer |
+| `kontakter/` | Kontaktkatalog med e-post (förnamn.efternamn@swedin.flyg) och fiktiva mobilnummer för IT:s 80 medarbetare och 60 nyanställda, personalen i verksamheten och en lista över chefer |
 | `gaster/` | 40 fiktiva gäster (konsulter, leverantörer, flygbolag och revisorer) med bolag, roll, e-post, mobil, mobiltyp, MFA, värd, gästpaket och giltighetstid. Finns också som bladen Gäster och Gästpaket i Excelfilen |
-| `verksamhet/` | 100 fiktiva medarbetare utanför IT (säkerhetskontroll, räddning, terminal, ramp, teknik med flera) med samma kolumner som IT-personalen; 10 har en adminroll i ett verksamhetssystem |
+| `verksamhet/` | 176 fiktiva medarbetare utanför IT-avdelningen (säkerhetskontroll, räddning, terminal, ramp, teknik, flygplatssystem, digitalisering med flera), varav 76 flyttade från IT, med samma kolumner som IT-personalen; 10 har en adminroll i ett verksamhetssystem |
 | `saas/` | 5 fiktiva SaaS-tjänster (QueueCast, CrewSync, AeroForms, TerminalChat, VendorVault) med SSO, SCIM, licenser, kostnad, datalagring, verksamhetsägare och systemförvaltare |
 | `testdata/` | Utökad testdata: Entra-export med 44 avsiktliga fel och facit, avslut och rollbyten, enheter, grupper och villkorlig åtkomst, utbildningar och ServiceNow-ärenden |
 | `testdata/Test-tenant.md` | Guide för att läsa in och använda testdatan i en separat test-tenant för Entra ID och Microsoft 365 |
@@ -73,23 +73,23 @@ Huvudkontoret ligger i Edsbyn, och bolaget driver tre flygplatser. Alla systemä
 | Skärgårdsvingar | Öregrund | Mariehamn, Åbo, Tallinn, Riga |
 | Nordstjärnan Charter | Edsbyn | Gran Canaria, Antalya, Chania, Hurghada, Alicante, Málaga, Phuket (vinter) |
 
-## IT-avdelningen (150 personer)
+## IT-avdelningen (80 personer)
 
 - **IT-chef (CIO)**
-- **Stab:** IT-säkerhet, Arkitektur, Styrning och leverantörer
-- **Användarservice:** Servicedesk (1st line), Klient och arbetsplats, Teknisk support i terminal, Mobila enheter
-- **Infrastruktur och drift:** Nätverk och kommunikation; Server, lagring och moln; Identitet och behörighet; Driftcentral 24/7
-- **Flygplatssystem:** Flyginformation och skyltning, Incheckning och gate, Bagagesystem, Passer- och säkerhetssystem
-- **Verksamhetssystem:** Ekonomi- och HR-system; Integration; Utveckling; Data, analys och AI
+- **Stab:** IT-säkerhet, Arkitektur, Cybersäkerhet, Dataskydd (dataskyddsombud och två biträdande dataskyddsombud)
+- **Användarservice:** Servicedesk (1st line), Klient och arbetsplats, Mobila enheter
+- **Infrastruktur och drift:** Nätverk och kommunikation; Server, lagring och moln; Identitet och behörighet
 - **IT-servicestyrning:** Incident och problem, Ändring och CAB, Release, CMDB och konfiguration
+
+Flygplatssystem, verksamhetssystem, driftcentralen, teknisk support i terminal och styrning och leverantörer ligger i verksamheten, se `verksamhet/`.
 
 ## Licenser
 
 | Licens | Antal | Vilka |
 | --- | --- | --- |
-| Microsoft 365 E5 | 242 | All IT-personal (210), chefer, verksamhetsadministratörer, ledningscentralen och säkerhetsenheten |
+| Microsoft 365 E5 | 248 | All IT-personal, inklusive nyanställda, och alla som flyttats från IT (216), chefer, verksamhetsadministratörer, ledningscentralen och säkerhetsenheten |
 | Microsoft 365 F3 | 68 | Övrig personal i verksamheten, till exempel säkerhetskontrollanter, brandmän, rampagenter och kundvärdar |
-| Microsoft Entra ID P1 | 21 | Sys-adm-kontona (fornamn.efternamn@swedin.onmicro.flyg) |
+| Microsoft Entra ID P1 | 23 | Sys-adm-kontona (fornamn.efternamn@swedin.onmicro.flyg) |
 
 Licenserna finns i kolumnerna *Licens* och *Licens adm-konto*. Gäster har inga egna licenser.
 

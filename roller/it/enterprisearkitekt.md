@@ -11,9 +11,9 @@
 | Enhet eller avdelning | Stab |
 | Grupp | Arkitektur |
 | Rapporterar till | Chefsarkitekt (Liban Warsame) |
-| Antal i testdatan | 2 |
+| Antal i testdatan | 1 |
 | Placering | Huvudkontoret i Edsbyn, med arbete på alla tre flygplatserna |
-| Kostnadsställe | KS-4100 (2) |
+| Kostnadsställe | KS-4100 (1) |
 
 ## Syfte
 
@@ -72,10 +72,10 @@ Flygplatspaket (PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH) beställs efter placering.
 
 | Verktyg | Behov |
 | --- | --- |
-| Licens | Microsoft 365 E5 – fullständiga skrivbordsappar, Copilot-tillägg kan beställas (i testdatan: Microsoft 365 E5 (2)) |
+| Licens | Microsoft 365 E5 – fullständiga skrivbordsappar, Copilot-tillägg kan beställas (i testdatan: Microsoft 365 E5 (1)) |
 | Utrustning | Bärbar dator (Windows) och tjänstemobil |
-| MFA | Authenticator (nummermatchning) (i testdatan: Authenticator (nummermatchning) (2)) |
-| Mobiltyp i testdatan | Android (2) |
+| MFA | Authenticator (nummermatchning) (i testdatan: Authenticator (nummermatchning) (1)) |
+| Mobiltyp i testdatan | Android (1) |
 | Microsoft 365 | Outlook, Teams, OneDrive, SharePoint och intranät, Excel och Power BI |
 | Externa appar | EXT013 Utbildningsportal flygplatssäkerhet |
 | SaaS-tjänster | – |
@@ -102,7 +102,7 @@ Zoner som rollen behöver nå: MOLN, SERVER. Se [nätverkszoner](../../sakerhet/
 
 ### Distansarbete
 
-I testdatan: Hemma 2 dagar/vecka (1), Nej (1). VPN-profil: Kontor (1), – (1). Rollen kan arbeta hemifrån enligt överenskommelse med chefen; profilen Admin krävs för adminkonto. Se [VPN](../../vpn/VPN_instruktion.md).
+I testdatan: Hemma 2 dagar/vecka (1). VPN-profil: Kontor (1). Rollen kan arbeta hemifrån enligt överenskommelse med chefen; profilen Admin krävs för adminkonto. Se [VPN](../../vpn/VPN_instruktion.md).
 
 ### Fysisk åtkomst (passerkort)
 
@@ -110,12 +110,11 @@ I testdatan: Hemma 2 dagar/vecka (1), Nej (1). VPN-profil: Kontor (1), – (1). 
 
 ### Säkerhetsskydd
 
-Rollen kräver normalt inte placering i säkerhetsklass. I testdatan: Säkerhetsklass 3 (2); registerkontroll: Genomförd (2). Se [säkerhetsprövning](../../sakerhetsprovning/).
+Rollen kräver normalt inte placering i säkerhetsklass. I testdatan: Säkerhetsklass 3 (1); registerkontroll: Genomförd (1). Se [säkerhetsprövning](../../sakerhetsprovning/).
 
 ## Personer med rollen i testdatan
 
 | ID | Namn | E-post |
 | --- | --- | --- |
 | P009 | Antti Heikkinen | antti.heikkinen@swedin.flyg |
-| P010 | Yousef Khalil | yousef.khalil@swedin.flyg |
 

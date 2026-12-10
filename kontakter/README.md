@@ -1,6 +1,6 @@
 # Kontaktkatalog – SweDin Airports
 
-Påhittade e-postadresser och mobilnummer för alla 210 personer i materialet: 150 medarbetare och 60 nyanställda. Formatet är `förnamn.efternamn@swedin.flyg`. Å, ä och ö skrivs som a, a och o, och andra specialtecken utan accent, till exempel `pawel.wojcik@swedin.flyg`.
+Påhittade e-postadresser och mobilnummer för alla 140 personer i e-postkatalogen: 80 medarbetare på IT och 60 nyanställda. Personalen i verksamheten, 176 personer, finns på bladet Verksamhet i `Kontaktkatalog.xlsx`. Formatet är `förnamn.efternamn@swedin.flyg`. Å, ä och ö skrivs som a, a och o, och andra specialtecken utan accent, till exempel `pawel.wojcik@swedin.flyg`.
 
 Funktionsbrevlådor, till exempel servicedesk och säkerhetsenheten, finns i [länkar och kontaktvägar](../lankar/Lankar.md).
 
@@ -12,37 +12,38 @@ Samma data finns som `Kontaktkatalog.xlsx` och `E-postkatalog.csv`.
 
 ## Chefer
 
+Chefer för personer i e-postkatalogen.
+
 | Chef | E-post | Mobil | Antal direktrapporterande |
 | --- | --- | --- | --- |
-| Aino Virtanen | aino.virtanen@swedin.flyg | 079-6099226 | 11 |
-| Dariush Farahani | dariush.farahani@swedin.flyg | 079-8238128 | 4 |
+| Aino Virtanen | aino.virtanen@swedin.flyg | 079-6099226 | 5 |
+| Amira Haddad | amira.haddad@swedin.flyg | 079-2281486 | 2 |
+| Dariush Farahani | dariush.farahani@swedin.flyg | 079-8238128 | 3 |
 | Dariush Tehrani | dariush.tehrani@swedin.flyg | 079-9157065 | 2 |
-| Dawit Haile | dawit.haile@swedin.flyg | 079-1393608 | 8 |
-| Deepa Patel | deepa.patel@swedin.flyg | 079-7543956 | 4 |
-| Elin Åkesson | elin.akesson@swedin.flyg | 079-4938778 | 4 |
+| Dawit Haile | dawit.haile@swedin.flyg | 079-1393608 | 3 |
+| Deepa Patel | deepa.patel@swedin.flyg | 079-7543956 | 3 |
 | Erik Ekström | erik.ekstrom@swedin.flyg | 079-8254204 | 1 |
 | Erik Lindqvist | erik.lindqvist@swedin.flyg | 079-6679821 | 10 |
-| Gustav Zielinski | gustav.zielinski@swedin.flyg | 079-5360060 | 8 |
-| Hao Li | hao.li@swedin.flyg | 079-7875326 | 16 |
+| Farah Siddiqui | farah.siddiqui@swedin.flyg | 079-7950799 | 2 |
+| Gustav Zielinski | gustav.zielinski@swedin.flyg | 079-5360060 | 9 |
+| Hao Li | hao.li@swedin.flyg | 079-7875326 | 5 |
 | Helena Lindqvist | helena.lindqvist@swedin.flyg | 079-2389286 | 6 |
-| Ida Westerlund | ida.westerlund@swedin.flyg | 079-3071049 | 5 |
+| Ida Westerlund | ida.westerlund@swedin.flyg | 079-3071049 | 1 |
 | Jonas Dahl | jonas.dahl@swedin.flyg | 079-4505293 | 4 |
 | Lena Heikkinen | lena.heikkinen@swedin.flyg | 079-0425740 | 11 |
-| Liban Warsame | liban.warsame@swedin.flyg | 079-7056747 | 6 |
-| Magnus Khalil | magnus.khalil@swedin.flyg | 079-8212741 | 8 |
+| Liban Warsame | liban.warsame@swedin.flyg | 079-7056747 | 5 |
+| Magnus Khalil | magnus.khalil@swedin.flyg | 079-8212741 | 3 |
 | Maria Björk | maria.bjork@swedin.flyg | 079-5993671 | 4 |
-| Maria Holm | maria.holm@swedin.flyg | 079-1998500 | 8 |
+| Maria Holm | maria.holm@swedin.flyg | 079-1998500 | 6 |
 | Maria Lundgren | maria.lundgren@swedin.flyg | 079-0192750 | 23 |
-| Mikael Bergström | mikael.bergstrom@swedin.flyg | 079-8577633 | 10 |
+| Mikael Bergström | mikael.bergstrom@swedin.flyg | 079-8577633 | 4 |
 | Nikola Petrović | nikola.petrovic@swedin.flyg | 079-8362688 | 4 |
-| Oskar Falk | oskar.falk@swedin.flyg | 079-7598748 | 4 |
-| Rahul Reddy | rahul.reddy@swedin.flyg | 079-4513674 | 8 |
-| Shirin Farahani | shirin.farahani@swedin.flyg | 079-8362112 | 6 |
+| Rahul Reddy | rahul.reddy@swedin.flyg | 079-4513674 | 3 |
+| Shirin Farahani | shirin.farahani@swedin.flyg | 079-8362112 | 2 |
 | Sofia Strand | sofia.strand@swedin.flyg | 079-9782214 | 2 |
-| Timo Virtanen | timo.virtanen@swedin.flyg | 079-7678186 | 7 |
-| Ulrika Laaksonen | ulrika.laaksonen@swedin.flyg | 079-4025425 | 5 |
+| Timo Virtanen | timo.virtanen@swedin.flyg | 079-7678186 | 3 |
 | Ville Heikkinen | ville.heikkinen@swedin.flyg | 079-4900991 | 10 |
-| Yasmin Rahman | yasmin.rahman@swedin.flyg | 079-2455491 | 10 |
+| Yasmin Rahman | yasmin.rahman@swedin.flyg | 079-2455491 | 3 |
 
 ## Alla personer, per grupp
 
@@ -54,67 +55,28 @@ Samma data finns som `Kontaktkatalog.xlsx` och `E-postkatalog.csv`.
 | Liban Warsame | liban.warsame@swedin.flyg | 079-7056747 | Medarbetare | Chefsarkitekt | Arkitektur | Maria Holm |
 | Stina Lilja | stina.lilja@swedin.flyg | 079-6532175 | Nyanställd (start 2027-02-01) | Enterprisearkitekt | Arkitektur | Liban Warsame |
 | Yousef Darwish | yousef.darwish@swedin.flyg | 079-9840186 | Medarbetare | Lösningsarkitekt | Arkitektur | Liban Warsame |
-| Yousef Khalil | yousef.khalil@swedin.flyg | 079-9190751 | Medarbetare | Enterprisearkitekt | Arkitektur | Liban Warsame |
-| Anna Sundqvist | anna.sundqvist@swedin.flyg | 079-4866552 | Medarbetare | Systemtekniker bagage | Bagagesystem | Mikael Bergström |
-| Burak Yilmaz | burak.yilmaz@swedin.flyg | 079-7285161 | Medarbetare | Automationsingenjör | Bagagesystem | Mikael Bergström |
 | Elias Lilja | elias.lilja@swedin.flyg | 079-5929115 | Nyanställd (start 2027-02-08) | Automationsingenjör | Bagagesystem | Mikael Bergström |
-| Helena Sandberg | helena.sandberg@swedin.flyg | 079-0564049 | Medarbetare | Automationsingenjör | Bagagesystem | Mikael Bergström |
 | Jussi Nieminen | jussi.nieminen@swedin.flyg | 079-3914569 | Nyanställd (start 2027-03-01) | Automationsingenjör | Bagagesystem | Mikael Bergström |
 | Klara Ahlberg | klara.ahlberg@swedin.flyg | 079-3279843 | Nyanställd (start 2027-03-08) | Systemtekniker bagage | Bagagesystem | Mikael Bergström |
-| Krzysztof Kowalski | krzysztof.kowalski@swedin.flyg | 079-9358968 | Medarbetare | Systemtekniker bagage | Bagagesystem | Mikael Bergström |
-| Lena Holm | lena.holm@swedin.flyg | 079-5312624 | Medarbetare | Automationsingenjör | Bagagesystem | Mikael Bergström |
-| Mikael Bergström | mikael.bergstrom@swedin.flyg | 079-8577633 | Medarbetare | Gruppchef | Bagagesystem | Elin Åkesson |
-| Mohamed Abdullahi | mohamed.abdullahi@swedin.flyg | 079-8340912 | Medarbetare | Systemtekniker bagage | Bagagesystem | Mikael Bergström |
 | Wilma Jonsson | wilma.jonsson@swedin.flyg | 079-8467819 | Nyanställd (start 2027-01-04) | Automationsingenjör | Bagagesystem | Mikael Bergström |
 | Dariush Tehrani | dariush.tehrani@swedin.flyg | 079-9157065 | Medarbetare | Teamledare | CMDB och konfiguration | Jonas Dahl |
 | Johanna Engström | johanna.engstrom@swedin.flyg | 079-3740105 | Medarbetare | Konfigurationsansvarig | CMDB och konfiguration | Dariush Tehrani |
 | Marek Wójcik | marek.wojcik@swedin.flyg | 079-7935346 | Nyanställd (start 2026-12-14) | Konfigurationsansvarig | CMDB och konfiguration | Dariush Tehrani |
 | Alva Wikström | alva.wikstrom@swedin.flyg | 079-5094766 | Nyanställd (start 2027-02-08) | Dataanalytiker | Data, analys och AI | Dawit Haile |
-| Dawit Haile | dawit.haile@swedin.flyg | 079-1393608 | Medarbetare | Gruppchef | Data, analys och AI | Oskar Falk |
-| Dilan Rashid | dilan.rashid@swedin.flyg | 079-3335171 | Medarbetare | Dataingenjör | Data, analys och AI | Dawit Haile |
-| Ida Norberg | ida.norberg@swedin.flyg | 079-9167886 | Medarbetare | Dataanalytiker | Data, analys och AI | Dawit Haile |
-| Karin Forsberg | karin.forsberg@swedin.flyg | 079-0749254 | Medarbetare | Dataingenjör | Data, analys och AI | Dawit Haile |
-| Linnea Holm | linnea.holm@swedin.flyg | 079-4158025 | Medarbetare | Dataanalytiker | Data, analys och AI | Dawit Haile |
 | Maksym Shevchenko | maksym.shevchenko@swedin.flyg | 079-6912869 | Nyanställd (start 2027-01-18) | AI-specialist | Data, analys och AI | Dawit Haile |
-| Sanjay Reddy | sanjay.reddy@swedin.flyg | 079-2027004 | Medarbetare | AI-specialist | Data, analys och AI | Dawit Haile |
 | Tove Nordin | tove.nordin@swedin.flyg | 079-2581855 | Nyanställd (start 2027-02-22) | Dataanalytiker | Data, analys och AI | Dawit Haile |
 | Alva Hallberg | alva.hallberg@swedin.flyg | 079-8347833 | Nyanställd (start 2027-02-15) | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Anders Forsberg | anders.forsberg@swedin.flyg | 079-5161129 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Anna Lindqvist | anna.lindqvist@swedin.flyg | 079-8034489 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Camila Muñoz | camila.munoz@swedin.flyg | 079-9391819 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Hao Li | hao.li@swedin.flyg | 079-7875326 | Medarbetare | Gruppchef | Driftcentral 24/7 | Dariush Farahani |
 | Jussi Rantanen | jussi.rantanen@swedin.flyg | 079-2908563 | Nyanställd (start 2027-03-08) | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Karin Hedlund | karin.hedlund@swedin.flyg | 079-4211189 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
 | Klara Wikström | klara.wikstrom@swedin.flyg | 079-8117501 | Nyanställd (start 2027-03-22) | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Lin Zhang | lin.zhang@swedin.flyg | 079-7265655 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Linnea Dahl | linnea.dahl@swedin.flyg | 079-9154190 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Martin Hedlund | martin.hedlund@swedin.flyg | 079-6745788 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Oskar Hellberg | oskar.hellberg@swedin.flyg | 079-9196406 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Per Hedlund | per.hedlund@swedin.flyg | 079-8420478 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
 | Rasmus Grahn | rasmus.grahn@swedin.flyg | 079-8517824 | Nyanställd (start 2027-01-18) | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Rebwar Rashid | rebwar.rashid@swedin.flyg | 079-3397912 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
 | Tove Törnqvist | tove.tornqvist@swedin.flyg | 079-0758944 | Nyanställd (start 2027-03-08) | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Yasmin Khalil | yasmin.khalil@swedin.flyg | 079-6743569 | Medarbetare | Driftoperatör | Driftcentral 24/7 | Hao Li |
-| Gustav Sjöberg | gustav.sjoberg@swedin.flyg | 079-7143344 | Medarbetare | Systemförvaltare | Ekonomi- och HR-system | Ida Westerlund |
 | Hassan Yassin | hassan.yassin@swedin.flyg | 079-1416554 | Nyanställd (start 2027-01-04) | Systemförvaltare | Ekonomi- och HR-system | Ida Westerlund |
-| Ida Westerlund | ida.westerlund@swedin.flyg | 079-3071049 | Medarbetare | Teamledare | Ekonomi- och HR-system | Oskar Falk |
-| Karl Holm | karl.holm@swedin.flyg | 079-4470559 | Medarbetare | Systemförvaltare | Ekonomi- och HR-system | Ida Westerlund |
-| Matilda Lundgren | matilda.lundgren@swedin.flyg | 079-8038740 | Medarbetare | Systemförvaltare | Ekonomi- och HR-system | Ida Westerlund |
-| Oskar Wiśniewski | oskar.wisniewski@swedin.flyg | 079-1078693 | Medarbetare | Systemförvaltare | Ekonomi- och HR-system | Ida Westerlund |
 | Dariush Farahani | dariush.farahani@swedin.flyg | 079-8238128 | Medarbetare | Enhetschef | Enhetsledning | Maria Holm |
 | Deepa Patel | deepa.patel@swedin.flyg | 079-7543956 | Medarbetare | Enhetschef | Enhetsledning | Maria Holm |
-| Elin Åkesson | elin.akesson@swedin.flyg | 079-4938778 | Medarbetare | Enhetschef | Enhetsledning | Maria Holm |
 | Jonas Dahl | jonas.dahl@swedin.flyg | 079-4505293 | Medarbetare | Enhetschef | Enhetsledning | Maria Holm |
-| Oskar Falk | oskar.falk@swedin.flyg | 079-7598748 | Medarbetare | Enhetschef | Enhetsledning | Maria Holm |
-| Anna Hedlund | anna.hedlund@swedin.flyg | 079-8772618 | Medarbetare | Systemförvaltare | Flyginformation och skyltning | Rahul Reddy |
-| Daniel Dahl | daniel.dahl@swedin.flyg | 079-0555481 | Medarbetare | Systemtekniker | Flyginformation och skyltning | Rahul Reddy |
-| Gustav Westerlund | gustav.westerlund@swedin.flyg | 079-2513960 | Medarbetare | Systemförvaltare | Flyginformation och skyltning | Rahul Reddy |
 | Hamza Osman | hamza.osman@swedin.flyg | 079-0432688 | Nyanställd (start 2027-02-08) | Systemförvaltare | Flyginformation och skyltning | Rahul Reddy |
 | Ifrah Jama | ifrah.jama@swedin.flyg | 079-3162996 | Nyanställd (start 2027-03-22) | Systemförvaltare | Flyginformation och skyltning | Rahul Reddy |
 | Josefin Nordin | josefin.nordin@swedin.flyg | 079-9831938 | Nyanställd (start 2027-01-18) | Systemförvaltare | Flyginformation och skyltning | Rahul Reddy |
-| Nikos Papadopoulos | nikos.papadopoulos@swedin.flyg | 079-0155640 | Medarbetare | Systemförvaltare | Flyginformation och skyltning | Rahul Reddy |
-| Omar Saleh | omar.saleh@swedin.flyg | 079-7687780 | Medarbetare | Systemtekniker | Flyginformation och skyltning | Rahul Reddy |
-| Rahul Reddy | rahul.reddy@swedin.flyg | 079-4513674 | Medarbetare | Gruppchef | Flyginformation och skyltning | Elin Åkesson |
 | Derya Arslan | derya.arslan@swedin.flyg | 079-2864434 | Nyanställd (start 2027-02-22) | Säkerhetsskyddsspecialist | IT-säkerhet | Gustav Zielinski |
 | Gustav Zielinski | gustav.zielinski@swedin.flyg | 079-5360060 | Medarbetare | Säkerhetschef IT | IT-säkerhet | Maria Holm |
 | Haris Marković | haris.markovic@swedin.flyg | 079-8724671 | Nyanställd (start 2027-01-25) | Säkerhetsskyddsspecialist | IT-säkerhet | Gustav Zielinski |
@@ -131,27 +93,16 @@ Samma data finns som `Kontaktkatalog.xlsx` och `E-postkatalog.csv`.
 | Jonas Åkesson | jonas.akesson@swedin.flyg | 079-8088515 | Medarbetare | IAM-specialist | Identitet och behörighet | Helena Lindqvist |
 | Lauri Lehtonen | lauri.lehtonen@swedin.flyg | 079-0343426 | Nyanställd (start 2027-03-22) | IAM-specialist | Identitet och behörighet | Helena Lindqvist |
 | Maria Forsberg | maria.forsberg@swedin.flyg | 079-2047042 | Medarbetare | IAM-specialist | Identitet och behörighet | Helena Lindqvist |
-| Camilla Holm | camilla.holm@swedin.flyg | 079-6038721 | Medarbetare | Systemtekniker | Incheckning och gate | Magnus Khalil |
-| Elin Holm | elin.holm@swedin.flyg | 079-8146498 | Medarbetare | Systemförvaltare | Incheckning och gate | Magnus Khalil |
-| Hanna Virtanen | hanna.virtanen@swedin.flyg | 079-3352718 | Medarbetare | Systemförvaltare | Incheckning och gate | Magnus Khalil |
 | Joel Malmberg | joel.malmberg@swedin.flyg | 079-0429199 | Nyanställd (start 2027-02-08) | Systemförvaltare | Incheckning och gate | Magnus Khalil |
-| Magnus Khalil | magnus.khalil@swedin.flyg | 079-8212741 | Medarbetare | Gruppchef | Incheckning och gate | Elin Åkesson |
 | Maksym Kovalenko | maksym.kovalenko@swedin.flyg | 079-7552102 | Nyanställd (start 2027-02-15) | Systemförvaltare | Incheckning och gate | Magnus Khalil |
-| Mikael Engström | mikael.engstrom@swedin.flyg | 079-4363930 | Medarbetare | Systemtekniker | Incheckning och gate | Magnus Khalil |
-| Timo Heikkinen | timo.heikkinen@swedin.flyg | 079-7829190 | Medarbetare | Systemtekniker | Incheckning och gate | Magnus Khalil |
 | Wilma Edlund | wilma.edlund@swedin.flyg | 079-5133900 | Nyanställd (start 2027-01-18) | Systemtekniker | Incheckning och gate | Magnus Khalil |
 | Anna Zielinski | anna.zielinski@swedin.flyg | 079-5258696 | Medarbetare | Incidentansvarig | Incident och problem | Maria Björk |
 | Jonas Engström | jonas.engstrom@swedin.flyg | 079-0086085 | Medarbetare | Problemansvarig | Incident och problem | Maria Björk |
 | Maria Björk | maria.bjork@swedin.flyg | 079-5993671 | Medarbetare | Teamledare | Incident och problem | Jonas Dahl |
 | Pim Tran | pim.tran@swedin.flyg | 079-2596457 | Medarbetare | Incidentansvarig | Incident och problem | Maria Björk |
 | Wilma Persson | wilma.persson@swedin.flyg | 079-2036298 | Nyanställd (start 2027-02-15) | Problemansvarig | Incident och problem | Maria Björk |
-| Camilla Engström | camilla.engstrom@swedin.flyg | 079-6900650 | Medarbetare | Integrationsutvecklare | Integration | Shirin Farahani |
-| Dilan Barzani | dilan.barzani@swedin.flyg | 079-1621728 | Medarbetare | Integrationsutvecklare | Integration | Shirin Farahani |
 | Joel Fransson | joel.fransson@swedin.flyg | 079-7580296 | Nyanställd (start 2027-03-15) | Integrationsutvecklare | Integration | Shirin Farahani |
 | Navid Rostami | navid.rostami@swedin.flyg | 079-7009167 | Nyanställd (start 2027-01-04) | Integrationsutvecklare | Integration | Shirin Farahani |
-| Sara Rahman | sara.rahman@swedin.flyg | 079-3264621 | Medarbetare | Integrationsutvecklare | Integration | Shirin Farahani |
-| Shirin Farahani | shirin.farahani@swedin.flyg | 079-8362112 | Medarbetare | Teamledare | Integration | Oskar Falk |
-| Viktor Heikkinen | viktor.heikkinen@swedin.flyg | 079-6209730 | Medarbetare | Integrationsutvecklare | Integration | Shirin Farahani |
 | Albin Wikström | albin.wikstrom@swedin.flyg | 079-6549947 | Nyanställd (start 2027-01-25) | Intune-specialist | Klient och arbetsplats | Ville Heikkinen |
 | Dragan Petrović | dragan.petrovic@swedin.flyg | 079-6188185 | Medarbetare | Klienttekniker | Klient och arbetsplats | Ville Heikkinen |
 | Elias Hallberg | elias.hallberg@swedin.flyg | 079-9863904 | Nyanställd (start 2027-01-04) | Intune-specialist | Klient och arbetsplats | Ville Heikkinen |
@@ -181,13 +132,8 @@ Samma data finns som `Kontaktkatalog.xlsx` och `E-postkatalog.csv`.
 | Sanjay Nair | sanjay.nair@swedin.flyg | 079-9462351 | Medarbetare | Nätverksspecialist | Nätverk och kommunikation | Erik Lindqvist |
 | Sofia Lindqvist | sofia.lindqvist@swedin.flyg | 079-8039473 | Medarbetare | Nätverkstekniker | Nätverk och kommunikation | Erik Lindqvist |
 | Bereket Asfaw | bereket.asfaw@swedin.flyg | 079-8562887 | Nyanställd (start 2027-02-08) | Systemtekniker | Passer- och säkerhetssystem | Timo Virtanen |
-| Fredrik Sundqvist | fredrik.sundqvist@swedin.flyg | 079-7355987 | Medarbetare | Systemförvaltare | Passer- och säkerhetssystem | Timo Virtanen |
 | Hugo Edlund | hugo.edlund@swedin.flyg | 079-5470089 | Nyanställd (start 2027-02-15) | Systemförvaltare | Passer- och säkerhetssystem | Timo Virtanen |
-| Johanna Holm | johanna.holm@swedin.flyg | 079-4342466 | Medarbetare | Systemförvaltare | Passer- och säkerhetssystem | Timo Virtanen |
 | Stina Törnqvist | stina.tornqvist@swedin.flyg | 079-1166158 | Nyanställd (start 2027-03-01) | Systemtekniker | Passer- och säkerhetssystem | Timo Virtanen |
-| Tiina Salminen | tiina.salminen@swedin.flyg | 079-8643174 | Medarbetare | Systemtekniker | Passer- och säkerhetssystem | Timo Virtanen |
-| Timo Virtanen | timo.virtanen@swedin.flyg | 079-7678186 | Medarbetare | Teamledare | Passer- och säkerhetssystem | Elin Åkesson |
-| Yonas Haile | yonas.haile@swedin.flyg | 079-1650441 | Medarbetare | Systemtekniker | Passer- och säkerhetssystem | Timo Virtanen |
 | Erik Ekström | erik.ekstrom@swedin.flyg | 079-8254204 | Medarbetare | Teamledare | Release | Jonas Dahl |
 | Jun Wang | jun.wang@swedin.flyg | 079-2262652 | Medarbetare | Releaseansvarig | Release | Erik Ekström |
 | Agnieszka Zielinski | agnieszka.zielinski@swedin.flyg | 079-0820199 | Medarbetare | Molnspecialist | Server, lagring och moln | Lena Heikkinen |
@@ -226,38 +172,23 @@ Samma data finns som `Kontaktkatalog.xlsx` och `E-postkatalog.csv`.
 | Sherzad Mahmoud | sherzad.mahmoud@swedin.flyg | 079-7274727 | Nyanställd (start 2027-03-01) | Servicedesktekniker | Servicedesk (1st line) | Maria Lundgren |
 | Sofia Falk | sofia.falk@swedin.flyg | 079-5983360 | Medarbetare | Servicedesktekniker | Servicedesk (1st line) | Maria Lundgren |
 | Ulrika Norberg | ulrika.norberg@swedin.flyg | 079-4219689 | Medarbetare | Servicedesktekniker | Servicedesk (1st line) | Maria Lundgren |
-| Baran Kaya | baran.kaya@swedin.flyg | 079-1645033 | Medarbetare | Licensansvarig | Styrning och leverantörer | Ulrika Laaksonen |
-| Burak Aydin | burak.aydin@swedin.flyg | 079-1354318 | Medarbetare | IT-controller | Styrning och leverantörer | Ulrika Laaksonen |
-| Ida Björk | ida.bjork@swedin.flyg | 079-1857850 | Medarbetare | Avtals- och leverantörsansvarig | Styrning och leverantörer | Ulrika Laaksonen |
-| Oskar Sundqvist | oskar.sundqvist@swedin.flyg | 079-4819091 | Medarbetare | Avtals- och leverantörsansvarig | Styrning och leverantörer | Ulrika Laaksonen |
-| Ulrika Laaksonen | ulrika.laaksonen@swedin.flyg | 079-4025425 | Medarbetare | Chef styrning och leverantörer | Styrning och leverantörer | Maria Holm |
-| Yousef Mansour | yousef.mansour@swedin.flyg | 079-0042527 | Medarbetare | IT-controller | Styrning och leverantörer | Ulrika Laaksonen |
-| Aino Virtanen | aino.virtanen@swedin.flyg | 079-6099226 | Medarbetare | Gruppchef | Teknisk support i terminal | Deepa Patel |
-| Amra Kovačević | amra.kovacevic@swedin.flyg | 079-9302111 | Medarbetare | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
-| Anan Pham | anan.pham@swedin.flyg | 079-7083634 | Medarbetare | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
-| Dragan Jovanović | dragan.jovanovic@swedin.flyg | 079-7735513 | Medarbetare | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
 | Ebba Ahlberg | ebba.ahlberg@swedin.flyg | 079-2270731 | Nyanställd (start 2027-01-18) | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
 | Hugo Lilja | hugo.lilja@swedin.flyg | 079-0572987 | Nyanställd (start 2027-03-08) | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
-| Johanna Björk | johanna.bjork@swedin.flyg | 079-6690306 | Medarbetare | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
-| Linh Nguyen | linh.nguyen@swedin.flyg | 079-1521428 | Medarbetare | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
 | Neha Menon | neha.menon@swedin.flyg | 079-6308337 | Nyanställd (start 2027-02-01) | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
 | Paweł Wójcik | pawel.wojcik@swedin.flyg | 079-2201443 | Nyanställd (start 2027-01-04) | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
-| Sanjay Patel | sanjay.patel@swedin.flyg | 079-9826714 | Medarbetare | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
 | Stina Edlund | stina.edlund@swedin.flyg | 079-7697676 | Nyanställd (start 2027-03-01) | Fälttekniker | Teknisk support i terminal | Aino Virtanen |
 | Aditya Menon | aditya.menon@swedin.flyg | 079-2166605 | Nyanställd (start 2027-03-22) | Systemutvecklare | Utveckling | Yasmin Rahman |
-| Arash Tehrani | arash.tehrani@swedin.flyg | 079-0003589 | Medarbetare | Testare | Utveckling | Yasmin Rahman |
-| Fredrik Hedlund | fredrik.hedlund@swedin.flyg | 079-0235427 | Medarbetare | Testare | Utveckling | Yasmin Rahman |
-| Magnus Sjöberg | magnus.sjoberg@swedin.flyg | 079-9170267 | Medarbetare | Systemutvecklare | Utveckling | Yasmin Rahman |
-| Martin Lindqvist | martin.lindqvist@swedin.flyg | 079-1546333 | Medarbetare | Systemutvecklare | Utveckling | Yasmin Rahman |
-| Niklas Falk | niklas.falk@swedin.flyg | 079-7570388 | Medarbetare | Systemutvecklare | Utveckling | Yasmin Rahman |
-| Sara Bergström | sara.bergstrom@swedin.flyg | 079-7539593 | Medarbetare | Systemutvecklare | Utveckling | Yasmin Rahman |
-| Shirin Karimi | shirin.karimi@swedin.flyg | 079-9741522 | Medarbetare | Testare | Utveckling | Yasmin Rahman |
 | Sofía Vargas | sofia.vargas@swedin.flyg | 079-9919727 | Nyanställd (start 2027-02-22) | Testare | Utveckling | Yasmin Rahman |
 | Wilma Nordin | wilma.nordin@swedin.flyg | 079-1232006 | Nyanställd (start 2027-02-01) | Testare | Utveckling | Yasmin Rahman |
-| Yasmin Rahman | yasmin.rahman@swedin.flyg | 079-2455491 | Medarbetare | Gruppchef | Utveckling | Oskar Falk |
 | Emma Ekström | emma.ekstrom@swedin.flyg | 079-9634879 | Medarbetare | Change manager | Ändring och CAB | Sofia Strand |
 | Hedvig Kronqvist | hedvig.kronqvist@swedin.flyg | 079-7986364 | Nyanställd (start 2027-02-08) | Change manager | Ändring och CAB | Sofia Strand |
 | Sofia Strand | sofia.strand@swedin.flyg | 079-9782214 | Medarbetare | Teamledare | Ändring och CAB | Jonas Dahl |
+| Amira Haddad | amira.haddad@swedin.flyg | 079-2281486 | Medarbetare | Teamledare | Cybersäkerhet | Gustav Zielinski |
+| Jonas Bergkvist | jonas.bergkvist@swedin.flyg | 079-3031852 | Medarbetare | Cybersäkerhetsspecialist | Cybersäkerhet | Amira Haddad |
+| Tuuli Korhonen | tuuli.korhonen@swedin.flyg | 079-2306824 | Medarbetare | OT-säkerhetsspecialist | Cybersäkerhet | Amira Haddad |
+| Farah Siddiqui | farah.siddiqui@swedin.flyg | 079-7950799 | Medarbetare | Dataskyddsombud (DPO) | Dataskydd | Maria Holm |
+| Oskar Nyberg | oskar.nyberg@swedin.flyg | 079-6026062 | Medarbetare | Biträdande dataskyddsombud | Dataskydd | Farah Siddiqui |
+| Elif Demir | elif.demir@swedin.flyg | 079-9274232 | Medarbetare | Biträdande dataskyddsombud | Dataskydd | Farah Siddiqui |
 
 Personal utanför IT finns på bladet Verksamhet och gäster på bladet Gäster i `Kontaktkatalog.xlsx`. Alla kolumner finns i `E-postkatalog.csv` och `Kontaktkatalog.xlsx`.
 

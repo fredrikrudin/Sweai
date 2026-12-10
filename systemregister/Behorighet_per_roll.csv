@@ -110,3 +110,16 @@ Styrning och leverantörer;Licenshantering;Licensanalytiker;Rollbehörighet;Serv
 Styrning och leverantörer;Upphandling och avtal;Handläggare;Rollbehörighet;ServiceNow-beställning;2
 Styrning och leverantörer;E-handel och inköp;Attestant;Rollbehörighet;ServiceNow-beställning;2
 Styrning och leverantörer;Affärssystem;Attestant;Rollbehörighet;Omada med chefsattest;5
+Cybersäkerhet;Säkerhetsövervakning (SIEM);Responder;Rollbehörighet;Omada med chefsattest;7
+Cybersäkerhet;Sårbarhetsskanning;Administratör;Rollbehörighet;Omada med chefsattest;5
+Cybersäkerhet;Skydd för klienter och servrar;Säkerhetsoperatör;Rollbehörighet;Omada med chefsattest;3
+Cybersäkerhet;Loggplattform;Power user;Rollbehörighet;Omada med chefsattest;3
+Cybersäkerhet;Brandväggshantering;Läsbehörighet;Rollbehörighet;Omada med chefsattest;7
+Cybersäkerhet;Nätverksåtkomstkontroll;Helpdesk;Rollbehörighet;Omada med chefsattest;5
+Cybersäkerhet;Nätverksövervakning;Läsbehörighet;Rollbehörighet;Omada med chefsattest;3
+Cybersäkerhet;Privilegierade konton (PAM);Användare av adminkonto;Rollbehörighet;Omada med chefsattest;5
+Dataskydd;Informationsskydd;Granskare;Rollbehörighet;Omada med chefsattest;3
+Dataskydd;Upphandling och avtal;Läsbehörighet;Rollbehörighet;Omada med chefsattest;2
+Dataskydd;Arkitekturregister;Läsare;Rollbehörighet;Omada med chefsattest;1
+Dataskydd;Loggplattform;Sökanvändare;Rollbehörighet;Omada med chefsattest;3
+Dataskydd;Rapportering och analys;Läsare;Rollbehörighet;Omada med chefsattest;1

@@ -572,3 +572,15 @@ ENH0570;Delad enhet;Samsung Galaxy Tab Active5;SHWP01GAWEM;Android 14;Delad – 
 ENH0571;Delad enhet;Samsung Galaxy Tab Active5;SHVESGBXF4K;Android 14;Delad – Räddningstjänst Edsbyn;;;Kompatibel;3 – Hanterad enhet;;2026-12-09;Ja;Intune (delat enhetsläge)
 ENH0572;Delad enhet;Samsung Galaxy Tab Active5;SHH6493XQJE;Android 14;Delad – Räddningstjänst Öregrund;;;Kompatibel;3 – Hanterad enhet;;2026-12-07;Ja;Intune (delat enhetsläge)
 ENH0573;Delad enhet;Samsung Galaxy Tab Active5;SHPBHPXAHLX;Android 14;Delad – Räddningstjänst Bohus;;;Kompatibel;3 – Hanterad enhet;;2026-12-10;Ja;Intune (delat enhetsläge)
+ENH0574;Dator;Lenovo ThinkPad P16s Gen 3;PF8E1ASDSCG;Windows 11 24H2;Amira Haddad;amira.haddad@swedin.flyg;P151;Kompatibel;5 – Privilegierad;;2026-12-08;Ja;Intune
+ENH0575;Mobil;iPhone 16;MB87LWDTCTE;iOS 18.2;Amira Haddad;amira.haddad@swedin.flyg;P151;Kompatibel;3 – Hanterad enhet;;2026-12-09;Ja;Intune
+ENH0576;Dator;Lenovo ThinkPad P16s Gen 3;PF33QG3F385;Windows 11 24H2;Jonas Bergkvist;jonas.bergkvist@swedin.flyg;P152;Kompatibel;5 – Privilegierad;;2026-12-09;Ja;Intune
+ENH0577;Mobil;Samsung Galaxy S24;MBFF416KQGV;Android 14;Jonas Bergkvist;jonas.bergkvist@swedin.flyg;P152;Kompatibel;3 – Hanterad enhet;;2026-12-10;Ja;Intune
+ENH0578;Dator;Lenovo ThinkPad P16s Gen 3;PFT5XD2JE59;Windows 11 24H2;Tuuli Korhonen;tuuli.korhonen@swedin.flyg;P153;Kompatibel;4 – Användare och enhet;;2026-12-08;Ja;Intune
+ENH0579;Mobil;iPhone 16;MBKD1HXV9AC;iOS 18.2;Tuuli Korhonen;tuuli.korhonen@swedin.flyg;P153;Kompatibel;3 – Hanterad enhet;;2026-12-07;Ja;Intune
+ENH0580;Dator;HP EliteBook 840 G11;PF1Y8LMHM5P;Windows 11 24H2;Farah Siddiqui;farah.siddiqui@swedin.flyg;P154;Kompatibel;4 – Användare och enhet;;2026-12-08;Ja;Intune
+ENH0581;Mobil;iPhone 15;MB03FU888VH;iOS 18.2;Farah Siddiqui;farah.siddiqui@swedin.flyg;P154;Kompatibel;3 – Hanterad enhet;;2026-12-10;Ja;Intune
+ENH0582;Dator;HP EliteBook 840 G11;PF6MMVZLGU5;Windows 11 24H2;Oskar Nyberg;oskar.nyberg@swedin.flyg;P155;Kompatibel;4 – Användare och enhet;;2026-12-10;Ja;Intune
+ENH0583;Mobil;iPhone 16;MBUHM7UYFZL;iOS 18.2;Oskar Nyberg;oskar.nyberg@swedin.flyg;P155;Kompatibel;3 – Hanterad enhet;;2026-12-09;Ja;Intune
+ENH0584;Dator;HP EliteBook 840 G11;PFZFFDKA38K;Windows 11 24H2;Elif Demir;elif.demir@swedin.flyg;P156;Kompatibel;4 – Användare och enhet;;2026-12-08;Ja;Intune
+ENH0585;Mobil;Google Pixel 8a;MB3U4BHL3QX;Android 14;Elif Demir;elif.demir@swedin.flyg;P156;Kompatibel;3 – Hanterad enhet;;2026-12-09;Ja;Intune

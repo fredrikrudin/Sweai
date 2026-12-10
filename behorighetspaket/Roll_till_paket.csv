@@ -22,4 +22,6 @@ CMDB och konfiguration;PKG-GRUND-IT;PKG-R-CMDB;PKG-P-EDS, PKG-P-ORE eller PKG-P-
 IT-säkerhet;PKG-GRUND-IT;PKG-R-SEC;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-KRIS
 Arkitektur;PKG-GRUND-IT;PKG-R-ARK;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
 Styrning och leverantörer;PKG-GRUND-IT;PKG-R-GOV;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;–
+Cybersäkerhet;PKG-GRUND-IT;PKG-R-CYB;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-ADMIN, PKG-T-FLYGSIDA, PKG-T-KRIS
+Dataskydd;PKG-GRUND-IT;PKG-R-DPO;PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering;PKG-T-KRIS
 Alla chefer;PKG-GRUND-IT;Gruppens rollpaket;Efter placering;PKG-T-CHEF

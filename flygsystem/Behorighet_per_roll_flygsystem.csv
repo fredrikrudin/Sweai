@@ -46,3 +46,6 @@ Ekonomi- och HR-system;FLY024;Avvikelserapportering (SMS);Administratör;Rollbeh
 IT-säkerhet;FLY023;Krisledning och beredskap;Administratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY023
 IT-säkerhet;FLY022;Radiokommunikation (Rakel-gränssnitt);Användare;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY022
 IT-säkerhet;FLY011;Säkerhetskontroll, skannerhantering;Övervakning;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY011
+Cybersäkerhet;FLY011;Säkerhetskontroll, skannerhantering;Övervakning;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20;Ja;https://omada.swedin.flyg/bestall/FLY011
+Cybersäkerhet;FLY023;Krisledning och beredskap;Läsbehörighet;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15;Ja;https://omada.swedin.flyg/bestall/FLY023
+Dataskydd;FLY024;Avvikelserapportering (SMS);Utredare;Rollbehörighet;Automatiskt vid anställning;0;Nej;https://omada.swedin.flyg/bestall/FLY024

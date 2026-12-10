@@ -47,6 +47,8 @@ Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `R
 | PKG-R-SEC | Rollpaket IT-säkerhet | Rollpaket | IT-säkerhet | 8 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-SEC) |
 | PKG-R-ARK | Rollpaket Arkitektur | Rollpaket | Arkitektur | 4 | Chef | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-ARK) |
 | PKG-R-GOV | Rollpaket Styrning och leverantörer | Rollpaket | Styrning och leverantörer | 4 | Chef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-GOV) |
+| PKG-R-DPO | Rollpaket Dataskydd | Rollpaket | Dataskydd | 6 | Chef och systemägare | Nej | 3 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-DPO) |
+| PKG-R-CYB | Rollpaket Cybersäkerhet | Rollpaket | Cybersäkerhet | 10 | Chef, systemägare och säkerhetschef | Ja | 20 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-R-CYB) |
 | PKG-P-EDS | Flygplatspaket Edsbyn | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-P-EDS) |
 | PKG-P-ORE | Flygplatspaket Öregrund | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-P-ORE) |
 | PKG-P-BOH | Flygplatspaket Bohus | Flygplatspaket | Alla som arbetar på plats | 4 | Chef, systemägare och säkerhetschef | Nej | 5 | 12 månader | [Beställ](https://omada.swedin.flyg/paket/PKG-P-BOH) |
@@ -87,9 +89,9 @@ Filerna finns också som CSV: `Behorighetspaket.csv`, `Paketinnehall.csv` och `R
 | IT-säkerhet | PKG-GRUND-IT | PKG-R-SEC | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | PKG-T-KRIS |
 | Arkitektur | PKG-GRUND-IT | PKG-R-ARK | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | – |
 | Styrning och leverantörer | PKG-GRUND-IT | PKG-R-GOV | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | – |
+| Cybersäkerhet | PKG-GRUND-IT | PKG-R-CYB | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | PKG-T-ADMIN, PKG-T-FLYGSIDA, PKG-T-KRIS |
+| Dataskydd | PKG-GRUND-IT | PKG-R-DPO | PKG-P-EDS, PKG-P-ORE eller PKG-P-BOH efter placering | PKG-T-KRIS |
 | Alla chefer | PKG-GRUND-IT | Gruppens rollpaket | Efter placering | PKG-T-CHEF |
-
-Medarbetare som arbetar hemifrån får också PKG-T-VPN, och administratörer PKG-T-VPN-ADMIN. Se [VPN-instruktionen](../vpn/VPN_instruktion.md).
 
 ## Innehåll per paket
 
@@ -418,6 +420,36 @@ Standardbehörigheter för en ny medarbetare i Styrning och leverantörer. Attes
 | SYS049 | Upphandling och avtal | Handläggare | 2 | Nej |
 | SYS046 | E-handel och inköp | Attestant | 2 | Nej |
 | SYS043 | Affärssystem | Attestant | 5 | Nej |
+
+### PKG-R-DPO – Rollpaket Dataskydd
+
+Läsbehörighet för granskning av personuppgiftsbehandling, avtal, loggar och personuppgiftsincidenter. Attest: Chef och systemägare.
+
+| System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
+| --- | --- | --- | --- | --- |
+| SYS034 | Informationsskydd | Granskare | 3 | Nej |
+| SYS049 | Upphandling och avtal | Läsbehörighet | 2 | Nej |
+| SYS047 | Arkitekturregister | Läsare | 1 | Nej |
+| SYS021 | Loggplattform | Sökanvändare | 3 | Nej |
+| SYS040 | Rapportering och analys | Läsare | 1 | Nej |
+| FLY024 | Avvikelserapportering (SMS) | Utredare | 0 | Nej |
+
+### PKG-R-CYB – Rollpaket Cybersäkerhet
+
+Behörigheter för penetrationstester, sårbarhetsskanning, OT-säkerhet och incidentstöd. Attest: Chef, systemägare och säkerhetschef.
+
+| System-ID | System | Behörighetsroll | Ledtid (dagar) | Säkerhetsprövning |
+| --- | --- | --- | --- | --- |
+| SYS032 | Säkerhetsövervakning (SIEM) | Responder | 7 | Ja |
+| SYS033 | Sårbarhetsskanning | Administratör | 5 | Ja |
+| SYS031 | Skydd för klienter och servrar | Säkerhetsoperatör | 3 | Nej |
+| SYS021 | Loggplattform | Power user | 3 | Nej |
+| SYS025 | Brandväggshantering | Läsbehörighet | 7 | Ja |
+| SYS024 | Nätverksåtkomstkontroll | Helpdesk | 5 | Ja |
+| SYS022 | Nätverksövervakning | Läsbehörighet | 3 | Nej |
+| SYS010 | Privilegierade konton (PAM) | Användare av adminkonto | 5 | Ja |
+| FLY011 | Säkerhetskontroll, skannerhantering | Övervakning | 20 | Ja |
+| FLY023 | Krisledning och beredskap | Läsbehörighet | 15 | Ja |
 
 ### PKG-P-EDS – Flygplatspaket Edsbyn
 

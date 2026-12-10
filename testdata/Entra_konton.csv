@@ -10,7 +10,7 @@ dragan.petrovic@swedin.flyg;Dragan Petrović;Medlem;P043;Klient och arbetsplats;
 per.hedlund@swedin.flyg;Per Hedlund;Medlem;P085;Driftcentral 24/7;hao.li@swedin.flyg;Aktiverat;2018-01-23;2026-11-28 06:44;Microsoft 365 E5;Ja;Nej;
 lena.heikkinen@swedin.onmicro.flyg;Lena Heikkinen (adm);Sys-adm-konto;P064;Server, lagring och moln;;Aktiverat;2026-02-09;2026-12-05 08:36;Microsoft Entra ID P1;Ja;Nej;
 samira.jaber@swedin.flyg;Samira Jaber;Medlem;V059;Markservice och ramp;lisa.sandstrom@swedin.flyg;Aktiverat;2022-08-24;2026-11-28 17:23;Microsoft 365 F3;Ja;Nej;
-ida.westerlund@swedin.flyg;Ida Westerlund;Medlem;P116;Ekonomi- och HR-system;oskar.falk@swedin.flyg;Aktiverat;2025-03-30;2026-11-27 18:20;Microsoft 365 E5;Ja;Nej;
+ida.westerlund@swedin.flyg;Ida Westerlund;Medlem;P116;Ekonomi- och HR-system;;Aktiverat;2025-03-30;2026-11-27 18:20;Microsoft 365 E5;Ja;Nej;
 khaled.hussein@swedin.flyg;Khaled Hussein;Medlem;V018;Säkerhetskontroll;tobias.nilsson@swedin.flyg;Aktiverat;2013-09-24;2026-06-20 10:05;Microsoft 365 F3;Ja;Nej;
 jonas.akesson@swedin.flyg;Jonas Åkesson;Medlem;P074;Identitet och behörighet;helena.lindqvist@swedin.flyg;Aktiverat;2014-05-06;2026-12-04 13:33;Microsoft 365 E5;Ja;Nej;
 karl.lindqvist@swedin.onmicro.flyg;Karl Lindqvist (adm);Sys-adm-konto;P058;Nätverk och kommunikation;;Aktiverat;2022-08-30;2026-08-06 13:43;Microsoft Entra ID P1;Ja;Nej;
@@ -22,7 +22,7 @@ mehmet.demir@swedin.flyg;Mehmet Demir;Medlem;P067;Server, lagring och moln;lena.
 mikael.norlin@swedin.flyg;Mikael Norlin;Medlem;V065;Markservice och ramp;lisa.sandstrom@swedin.flyg;Aktiverat;2013-04-05;2026-12-01 09:55;Microsoft 365 F3;Ja;Nej;
 lisa.karlsson@swedin.flyg;Lisa Karlsson;Medlem;V027;Säkerhetskontroll;tobias.nilsson@swedin.flyg;Aktiverat;2024-06-30;2026-11-26 13:29;Microsoft 365 F3;Ja;Nej;
 anders.nowak@swedin.flyg;Anders Nowak;Medlem;P062;Nätverk och kommunikation;erik.lindqvist@swedin.flyg;Aktiverat;2022-10-30;2026-03-26 10:05;Microsoft 365 E5;Ja;Nej;
-niklas.falk@swedin.flyg;Niklas Falk;Medlem;P131;Utveckling;yasmin.rahman@swedin.flyg;Aktiverat;2015-04-21;2026-12-10 13:39;Microsoft 365 E5;Ja;Nej;
+niklas.falk@swedin.flyg;Niklas Falk;Medlem;P131;Utveckling;;Aktiverat;2015-04-21;2026-12-10 13:39;Microsoft 365 E5;Ja;Nej;
 beata.krawczyk@swedin.flyg;Beata Krawczyk;Medlem;V073;Teknik och fastighet;senad.popovic@swedin.flyg;Aktiverat;2018-07-08;2026-12-03 10:38;Microsoft 365 F3;Ja;Nej;
 sofia.strand@swedin.flyg;Sofia Strand;Medlem;P145;Ändring och CAB;jonas.dahl@swedin.flyg;Aktiverat;2015-11-30;2026-12-10 21:50;Microsoft 365 E5;Ja;Nej;
 shirin.farahani@swedin.flyg;Shirin Farahani;Medlem;P121;Integration;oskar.falk@swedin.flyg;Aktiverat;2018-03-09;2026-12-04 11:43;Microsoft 365 E5;Ja;Nej;
@@ -184,7 +184,7 @@ ulrika.laaksonen@swedin.flyg;Ulrika Laaksonen;Medlem;P014;Styrning och leverant�
 mikael.dahl@swedin.flyg;Mikael Dahl;Medlem;P023;Servicedesk (1st line);maria.lundgren@swedin.flyg;Aktiverat;2010-04-12;2026-12-04 22:52;Microsoft 365 E5;Ja;Nej;
 mats.gustafsson@swedin.flyg;Mats Gustafsson;Medlem;V016;Säkerhetskontroll;tobias.nilsson@swedin.flyg;Aktiverat;2008-02-01;2026-12-06 08:40;Microsoft 365 F3;Ja;Nej;
 maria.bjork@swedin.flyg;Maria Björk;Medlem;P141;Incident och problem;jonas.dahl@swedin.flyg;Aktiverat;2018-09-05;2026-12-05 21:42;Microsoft 365 E5;Ja;Nej;
-fredrik.hedlund@swedin.flyg;Fredrik Hedlund;Medlem;P128;Utveckling;yasmin.rahman@swedin.flyg;Aktiverat;2006-08-23;2026-12-04 20:54;Microsoft 365 E5;Ja;Nej;
+fredrik.hedlund@swedin.flyg;Fredrik Hedlund;Medlem;P128;Utveckling;;Aktiverat;2006-08-23;2026-12-04 20:54;Microsoft 365 E5;Ja;Nej;
 karolina.andersson@swedin.flyg;Karolina Andersson;Medlem;V075;Teknik och fastighet;senad.popovic@swedin.flyg;Aktiverat;2025-07-11;2026-11-27 12:31;Microsoft 365 F3;Ja;Nej;
 pawel.wojcik@swedin.flyg;Paweł Wójcik;Medlem;N003;Teknisk support i terminal;aino.virtanen@swedin.flyg;Aktiverat;2026-12-21;;Microsoft 365 E5;Nej;Nej;
 mats.jansson@swedin.flyg;Mats Jansson;Medlem;V047;Terminal och kundservice;birgitta.norlin@swedin.flyg;Aktiverat;2008-05-04;2026-12-06 09:31;Microsoft 365 F3;Ja;Nej;

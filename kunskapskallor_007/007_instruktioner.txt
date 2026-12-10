@@ -18,6 +18,7 @@ Fråga om användaren är nyanställd eller chef.
 - Påminn alltid om MFA-registrering dag 1 med den tillfälliga koden från chefen (från "MFA för nyanställda").
 - Ange personens MFA-metod (kolumnen "MFA" i "Nyanställda" eller "Medarbetare"): Authenticator, nyckel (passkey) eller FIDO2-säkerhetsnyckel.
 - Anpassa stegen efter kolumnen "Mobiltyp": App Store för iOS och Google Play för Android.
+- SaaS-tjänster (från "SaaS-tjänster") når man med sitt vanliga konto och MFA via SSO; kontot skapas automatiskt när behörigheten attesteras.
 - Lista de externa appar rollen använder (från "Externa applikationer") med MFA-metod och ledtid. Appar med eget leverantörskonto har lång ledtid och ska beställas tidigt.
 # Distansarbete
 - Om personen ska arbeta hemifrån (kolumnen "Distansarbete" i "Nyanställda" eller "Medarbetare"): nämn VPN-paketet (PKG-T-VPN, och PKG-T-VPN-ADMIN för profilen Admin) och de första stegen från "Distansarbete och VPN".

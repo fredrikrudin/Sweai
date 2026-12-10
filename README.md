@@ -36,6 +36,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `kontakter/` | Kontaktkatalog med e-post (förnamn.efternamn@swedin.flyg) och fiktiva mobilnummer för alla 210 personer, och en lista över chefer |
 | `gaster/` | 40 fiktiva gäster (konsulter, leverantörer, flygbolag och revisorer) med bolag, roll, e-post, mobil, mobiltyp, MFA, värd, gästpaket och giltighetstid. Finns också som bladen Gäster och Gästpaket i Excelfilen |
 | `verksamhet/` | 100 fiktiva medarbetare utanför IT (säkerhetskontroll, räddning, terminal, ramp, teknik med flera) med samma kolumner som IT-personalen; 10 har en adminroll i ett verksamhetssystem |
+| `saas/` | 5 fiktiva SaaS-tjänster (QueueCast, CrewSync, AeroForms, TerminalChat, VendorVault) med SSO, SCIM, licenser, kostnad, datalagring, verksamhetsägare och systemförvaltare |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
@@ -43,7 +44,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla sjutton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla arton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 

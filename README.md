@@ -38,6 +38,8 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `verksamhet/` | 100 fiktiva medarbetare utanför IT (säkerhetskontroll, räddning, terminal, ramp, teknik med flera) med samma kolumner som IT-personalen; 10 har en adminroll i ett verksamhetssystem |
 | `saas/` | 5 fiktiva SaaS-tjänster (QueueCast, CrewSync, AeroForms, TerminalChat, VendorVault) med SSO, SCIM, licenser, kostnad, datalagring, verksamhetsägare och systemförvaltare |
 | `testdata/` | Utökad testdata: Entra-export med 44 avsiktliga fel och facit, avslut och rollbyten, enheter, grupper och villkorlig åtkomst, utbildningar och ServiceNow-ärenden |
+| `testdata/Test-tenant.md` | Guide för att läsa in och använda testdatan i en separat test-tenant för Entra ID och Microsoft 365 |
+| `Uppdragslogg.md` | Logg över alla uppgifter och ändringar i projektet |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 

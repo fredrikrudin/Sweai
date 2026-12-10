@@ -2,6 +2,8 @@
 
 Sju tillägg som gör testdatan användbar för att testa nya system: identitets- och behörighetshantering, HR-integration, enhetshantering, utbildningsportaler och ärendehantering. Allt är fiktivt och bygger på samma personer och system som resten av projektet.
 
+Hur datan läses in i en test-tenant beskrivs i [Test-tenant.md](Test-tenant.md).
+
 Alla dataset finns som CSV i den här mappen, samlade i `Testdata_utokad.xlsx` och som egna blad i `02_Organisation_och_system.xlsx`.
 
 | Dataset | Rader | Fil |

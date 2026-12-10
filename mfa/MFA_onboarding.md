@@ -49,6 +49,16 @@ SMS och röstsamtal är inte tillåtna som MFA-metod, eftersom de är lätta att
 3. Skanna QR-koden med **Microsoft Authenticator**. Koden visas då bredvid dina andra konton i appen.
 4. Spara leverantörens reservkoder i lösenordshanteraren, inte på papper eller i en vanlig fil.
 
+## Gäster
+
+Konsulter, leverantörer, flygbolag och revisorer får ett gästkonto (Entra B2B) och använder en av tre metoder, se [gäster](../gaster/README.md):
+
+| Metod | Gäller |
+| --- | --- |
+| Hemorganisationens MFA | Bolag vars MFA SweDin litar på via cross-tenant-förtroende. Inget extra att registrera |
+| Authenticator i SweDins katalog | Gäster vars organisation saknar godkänd MFA, till exempel flygbolag och revisorer. Registreras vid första inloggningen |
+| Utlånad FIDO2-nyckel | Leverantörer som når system med säkerhetsskydd. Hämtas hos servicedesk och lämnas tillbaka när uppdraget slutar |
+
 ## Särskilda fall
 
 | Situation | Gör så här |

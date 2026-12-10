@@ -34,6 +34,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `vpn/` | Fiktiv rutin för distansarbete: vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, beställning, första anslutningen och felsökning |
 | `sakerhetsprovning/` | Säkerhetsklasser, statusar för registerkontroll och vad chef och nyanställd gör när prövningen inte är klar, med hänvisning till säkerhetsskyddslagen |
 | `kontakter/` | Kontaktkatalog med e-post (förnamn.efternamn@swedin.flyg) och fiktiva mobilnummer för alla 210 personer, och en lista över chefer |
+| `gaster/` | 40 fiktiva gäster (konsulter, leverantörer, flygbolag och revisorer) med bolag, roll, e-post, mobil, mobiltyp, MFA, värd, gästpaket och giltighetstid. Finns också som bladen Gäster och Gästpaket i Excelfilen |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 
@@ -41,7 +42,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla femton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla sexton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
 

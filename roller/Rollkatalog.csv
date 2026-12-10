@@ -1,0 +1,116 @@
+﻿Organisation;Titel;Grupp;Enhet;Antal;Licens;Paket;Antal system;Zoner;Säkerhetsprövning;Längsta ledtid (dagar);Antal med adminkonto;Fil
+IT;IT-chef (CIO);Ledning;Ledning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-T-CHEF, PKG-T-KRIS;18;MOLN, SERVER;Ja;20;0;roller/it/it_chef_cio.md
+IT;Säkerhetschef IT;IT-säkerhet;Stab;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SEC, PKG-T-KRIS, PKG-T-CHEF;23;MGMT, MOLN, OT, SERVER;Ja;20;0;roller/it/sakerhetschef_it.md
+IT;Informationssäkerhetsspecialist;IT-säkerhet;Stab;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SEC, PKG-T-KRIS, PKG-T-VPN;20;MGMT, MOLN, OT, SERVER;Ja;20;0;roller/it/informationssakerhetsspecialist.md
+IT;Säkerhetsskyddsspecialist;IT-säkerhet;Stab;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SEC, PKG-T-KRIS, PKG-T-VPN;20;MGMT, MOLN, OT, SERVER;Ja;20;0;roller/it/sakerhetsskyddsspecialist.md
+IT;Säkerhetsanalytiker (SOC);IT-säkerhet;Stab;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SEC, PKG-T-KRIS, PKG-T-VPN;20;MGMT, MOLN, OT, SERVER;Ja;20;1;roller/it/sakerhetsanalytiker_soc.md
+IT;Chefsarkitekt;Arkitektur;Stab;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-ARK, PKG-T-CHEF, PKG-T-VPN;19;MOLN, SERVER;Nej;3;0;roller/it/chefsarkitekt.md
+IT;Enterprisearkitekt;Arkitektur;Stab;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-ARK, PKG-T-VPN;16;MOLN, SERVER;Nej;3;0;roller/it/enterprisearkitekt.md
+IT;Lösningsarkitekt;Arkitektur;Stab;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-ARK, PKG-T-VPN;16;MOLN, SERVER;Nej;3;0;roller/it/losningsarkitekt.md
+IT;Chef styrning och leverantörer;Styrning och leverantörer;Stab;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GOV, PKG-T-CHEF, PKG-T-VPN;19;MOLN, SERVER;Nej;5;0;roller/it/chef_styrning_och_leverantorer.md
+IT;IT-controller;Styrning och leverantörer;Stab;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GOV;16;MOLN, SERVER;Nej;5;0;roller/it/it_controller.md
+IT;Avtals- och leverantörsansvarig;Styrning och leverantörer;Stab;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GOV, PKG-T-VPN;16;MOLN, SERVER;Nej;5;0;roller/it/avtals_och_leverantorsansvarig.md
+IT;Licensansvarig;Styrning och leverantörer;Stab;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GOV;16;MOLN, SERVER;Nej;5;0;roller/it/licensansvarig.md
+IT;Enhetschef;Användarservice;Användarservice;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-T-CHEF, PKG-T-KRIS;18;MOLN, SERVER;Ja;20;0;roller/it/enhetschef_anvandarservice.md
+IT;Enhetschef;Infrastruktur och drift;Infrastruktur och drift;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-T-CHEF, PKG-T-KRIS;18;MOLN, SERVER;Ja;20;0;roller/it/enhetschef_infrastruktur_och_drift.md
+IT;Enhetschef;Flygplatssystem;Flygplatssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-T-CHEF, PKG-T-KRIS;18;MOLN, SERVER;Ja;20;0;roller/it/enhetschef_flygplatssystem.md
+IT;Enhetschef;Verksamhetssystem;Verksamhetssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-T-CHEF, PKG-T-KRIS;18;MOLN, SERVER;Ja;20;0;roller/it/enhetschef_verksamhetssystem.md
+IT;Enhetschef;IT-servicestyrning;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-T-CHEF, PKG-T-KRIS;18;MOLN, SERVER;Ja;20;0;roller/it/enhetschef_it_servicestyrning.md
+IT;Gruppchef;Servicedesk (1st line);Användarservice;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SD, PKG-T-JOUR, PKG-T-CHEF, PKG-T-VPN;22;DMZ, MOLN, OP, SERVER;Nej;15;0;roller/it/gruppchef_servicedesk_1st_line.md
+IT;Servicedesktekniker;Servicedesk (1st line);Användarservice;14;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SD, PKG-T-JOUR, PKG-T-VPN;19;DMZ, MOLN, OP, SERVER;Nej;15;0;roller/it/servicedesktekniker.md
+IT;Gruppchef;Klient och arbetsplats;Användarservice;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-KLI, PKG-T-ADMIN, PKG-T-CHEF;20;DMZ, MGMT, MOLN, SERVER;Ja;5;0;roller/it/gruppchef_klient_och_arbetsplats.md
+IT;Klienttekniker;Klient och arbetsplats;Användarservice;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-KLI, PKG-T-ADMIN, PKG-T-VPN-ADMIN;17;DMZ, MGMT, MOLN, SERVER;Ja;5;0;roller/it/klienttekniker.md
+IT;Intune-specialist;Klient och arbetsplats;Användarservice;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-KLI, PKG-T-ADMIN, PKG-T-VPN-ADMIN;17;DMZ, MGMT, MOLN, SERVER;Ja;5;0;roller/it/intune_specialist.md
+IT;Gruppchef;Teknisk support i terminal;Användarservice;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-TERM, PKG-T-FLYGSIDA, PKG-T-CHEF;25;DMZ, MOLN, OP, OT, SERVER;Ja;20;0;roller/it/gruppchef_teknisk_support_i_terminal.md
+IT;Fälttekniker;Teknisk support i terminal;Användarservice;6;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-TERM, PKG-T-FLYGSIDA;22;DMZ, MOLN, OP, OT, SERVER;Ja;20;0;roller/it/falttekniker.md
+IT;Teamledare;Mobila enheter;Användarservice;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-MOB, PKG-T-CHEF, PKG-T-VPN;18;DMZ, MOLN, SERVER;Nej;3;0;roller/it/teamledare_mobila_enheter.md
+IT;Mobilitetsspecialist;Mobila enheter;Användarservice;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-MOB, PKG-T-VPN;15;DMZ, MOLN, SERVER;Nej;3;0;roller/it/mobilitetsspecialist.md
+IT;Gruppchef;Nätverk och kommunikation;Infrastruktur och drift;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-NAT, PKG-T-ADMIN, PKG-T-JOUR, PKG-T-FLYGSIDA, PKG-T-CHEF, PKG-T-VPN-ADMIN;24;IOT, MGMT, MOLN, OT, SERVER;Ja;20;1;roller/it/gruppchef_natverk_och_kommunikation.md
+IT;Nätverkstekniker;Nätverk och kommunikation;Infrastruktur och drift;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-NAT, PKG-T-ADMIN, PKG-T-JOUR, PKG-T-FLYGSIDA, PKG-T-VPN-ADMIN;21;IOT, MGMT, MOLN, OT, SERVER;Ja;20;1;roller/it/natverkstekniker.md
+IT;Nätverksspecialist;Nätverk och kommunikation;Infrastruktur och drift;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-NAT, PKG-T-ADMIN, PKG-T-JOUR, PKG-T-FLYGSIDA, PKG-T-VPN-ADMIN;21;IOT, MGMT, MOLN, OT, SERVER;Ja;20;1;roller/it/natverksspecialist.md
+IT;Gruppchef;Server, lagring och moln;Infrastruktur och drift;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SRV, PKG-T-ADMIN, PKG-T-JOUR, PKG-T-CHEF, PKG-T-VPN-ADMIN;21;MGMT, MOLN, SERVER;Ja;15;1;roller/it/gruppchef_server_lagring_och_moln.md
+IT;Drifttekniker server;Server, lagring och moln;Infrastruktur och drift;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SRV, PKG-T-ADMIN, PKG-T-JOUR, PKG-T-VPN-ADMIN;18;MGMT, MOLN, SERVER;Ja;15;2;roller/it/drifttekniker_server.md
+IT;Molnspecialist;Server, lagring och moln;Infrastruktur och drift;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-SRV, PKG-T-ADMIN, PKG-T-JOUR, PKG-T-VPN-ADMIN;18;MGMT, MOLN, SERVER;Ja;15;0;roller/it/molnspecialist.md
+IT;Teamledare;Identitet och behörighet;Infrastruktur och drift;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-IAM, PKG-T-ADMIN, PKG-T-CHEF, PKG-T-VPN-ADMIN;19;MGMT, MOLN, SERVER;Ja;5;0;roller/it/teamledare_identitet_och_behorighet.md
+IT;IAM-specialist;Identitet och behörighet;Infrastruktur och drift;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-IAM, PKG-T-ADMIN, PKG-T-VPN-ADMIN;16;MGMT, MOLN, SERVER;Ja;5;2;roller/it/iam_specialist.md
+IT;Gruppchef;Driftcentral 24/7;Infrastruktur och drift;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DC, PKG-T-JOUR, PKG-T-CHEF;26;MGMT, MOLN, OP, OT, SERVER;Ja;15;0;roller/it/gruppchef_driftcentral_24_7.md
+IT;Driftoperatör;Driftcentral 24/7;Infrastruktur och drift;11;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DC, PKG-T-JOUR;23;MGMT, MOLN, OP, OT, SERVER;Ja;15;0;roller/it/driftoperator.md
+IT;Gruppchef;Flyginformation och skyltning;Flygplatssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-FIS, PKG-T-JOUR, PKG-T-CHEF;25;MOLN, OP, SERVER;Ja;15;0;roller/it/gruppchef_flyginformation_och_skyltning.md
+IT;Systemförvaltare;Flyginformation och skyltning;Flygplatssystem;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-FIS, PKG-T-JOUR, PKG-T-VPN;22;MOLN, OP, SERVER;Ja;15;0;roller/it/systemforvaltare_flyginformation_och_skyltning.md
+IT;Systemtekniker;Flyginformation och skyltning;Flygplatssystem;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-FIS, PKG-T-JOUR, PKG-T-VPN;22;MOLN, OP, SERVER;Ja;15;0;roller/it/systemtekniker_flyginformation_och_skyltning.md
+IT;Gruppchef;Incheckning och gate;Flygplatssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GATE, PKG-T-FLYGSIDA, PKG-T-CHEF;23;MOLN, OP, OT, SERVER;Ja;20;0;roller/it/gruppchef_incheckning_och_gate.md
+IT;Systemtekniker;Incheckning och gate;Flygplatssystem;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GATE, PKG-T-FLYGSIDA;20;MOLN, OP, OT, SERVER;Ja;20;0;roller/it/systemtekniker_incheckning_och_gate.md
+IT;Systemförvaltare;Incheckning och gate;Flygplatssystem;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-GATE, PKG-T-FLYGSIDA;20;MOLN, OP, OT, SERVER;Ja;20;0;roller/it/systemforvaltare_incheckning_och_gate.md
+IT;Gruppchef;Bagagesystem;Flygplatssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-BAG, PKG-T-JOUR, PKG-T-FLYGSIDA, PKG-T-CHEF;21;MOLN, OP, OT, SERVER;Ja;20;0;roller/it/gruppchef_bagagesystem.md
+IT;Systemtekniker bagage;Bagagesystem;Flygplatssystem;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-BAG, PKG-T-JOUR, PKG-T-FLYGSIDA;18;MOLN, OP, OT, SERVER;Ja;20;1;roller/it/systemtekniker_bagage.md
+IT;Automationsingenjör;Bagagesystem;Flygplatssystem;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-BAG, PKG-T-JOUR, PKG-T-FLYGSIDA;18;MOLN, OP, OT, SERVER;Ja;20;0;roller/it/automationsingenjor.md
+IT;Teamledare;Passer- och säkerhetssystem;Flygplatssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-PASS, PKG-T-ADMIN, PKG-T-FLYGSIDA, PKG-T-CHEF;24;MGMT, MOLN, OT, SERVER;Ja;20;0;roller/it/teamledare_passer_och_sakerhetssystem.md
+IT;Systemtekniker;Passer- och säkerhetssystem;Flygplatssystem;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-PASS, PKG-T-ADMIN, PKG-T-FLYGSIDA;21;MGMT, MOLN, OT, SERVER;Ja;20;1;roller/it/systemtekniker_passer_och_sakerhetssystem.md
+IT;Systemförvaltare;Passer- och säkerhetssystem;Flygplatssystem;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-PASS, PKG-T-ADMIN, PKG-T-FLYGSIDA;21;MGMT, MOLN, OT, SERVER;Ja;20;1;roller/it/systemforvaltare_passer_och_sakerhetssystem.md
+IT;Teamledare;Ekonomi- och HR-system;Verksamhetssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-EKHR, PKG-T-CHEF;22;MOLN, SERVER;Nej;5;0;roller/it/teamledare_ekonomi_och_hr_system.md
+IT;Systemförvaltare;Ekonomi- och HR-system;Verksamhetssystem;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-EKHR, PKG-T-VPN;19;MOLN, SERVER;Nej;5;0;roller/it/systemforvaltare_ekonomi_och_hr_system.md
+IT;Teamledare;Integration;Verksamhetssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-INT, PKG-T-CHEF;23;DMZ, MOLN, OP, SERVER;Ja;15;0;roller/it/teamledare_integration.md
+IT;Integrationsutvecklare;Integration;Verksamhetssystem;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-INT, PKG-T-VPN;20;DMZ, MOLN, OP, SERVER;Ja;15;1;roller/it/integrationsutvecklare.md
+IT;Gruppchef;Utveckling;Verksamhetssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DEV, PKG-T-CHEF;20;MOLN, SERVER;Nej;3;0;roller/it/gruppchef_utveckling.md
+IT;Systemutvecklare;Utveckling;Verksamhetssystem;4;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DEV, PKG-T-VPN;17;MOLN, SERVER;Nej;3;0;roller/it/systemutvecklare.md
+IT;Testare;Utveckling;Verksamhetssystem;3;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DEV, PKG-T-VPN;17;MOLN, SERVER;Nej;3;0;roller/it/testare.md
+IT;Gruppchef;Data, analys och AI;Verksamhetssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DATA, PKG-T-AI, PKG-T-CHEF, PKG-T-VPN;24;IOT, MOLN, OP, SERVER;Ja;15;0;roller/it/gruppchef_data_analys_och_ai.md
+IT;Dataingenjör;Data, analys och AI;Verksamhetssystem;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DATA, PKG-T-AI, PKG-T-VPN;21;IOT, MOLN, OP, SERVER;Ja;15;0;roller/it/dataingenjor.md
+IT;Dataanalytiker;Data, analys och AI;Verksamhetssystem;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DATA, PKG-T-AI, PKG-T-VPN;21;IOT, MOLN, OP, SERVER;Ja;15;0;roller/it/dataanalytiker.md
+IT;AI-specialist;Data, analys och AI;Verksamhetssystem;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-DATA, PKG-T-AI;21;IOT, MOLN, OP, SERVER;Ja;15;0;roller/it/ai_specialist.md
+IT;Teamledare;Incident och problem;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-INC, PKG-T-CHEF, PKG-T-VPN;18;MOLN, SERVER;Nej;2;0;roller/it/teamledare_incident_och_problem.md
+IT;Incidentansvarig;Incident och problem;IT-servicestyrning;2;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-INC, PKG-T-VPN;15;MOLN, SERVER;Nej;2;0;roller/it/incidentansvarig.md
+IT;Problemansvarig;Incident och problem;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-INC, PKG-T-VPN;15;MOLN, SERVER;Nej;2;0;roller/it/problemansvarig.md
+IT;Teamledare;Ändring och CAB;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-CHG, PKG-T-CAB, PKG-T-CHEF, PKG-T-VPN;18;MOLN, SERVER;Nej;2;0;roller/it/teamledare_andring_och_cab.md
+IT;Change manager;Ändring och CAB;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-CHG, PKG-T-CAB;15;MOLN, SERVER;Nej;2;0;roller/it/change_manager.md
+IT;Teamledare;Release;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-REL, PKG-T-CAB, PKG-T-CHEF, PKG-T-VPN;18;MOLN, SERVER;Nej;2;0;roller/it/teamledare_release.md
+IT;Releaseansvarig;Release;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-REL, PKG-T-CAB, PKG-T-VPN;15;MOLN, SERVER;Nej;2;0;roller/it/releaseansvarig.md
+IT;Teamledare;CMDB och konfiguration;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-CMDB, PKG-T-CHEF;18;MOLN, SERVER;Nej;2;0;roller/it/teamledare_cmdb_och_konfiguration.md
+IT;Konfigurationsansvarig;CMDB och konfiguration;IT-servicestyrning;1;Microsoft 365 E5;PKG-GRUND-IT, PKG-R-CMDB;15;MOLN, SERVER;Nej;2;0;roller/it/konfigurationsansvarig.md
+Verksamhet;Driftdirektör;Flygplatsledning;Flygplatsledning;1;Microsoft 365 E5;–;16;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/driftdirektor.md
+Verksamhet;Flygplatschef Edsbyn;Flygplatsledning;Flygplatsledning;1;Microsoft 365 E5;–;15;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/flygplatschef_edsbyn.md
+Verksamhet;Flygplatschef Öregrund;Flygplatsledning;Flygplatsledning;1;Microsoft 365 E5;–;15;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/flygplatschef_oregrund.md
+Verksamhet;Flygplatschef Bohus;Flygplatsledning;Flygplatsledning;1;Microsoft 365 E5;–;15;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/flygplatschef_bohus.md
+Verksamhet;Chef ledningscentral;Ledningscentral (APOC);Ledningscentral (APOC);1;Microsoft 365 E5;–;17;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/chef_ledningscentral.md
+Verksamhet;Trafikledare flygsida;Ledningscentral (APOC);Ledningscentral (APOC);4;Microsoft 365 E5;–;14;IOT, MOLN, OP, OT, SERVER;Ja;20;0;roller/verksamhet/trafikledare_flygsida.md
+Verksamhet;Driftledare;Ledningscentral (APOC);Ledningscentral (APOC);3;Microsoft 365 E5;–;15;MOLN, OP, OT, SERVER;Ja;15;0;roller/verksamhet/driftledare.md
+Verksamhet;Chef säkerhetskontroll;Säkerhetskontroll;Säkerhetskontroll;1;Microsoft 365 E5;–;14;IOT, MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/chef_sakerhetskontroll.md
+Verksamhet;Säkerhetskontrollant;Säkerhetskontroll;Säkerhetskontroll;9;Microsoft 365 F3;–;11;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/sakerhetskontrollant.md
+Verksamhet;Gruppledare säkerhetskontroll;Säkerhetskontroll;Säkerhetskontroll;8;Microsoft 365 F3;–;13;IOT, MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/gruppledare_sakerhetskontroll.md
+Verksamhet;Räddningschef;Räddningstjänst;Räddningstjänst;1;Microsoft 365 E5;–;16;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/raddningschef.md
+Verksamhet;Brandman;Räddningstjänst;Räddningstjänst;4;Microsoft 365 F3;–;11;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/brandman.md
+Verksamhet;Styrkeledare;Räddningstjänst;Räddningstjänst;6;Microsoft 365 F3;–;12;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/styrkeledare.md
+Verksamhet;Chef terminal och kundservice;Terminal och kundservice;Terminal och kundservice;1;Microsoft 365 E5;–;15;MOLN, OP, SERVER;Ja;5;0;roller/verksamhet/chef_terminal_och_kundservice.md
+Verksamhet;Kundvärd;Terminal och kundservice;Terminal och kundservice;6;Microsoft 365 F3;–;12;DMZ, MOLN, OP, SERVER;Ja;3;0;roller/verksamhet/kundvard.md
+Verksamhet;Informationsvärd;Terminal och kundservice;Terminal och kundservice;4;Microsoft 365 F3;–;12;MOLN, OP, SERVER;Ja;5;0;roller/verksamhet/informationsvard.md
+Verksamhet;Assistans för resenärer;Terminal och kundservice;Terminal och kundservice;2;Microsoft 365 F3;–;10;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/assistans_for_resenarer.md
+Verksamhet;Chef markservice;Markservice och ramp;Markservice och ramp;1;Microsoft 365 E5;–;15;MOLN, OP, SERVER;Ja;3;0;roller/verksamhet/chef_markservice.md
+Verksamhet;Avisningsledare;Markservice och ramp;Markservice och ramp;4;Microsoft 365 F3;–;13;MOLN, OP, OT, SERVER;Ja;20;0;roller/verksamhet/avisningsledare.md
+Verksamhet;Fordonsförare flygsida;Markservice och ramp;Markservice och ramp;4;Microsoft 365 F3;–;10;MOLN, OP, SERVER;Ja;3;0;roller/verksamhet/fordonsforare_flygsida.md
+Verksamhet;Avisningsoperatör;Markservice och ramp;Markservice och ramp;3;Microsoft 365 F3;–;10;MOLN, OP, SERVER;Ja;3;0;roller/verksamhet/avisningsoperator.md
+Verksamhet;Rampagent;Markservice och ramp;Markservice och ramp;1;Microsoft 365 F3;–;10;MOLN, OP, SERVER;Ja;3;0;roller/verksamhet/rampagent.md
+Verksamhet;Chef teknik och fastighet;Teknik och fastighet;Teknik och fastighet;1;Microsoft 365 E5;–;15;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/chef_teknik_och_fastighet.md
+Verksamhet;Fastighetstekniker;Teknik och fastighet;Teknik och fastighet;3;Microsoft 365 F3;–;10;MOLN, OT, SERVER;Ja;7;0;roller/verksamhet/fastighetstekniker.md
+Verksamhet;Elektriker;Teknik och fastighet;Teknik och fastighet;4;Microsoft 365 F3;–;10;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/elektriker.md
+Verksamhet;Underhållstekniker banbelysning;Teknik och fastighet;Teknik och fastighet;1;Microsoft 365 F3;–;12;MOLN, OP, OT, SERVER;Ja;20;0;roller/verksamhet/underhallstekniker_banbelysning.md
+Verksamhet;Ekonomichef;Ekonomi;Ekonomi;1;Microsoft 365 E5;–;16;MOLN, SERVER;Nej;5;0;roller/verksamhet/ekonomichef.md
+Verksamhet;Redovisningsekonom;Ekonomi;Ekonomi;1;Microsoft 365 F3;–;11;MOLN, SERVER;Nej;5;0;roller/verksamhet/redovisningsekonom.md
+Verksamhet;Controller;Ekonomi;Ekonomi;2;Microsoft 365 F3;–;12;MOLN, SERVER;Nej;5;0;roller/verksamhet/controller.md
+Verksamhet;Debiteringshandläggare;Ekonomi;Ekonomi;1;Microsoft 365 E5;–;13;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/debiteringshandlaggare.md
+Verksamhet;HR-chef;HR;HR;1;Microsoft 365 E5;–;14;MOLN, SERVER;Nej;1;0;roller/verksamhet/hr_chef.md
+Verksamhet;HR-partner;HR;HR;1;Microsoft 365 F3;–;10;MOLN, SERVER;Nej;0;0;roller/verksamhet/hr_partner.md
+Verksamhet;Lönespecialist;HR;HR;1;Microsoft 365 F3;–;12;MOLN, SERVER;Nej;5;0;roller/verksamhet/lonespecialist.md
+Verksamhet;Personalplanerare;HR;HR;1;Microsoft 365 E5;–;11;MOLN, SERVER;Nej;0;0;roller/verksamhet/personalplanerare.md
+Verksamhet;Kommunikationschef;Kommunikation;Kommunikation;1;Microsoft 365 E5;–;15;MOLN, OP, SERVER;Ja;15;0;roller/verksamhet/kommunikationschef.md
+Verksamhet;Kommunikatör;Kommunikation;Kommunikation;2;Microsoft 365 F3;–;11;MOLN, OP, SERVER;Nej;5;0;roller/verksamhet/kommunikator.md
+Verksamhet;Kommersiell chef;Kommersiell verksamhet;Kommersiell verksamhet;1;Microsoft 365 E5;–;15;DMZ, MOLN, SERVER;Nej;2;0;roller/verksamhet/kommersiell_chef.md
+Verksamhet;Affärsutvecklare;Kommersiell verksamhet;Kommersiell verksamhet;1;Microsoft 365 F3;–;11;MOLN, SERVER;Nej;1;0;roller/verksamhet/affarsutvecklare.md
+Verksamhet;Parkeringsansvarig;Kommersiell verksamhet;Kommersiell verksamhet;1;Microsoft 365 E5;–;11;DMZ, MOLN, SERVER;Nej;2;0;roller/verksamhet/parkeringsansvarig.md
+Verksamhet;Hyresgästansvarig;Kommersiell verksamhet;Kommersiell verksamhet;1;Microsoft 365 F3;–;11;MOLN, SERVER;Ja;2;0;roller/verksamhet/hyresgastansvarig.md
+Verksamhet;Flygsäkerhetschef;Flygsäkerhet och miljö;Flygsäkerhet och miljö;1;Microsoft 365 E5;–;17;MOLN, OP, SERVER;Ja;5;0;roller/verksamhet/flygsakerhetschef.md
+Verksamhet;Viltansvarig;Flygsäkerhet och miljö;Flygsäkerhet och miljö;1;Microsoft 365 E5;–;11;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/viltansvarig.md
+Verksamhet;Flygsäkerhetshandläggare;Flygsäkerhet och miljö;Flygsäkerhet och miljö;1;Microsoft 365 F3;–;11;MOLN, SERVER;Ja;1;0;roller/verksamhet/flygsakerhetshandlaggare.md
+Verksamhet;Miljöhandläggare;Flygsäkerhet och miljö;Flygsäkerhet och miljö;1;Microsoft 365 E5;–;11;IOT, MOLN, SERVER;Ja;2;0;roller/verksamhet/miljohandlaggare.md
+Verksamhet;Säkerhetschef;Säkerhetsenhet;Säkerhetsenhet;1;Microsoft 365 E5;–;16;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/sakerhetschef.md
+Verksamhet;Passerkortshandläggare;Säkerhetsenhet;Säkerhetsenhet;2;Microsoft 365 E5;–;13;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/passerkortshandlaggare.md
+Verksamhet;Säkerhetshandläggare;Säkerhetsenhet;Säkerhetsenhet;1;Microsoft 365 E5;–;12;MOLN, OT, SERVER;Ja;20;0;roller/verksamhet/sakerhetshandlaggare.md

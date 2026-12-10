@@ -29,6 +29,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `organisation/` | IT-avdelningens 150 medarbetare med organisation, chefer och sammanställning av licenser, säkerhetsklass och distansarbete |
 | `systemregister/` | De 59 IT-systemen med zon, ägare, systemförvaltare och klassning enligt LIS, samt behörighet per roll |
 | `flygplatser/` | De tre flygplatserna och de tre fiktiva flygbolagen |
+| `roller/` | 115 fiktiva rollbeskrivningar, en md per roll (68 på IT och 47 i verksamheten), med uppgifter, kompetens, behörighetspaket, system och behörighetsroller, IT-verktyg, NAC-nivå, zoner, fysisk åtkomst och säkerhetsskydd, samt `Rollkatalog.csv` |
 | `flygsystem/` | 30 påhittade system för flygplatsdriften med behörighetsroller, klassning enligt LIS och beställningslänkar, samt behörighet per roll. Finns som Markdown och CSV |
 | `behorighetspaket/` | 36 påhittade behörighetspaket (grund, roll, flygplats och tillägg) kopplade till system och roller, med attestregler och beställningslänkar |
 | `nyanstallda/` | 60 påhittade nyanställda med roll, chef, placering, startdatum, paket att beställa och status. Används av 007 för att slå upp nyanställda och chefernas listor |
@@ -94,7 +95,8 @@ Licenserna finns i kolumnerna *Licens* och *Licens adm-konto*. Gäster har inga 
 
 ## Kända luckor
 
-- Det finns bara en befattningsbeskrivning, för servicedesk. Därför är startbanan odefinierad för 22 av 23 grupper.
+- Det finns rollbeskrivningar för alla roller i `roller/`, men bara en utförlig befattningsbeskrivning med startbana, för servicedesk.
+- Verksamheten saknar behörighetspaket i Omada, och verksamhetsadministratörerna saknar separata adminkonton.
 - Rollprofiler i IGA saknas för 6 av 23 grupper.
 - Säkerhetsprövning tar 15–20 dagar för flygplatssystemen. 9 av de 30 flygsystemen kräver den.
 - Passerkort beställs utanför IGA, och processen skiljer sig mellan flygplatserna.

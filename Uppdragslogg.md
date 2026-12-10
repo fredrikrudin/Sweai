@@ -54,6 +54,7 @@ Sammanställning av uppgifterna jag har fått i den här konversationen och vad 
 | 41 | Mall med matris för klassning enligt LIS, säkerhetsskyddslagen och NIS2 | Lade till `Mall_klassning_LIS_SSL_NIS2.xlsx` och `.md` med beskrivning, listor, formler och exempel |
 | 42 | Kontrollera att det finns aktuell md för varje område, dataset och funktion | Lade till README i `organisation/`, `systemregister/`, `flygplatser/` och `kunskapskallor_007/`, uppdaterade tabellerna med alla kolumner och en kolumnbeskrivning för varje CSV |
 | 43 | Lägg till licens | Lade till `LICENSE` med CC BY-NC 4.0 |
+| 44 | Fiktiva rollbeskrivningar, en md per roll, med behov av behörighet, IT-verktyg och åtkomst | Lade till `roller/` med 115 rollbeskrivningar och `Rollkatalog.csv`, genererade från datan i repot |
 
 ## Var materialet finns
 

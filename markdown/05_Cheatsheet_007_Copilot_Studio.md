@@ -21,7 +21,7 @@ Klistra in texten i filen `kunskapskallor_007/007_instruktioner.txt` i fältet *
 
 ## Kunskapskällor
 
-Ladda upp sexton källor under **Knowledge**. Ge varje källa ett tydligt namn och en beskrivning, eftersom agenten använder dem för att välja rätt dokument ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance)). Alla filer finns i mappen `kunskapskallor_007`.
+Ladda upp sjutton källor under **Knowledge**. Ge varje källa ett tydligt namn och en beskrivning, eftersom agenten använder dem för att välja rätt dokument ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance)). Alla filer finns i mappen `kunskapskallor_007`.
 
 | Källa | Fil att ladda upp | Beskrivning i Copilot Studio |
 | --- | --- | --- |
@@ -33,6 +33,7 @@ Ladda upp sexton källor under **Knowledge**. Ge varje källa ett tydligt namn o
 | Distansarbete och VPN | VPN_instruktion.docx | Vem som får arbeta hemifrån, VPN-profilerna Kontor och Admin, hur VPN beställs och kommer igång, samt felsökning |
 | Säkerhetsprövning och registerkontroll | Sakerhetsprovning_och_registerkontroll.docx | Säkerhetsklasser, statusar för registerkontroll och vad man gör om prövningen inte är klar |
 | Gäster | Gaster.xlsx | 40 fiktiva gäster (konsulter, leverantörer, flygbolag, revisorer) med bolag, roll, värd, gästpaket, giltighet och MFA |
+| Verksamhet | Verksamhet.xlsx | 100 fiktiva medarbetare utanför IT med chef, placering och verksamhetsadministratörer per system |
 | Behörighetspaket | Behorighetspaket.xlsx | Paket som samlar behörigheter per roll, flygplats och tillägg, med attest, ledtid och beställningslänk |
 | Behörighet per roll – flygsystem | Behorighet_per_roll_flygsystem.xlsx | Vilka av de 30 flygsystemen varje IT-grupp behöver, med beställningslänk och ledtid |
 | Flygsystem | Flygsystem.xlsx | 30 system för flygplatsdriften med ägare, systemförvaltare, klassning enligt LIS och beställningslänk |

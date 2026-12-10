@@ -1,0 +1,13 @@
+﻿Zon;Namn;VLAN;Nät (fiktivt);Förtroende;Innehåll;Nås från
+INTERNET;Internet;–;–;Inget;Externa tjänster, leverantörsportaler och resenärer;–
+DMZ;DMZ;100–109;10.10.0.0/22;Lågt;Tjänster som nås från internet: VPN-gateway, omvänd proxy, publika webbtjänster, flygbolagsportal och parkeringsbokning;INTERNET via brandvägg och WAF
+MOLN;Moln (Microsoft 365, Azure och SaaS);–;Azure-vnet 10.200.0.0/16;Styrs av villkorlig åtkomst;Microsoft 365, Entra ID, Intune, ServiceNow, Workday och SaaS-tjänster;Alla zoner med användare, via villkorlig åtkomst
+CLIENT;Klientnät;200–239;10.20.0.0/16;Medel;Hanterade datorer för anställda;VPN, MGMT (support)
+VPN;Fjärråtkomst (VPN);–;10.100.0.0/16;Medel;Anställda som arbetar hemifrån via SweDin Connect;INTERNET via VPN-gateway i DMZ
+MOBIL;Mobilnät (wifi);300–309;10.80.0.0/16;Medel;Tjänstemobiler, handdatorer och delade surfplattor;–
+GUEST;Gästnät;900;10.90.0.0/16;Inget;"Gäster, resenärer och privata enheter; bara internet";–
+SERVER;Datacenter (verksamhetssystem);400–449;10.30.0.0/16;Hög;Interna verksamhetsservrar: AD, SAP, integrationer, loggplattform;CLIENT, VPN, OP (begränsat)
+OP;Operativt nät (flygplatsdrift);500–549;10.50.0.0/16;Hög;Flygplatsdriftens system: AODB, FIDS, incheckning, bagageavstämning, A-CDM, APOC;CLIENT (bara OP-roller), SERVER (integration), IOT (displayer)
+OT;OT och säkerhetsskydd;600–649;10.60.0.0/16;Mycket hög;Styrsystem och system med säkerhetsskydd: bagageanläggning, banbelysning, passer, video, bryggor, säkerhetskontroll, räddningslarm;Bara MGMT via hoppserver och OP via definierade gränssnitt
+IOT;IoT och sensorer;700–749;10.70.0.0/16;Lågt;Skrivare, displayer, sensorer, mätare och fordonstranspondrar;Bara mot sin egen server eller molntjänst
+MGMT;Administration;50–59;10.40.0.0/22;Högst;Administrationsgränssnitt, PAM, NAC, brandväggs- och nätverkshantering, backup;Bara via CyberArk-hoppserver med NAC-nivå 5

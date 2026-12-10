@@ -1,0 +1,12 @@
+﻿Från \ Till;INTERNET;DMZ;CLIENT;VPN;MOBIL;GUEST;SERVER;OP;OT;IOT;MGMT
+INTERNET;–;Ja (443);Nej;Nej;Nej;Nej;Nej;Nej;Nej;Nej;Nej
+DMZ;Nej;–;Nej;Nej;Nej;Nej;Begränsat;Begränsat (AirlineHub);Nej;Nej;Nej
+CLIENT;Ja (proxy);Ja (443);–;Nej;Nej;Nej;Ja;Bara OP-roller;Nej;Nej;Nej
+VPN;Ja (split tunnel för M365);Nej;Nej;–;Nej;Nej;Ja;Nej;Nej;Nej;Nej
+MOBIL;Ja;Nej;Nej;Nej;–;Nej;Begränsat (appar);Bara handdatorer (turnaround, avisning);Nej;Nej;Nej
+GUEST;Ja;Nej;Nej;Nej;Nej;–;Nej;Nej;Nej;Nej;Nej
+SERVER;Begränsat (uppdateringar);Nej;Nej;Nej;Nej;Nej;–;Begränsat (integration);Nej;Nej;Nej
+OP;Nej;Nej;Nej;Nej;Nej;Nej;Begränsat (integration);–;Begränsat (definierade gränssnitt);Ja (displayer, läsare);Nej
+OT;Nej;Nej;Nej;Nej;Nej;Nej;Nej;Begränsat (status och larm);–;Nej;Nej
+IOT;Bara egen molntjänst;Nej;Nej;Nej;Nej;Nej;Bara egen server;Bara FIDS-displayer;Nej;–;Nej
+MGMT;Begränsat (leverantörsportaler);Ja;Ja (support);Nej;Nej;Nej;Ja;Ja;Ja (via hoppserver);Ja;–

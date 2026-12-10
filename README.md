@@ -40,6 +40,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | `testdata/` | Utökad testdata: Entra-export med 44 avsiktliga fel och facit, avslut och rollbyten, enheter, grupper och villkorlig åtkomst, utbildningar och ServiceNow-ärenden |
 | `testdata/Test-tenant.md` | Guide för att läsa in och använda testdatan i en separat test-tenant för Entra ID och Microsoft 365 |
 | `Uppdragslogg.md` | Logg över alla uppgifter och ändringar i projektet |
+| `sakerhet/` | Nätverkszoner (DMZ, CLIENT, OP, OT, IOT, MOBIL med flera) och vilka system som ligger var, flödesmatris, det fiktiva NAC-systemet PortWarden med åtkomstnivåer 0–5 och 118 nätverksenheter, samt 28 förslag på säkerhetstester |
 | `lankar/` | Fiktiva länkar och kontaktvägar: Omada, ServiceNow, intranät, e-post, funktionsbrevlådor och Teams-kanaler |
 | `markdown/` | Samma dokument som Markdown, för den som vill redigera i text |
 

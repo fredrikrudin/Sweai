@@ -1,0 +1,110 @@
+﻿ID;System;Produkt;Zon
+SYS001;E-post och kalender;Microsoft Exchange Online;MOLN
+SYS002;Teams;Microsoft Teams;MOLN
+SYS003;Intranät;Microsoft SharePoint Online;MOLN
+SYS004;Fillagring;Microsoft OneDrive;MOLN
+SYS005;Dokumentation och wiki;Atlassian Confluence;SERVER
+SYS006;AI-assistent;Microsoft 365 Copilot;MOLN
+SYS007;Katalogtjänst och identitet;Microsoft Entra ID;MOLN
+SYS008;Active Directory;Microsoft Active Directory;SERVER
+SYS009;Behörighetshantering (IGA);Omada Identity;SERVER
+SYS010;Privilegierade konton (PAM);CyberArk Privileged Access;MGMT
+SYS011;Klienthantering;Microsoft Intune;MOLN
+SYS012;Klienthantering on-prem;Microsoft Configuration Manager;SERVER
+SYS013;Mobilhantering iOS;Jamf Pro;MOLN
+SYS014;Fjärrsupport;BeyondTrust Remote Support;DMZ
+SYS015;Ärendehantering ITSM;ServiceNow ITSM;MOLN
+SYS016;Konfigurationsdatabas;ServiceNow CMDB;MOLN
+SYS017;Ändringshantering;ServiceNow Change Management;MOLN
+SYS018;Releasehantering;ServiceNow Release Management;MOLN
+SYS019;Händelse- och larmhantering;ServiceNow Event Management;MOLN
+SYS020;Applikationsövervakning;Dynatrace;SERVER
+SYS021;Loggplattform;Splunk Enterprise;SERVER
+SYS022;Nätverksövervakning;SolarWinds NPM;MGMT
+SYS023;Nätverkshantering;Cisco Catalyst Center;MGMT
+SYS024;Nätverksåtkomstkontroll;PortWarden NAC (fiktiv);MGMT
+SYS025;Brandväggshantering;Palo Alto Networks Panorama;MGMT
+SYS026;Trådlöst nätverk;HPE Aruba Networking Central;MGMT
+SYS027;Virtualisering;VMware vSphere;MGMT
+SYS028;Molnplattform;Microsoft Azure;MOLN
+SYS029;Säkerhetskopiering;Veeam Backup & Replication;MGMT
+SYS030;Lagring;NetApp ONTAP;MGMT
+SYS031;Skydd för klienter och servrar;Microsoft Defender for Endpoint;MOLN
+SYS032;Säkerhetsövervakning (SIEM);Microsoft Sentinel;MOLN
+SYS033;Sårbarhetsskanning;Tenable Vulnerability Management;MGMT
+SYS034;Informationsskydd;Microsoft Purview;MOLN
+SYS035;Utvecklingsplattform;Azure DevOps;MOLN
+SYS036;Kodlagring;GitHub Enterprise;MOLN
+SYS037;Kodkvalitet;SonarQube;SERVER
+SYS038;Integrationsplattform;MuleSoft Anypoint Platform;SERVER
+SYS039;Molnintegration;Azure Logic Apps;MOLN
+SYS040;Rapportering och analys;Microsoft Power BI;MOLN
+SYS041;Dataplattform;Databricks;MOLN
+SYS042;AI-utvecklingsplattform;Azure AI Foundry;MOLN
+SYS043;Affärssystem;SAP S/4HANA;SERVER
+SYS044;HR-system;Workday HCM;MOLN
+SYS045;Tidrapportering;Flex HRM;MOLN
+SYS046;E-handel och inköp;Visma Proceedo;MOLN
+SYS047;Arkitekturregister;SAP LeanIX;MOLN
+SYS048;Licenshantering;Flexera One;MOLN
+SYS049;Upphandling och avtal;Visma TendSign;MOLN
+SYS050;Flygplatsdatabas (AODB);Amadeus Airport Operational Database;OP
+SYS051;Flyginformationsskyltning (FIDS);Amadeus FIDS;OP
+SYS052;Resursplanering gate och uppställningsplats;Amadeus Airport Resource Management;OP
+SYS053;Samordnad beslutsdata (A-CDM);A-CDM-plattform;OP
+SYS054;Gemensamma incheckningsdiskar (CUPPS);SITA Flex;OP
+SYS055;Självincheckning och bagagelämning;SITA Smart Path;OP
+SYS056;Bagageavstämning (BRS);SITA BagManager;OP
+SYS057;Styrsystem bagagehantering;Vanderlande Vision;OT
+SYS058;Passersystem;Genetec Synergis;OT
+SYS059;Videoövervakning;Milestone XProtect;OT
+FLY001;Banförhållanderapportering (RCR);RunwayWatch;OP
+FLY002;Flygfältsbelysning (AGL);LumaField Control;OT
+FLY003;Dockningssystem för flygplan (VDGS);DockPilot;OT
+FLY004;Styrsystem passagerarbryggor;BridgeLink;OT
+FLY005;Turnaroundplanering;TurnPlan;OP
+FLY006;Avisningshantering;DeIce Manager;OP
+FLY007;Bränsledepå och tankning;FuelTrack;OP
+FLY008;Fordonsspårning flygsidan;AirsideTrack;IOT
+FLY009;Körtillstånd flygsidan;DrivePermit;SERVER
+FLY010;Kortproduktion och ID-kort;BadgeForge;OT
+FLY011;Säkerhetskontroll, skannerhantering;ScreenCentral;OT
+FLY012;Kömätning och passagerarflöde;FlowSense;IOT
+FLY013;Boardingkortsläsare vid gate (BGR);GateScan;OP
+FLY014;Högtalarsystem och utrop (PA);VoiceTerminal;OP
+FLY015;Hittegods och försenat bagage;BagFinder;SERVER
+FLY016;Frakt och cargo;CargoDesk;SERVER
+FLY017;Slotkoordinering;SlotSync;OP
+FLY018;NOTAM och flyginformationstjänst (AIS);NoticeHub;OP
+FLY019;Väderinformation (METAR/TAF);SkyMet Display;OP
+FLY020;Flygplatsens ledningscentral (APOC);OpsView;OP
+FLY021;Räddningstjänstens larmsystem (ARFF);RescueAlert;OT
+FLY022;Radiokommunikation (Rakel-gränssnitt);RadioBridge;OT
+FLY023;Krisledning och beredskap;CrisisBoard;SERVER
+FLY024;Avvikelserapportering (SMS);SafeReport;SERVER
+FLY025;Fågel- och viltrapportering;WildWatch;SERVER
+FLY026;Bullermätning och miljöövervakning;NoiseTrack;IOT
+FLY027;Flygplatsavgifter och debitering;AeroBill;SERVER
+FLY028;Personalplanering markservice;ShiftPlanner;SERVER
+FLY029;Parkering och taxi;ParkFlow;DMZ
+FLY030;Flygplatsstatistik och rapportering;AirStats;SERVER
+EXT001;Leverantörsportal incheckning;Gatewise Solutions;INTERNET
+EXT002;Leverantörsportal bagage;Conveyra Systems;INTERNET
+EXT003;Flygbolagsportal för samordning;AirlineHub (gemensam portal);DMZ
+EXT004;Europeisk flödesportal (nätverksdata);NetFlow Europe;INTERNET
+EXT005;Myndighetsportal för flygplatstillstånd;Luftfartsmyndighetens e-tjänst (fiktiv);INTERNET
+EXT006;Väderleverantörens portal;NordMet Aviation;INTERNET
+EXT007;Molnleverantörens supportportal;Microsoft Azure Support (exempel);MOLN
+EXT008;Nätverksleverantörens portal;FiberNord Operator;INTERNET
+EXT009;Hotinformation och CERT-portal;CyberWatch Norden;INTERNET
+EXT010;Leverantörsportal flygfältsbelysning;Lumatech AGL;INTERNET
+EXT011;Bränsleleverantörens portal;Nordic Jet Fuel;INTERNET
+EXT012;Upphandlingsportal;Visma TendSign (exempel);MOLN
+EXT013;Utbildningsportal flygplatssäkerhet;AeroLearn;MOLN
+EXT014;Kodplattform för leverantörer;GitHub Enterprise (exempel);MOLN
+EXT015;Kartplattform för flygplatsen;GeoAir Maps;INTERNET
+SAAS001;QueueCast;Flowmetrics Oy (fiktiv);MOLN
+SAAS002;CrewSync;ShiftWorks AB (fiktiv);MOLN
+SAAS003;AeroForms;Formly Aviation Ltd (fiktiv);MOLN
+SAAS004;TerminalChat;Helpbird Inc. (fiktiv);MOLN
+SAAS005;VendorVault;RiskLedger GmbH (fiktiv);MOLN

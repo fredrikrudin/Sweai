@@ -1,0 +1,7 @@
+﻿Nivå;Namn;Krav;Autentisering;MFA;Åtkomst;Typiska enheter
+0;Karantän;Okänd eller ej kompatibel enhet, eller misslyckad autentisering;Ingen, eller MAB utan träff;Ingen;Karantän-VLAN 999: bara Intune, Windows Update och portal för åtgärd;Alla enheter som inte uppfyller kraven
+1;Gäst;Gästportal med sponsorgodkännande eller registrering med SMS-kod;Webbportal;Ingen;GUEST: bara internet, 20 Mbit/s, 12 timmar;Gäster, resenärer, privata enheter
+2;Profilerad enhet;MAC-adress (MAB) och profilering mot godkänd vitlista;MAB + profilering;Nej;IOT eller OT/OP-VLAN, bara mot sin egen server (dACL);Skrivare, displayer, sensorer, kameror, styrsystem
+3;Hanterad enhet;802.1X med EAP-TLS och enhets- eller datorcertifikat från Intune;802.1X + datorcertifikat;Nej;CLIENT grund eller MOBIL: internet, Microsoft 365 och ServiceNow;Tjänstemobiler, delade enheter, incheckningsdiskar
+4;Användare och enhet;802.1X med EAP-TEAP: datorcertifikat och användarcertifikat, samt enhet som uppfyller Intune-krav;802.1X + datorcertifikat + användarcertifikat + kompatibel enhet;Nej (MFA sker i molnet);CLIENT full: SERVER, och OP för den som har OP-roll;Anställdas datorer
+5;Privilegierad;Allt i nivå 4 plus MFA med FIDO2-säkerhetsnyckel (YubiKey) vid nätverksinloggning;802.1X + datorcertifikat + användarcertifikat + kompatibel enhet + MFA (YubiKey);Ja, FIDO2-nyckel;MGMT och OT-administration via CyberArk-hoppserver;Sys-adm-konton på administratörsdatorer (PAW)

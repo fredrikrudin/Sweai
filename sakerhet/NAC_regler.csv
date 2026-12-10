@@ -1,0 +1,12 @@
+﻿Regel;Namn;Villkor;NAC-nivå;Resultat;Kommentar
+NAC-01;Privilegierad åtkomst;Kompatibel enhet OCH datorcertifikat OCH användarcertifikat OCH medlem i SG-Adm-konton OCH FIDO2-MFA godkänd;5;VLAN 50 (MGMT), dACL: bara hoppserver;Logga allt till Splunk och Sentinel
+NAC-02;Anställd dator, OP-roll;Kompatibel enhet OCH datorcertifikat OCH användarcertifikat OCH medlem i SG-Flygsida eller OP-grupp;4;VLAN 210 (CLIENT-OP), dACL: SERVER + OP;Omautentisering var 8:e timme
+NAC-03;Anställd dator;Kompatibel enhet OCH datorcertifikat OCH användarcertifikat;4;VLAN 200 (CLIENT), dACL: SERVER;Omautentisering var 8:e timme
+NAC-04;Dator utan användare;Datorcertifikat men inget användarcertifikat (före inloggning);3;VLAN 200, dACL: bara AD, Intune och uppdateringar;Byter till nivå 4 när användaren loggar in
+NAC-05;Tjänstemobil och handdator;Enhetscertifikat från Intune OCH kompatibel enhet;3;VLAN 300 (MOBIL);Handdatorer i markservice får även OP (turnaround, avisning)
+NAC-06;Incheckningsdisk och kiosk;Datorcertifikat utfärdat till OP-enheter;3;VLAN 510 (OP-incheckning);Bara mot CUPPS och självincheckning
+NAC-07;OT-enhet;MAB OCH profil matchar OT-vitlista OCH porten finns i OT-portlistan;2;VLAN 600–649 (OT) per system;Larm om profilen ändras eller enheten flyttar port
+NAC-08;IoT-enhet;MAB OCH profil matchar IoT-vitlista;2;VLAN 700–749 (IOT) per typ;"Bara mot egen server; inget internet utom godkänd molntjänst"
+NAC-09;Gäst;Registrerad via gästportal;1;VLAN 900 (GUEST);Session högst 12 timmar
+NAC-10;Ej kompatibel enhet;Certifikat OK men enheten uppfyller inte Intune-krav;0;VLAN 999 (karantän);Användaren ser åtgärdsportal
+NAC-11;Okänd enhet;Ingen regel matchar;0;VLAN 999 (karantän);Larm till SOC om porten ligger i OT- eller OP-zon

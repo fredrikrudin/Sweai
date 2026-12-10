@@ -1,0 +1,13 @@
+﻿ID;Regel;Gäller;Appar;Krav;Undantag;Läge
+CA001;Kräv MFA för alla användare;Alla användare;Alla molnappar;Kräv MFA;Nödåtkomstkonton (2 st);På
+CA002;Blockera äldre autentisering;Alla användare;Alla molnappar, klienter med äldre autentisering;Blockera;Inga;På
+CA003;Phishing-resistent MFA för sys-adm-konton;SG-Adm-konton;Alla molnappar;Kräv autentiseringsstyrka: phishing-resistent MFA (FIDO2 eller passkey);Nödåtkomstkonton;På
+CA004;Sys-adm-konton bara från hoppserver;SG-Adm-konton;Azure-portalen, Entra-administration, Intune-administration;Tillåt bara från namngiven plats: PAM-hoppserver;Inga;På
+CA005;FIDO2 för flygsidans system;SG-Flygsida;Flygsystem med säkerhetsskydd (FLY002, FLY010, FLY011 med flera);Kräv FIDO2-säkerhetsnyckel;Inga;På
+CA006;Kräv kompatibel enhet för E5-användare;SG-Licens-E5;Office 365, ServiceNow, SaaS-tjänster;Kräv enhet som uppfyller Intune-krav;Gäster;På
+CA007;F3-användare bara från hanterade eller delade enheter;SG-Licens-F3;Office 365, CrewSync, AeroForms;Kräv hanterad app (appskydd) eller kompatibel enhet;Inga;På
+CA008;Blockera inloggning utanför EU;Alla användare;Alla molnappar;Blockera om plats utanför EU/EES, utom med nyckel eller FIDO2;SG-Gaster med godkänd hemorganisation;Endast rapport
+CA009;MFA för gäster;SG-Gaster;Alla molnappar;"Kräv MFA; lita på MFA från godkända hemorganisationer (cross-tenant)";Inga;På
+CA010;Logga ut efter 10 timmar för VPN och adm;SG-VPN-Admin, SG-Adm-konton;Alla molnappar;Inloggningsfrekvens 10 timmar, ingen beständig session;Inga;På
+CA011;Risk: kräv lösenordsbyte vid hög användarrisk;Alla användare;Alla molnappar;Kräv MFA och lösenordsbyte vid hög användarrisk;Gäster;På
+CA012;Blockera offboardade användare;SG-Offboarding;Alla molnappar;Blockera från dagen efter slutdatum;Inga;På

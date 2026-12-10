@@ -1,0 +1,947 @@
+﻿Anställnings-ID;Namn;E-post;Grupp/avdelning;Kurs-ID;Kurs;Status;Genomförd;Giltig till
+P001;Maria Holm;maria.holm@swedin.flyg;Ledning;U01;LIS – informationssäkerhet grund;Giltig;2026-07-01;2027-06-30
+P001;Maria Holm;maria.holm@swedin.flyg;Ledning;U02;Säkerhetsskydd;Giltig;2025-01-31;2027-01-30
+P001;Maria Holm;maria.holm@swedin.flyg;Ledning;U07;Nätfiskeövning för IT;Utgången;2025-10-14;2026-10-13
+P002;Gustav Zielinski;gustav.zielinski@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Giltig;2026-09-10;2027-09-09
+P002;Gustav Zielinski;gustav.zielinski@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Ej genomförd;;
+P002;Gustav Zielinski;gustav.zielinski@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Giltig;2026-09-15;2027-09-14
+P003;Therese Bergström;therese.bergstrom@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Giltig;2026-06-07;2027-06-06
+P003;Therese Bergström;therese.bergstrom@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Giltig;2026-05-10;2028-05-08
+P003;Therese Bergström;therese.bergstrom@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Utgången;2025-11-21;2026-11-20
+P004;Maria Norberg;maria.norberg@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P004;Maria Norberg;maria.norberg@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Giltig;2026-11-11;2028-11-09
+P004;Maria Norberg;maria.norberg@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Giltig;2026-11-13;2027-11-12
+P005;Matilda Ekström;matilda.ekstrom@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Giltig;2026-03-31;2027-03-30
+P005;Matilda Ekström;matilda.ekstrom@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Giltig;2025-07-16;2027-07-15
+P005;Matilda Ekström;matilda.ekstrom@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Giltig;2026-04-13;2027-04-12
+P006;Malin Lindahl;malin.lindahl@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Giltig;2026-02-21;2027-02-20
+P006;Malin Lindahl;malin.lindahl@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Giltig;2026-03-04;2028-03-02
+P006;Malin Lindahl;malin.lindahl@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Giltig;2026-07-09;2027-07-08
+P007;Karl Wallin;karl.wallin@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Giltig;2026-05-23;2027-05-22
+P007;Karl Wallin;karl.wallin@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Giltig;2025-02-05;2027-02-04
+P007;Karl Wallin;karl.wallin@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-16;2026-12-15
+P008;Liban Warsame;liban.warsame@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Giltig;2026-06-23;2027-06-22
+P008;Liban Warsame;liban.warsame@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Giltig;2026-11-08;2028-11-06
+P008;Liban Warsame;liban.warsame@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Utgången;2025-10-23;2026-10-22
+P009;Antti Heikkinen;antti.heikkinen@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Utgången;2025-10-30;2026-10-29
+P009;Antti Heikkinen;antti.heikkinen@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Giltig;2026-02-02;2028-02-01
+P009;Antti Heikkinen;antti.heikkinen@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Giltig;2026-04-05;2027-04-04
+P010;Yousef Khalil;yousef.khalil@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Giltig;2026-04-15;2027-04-14
+P010;Yousef Khalil;yousef.khalil@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Giltig;2026-03-06;2028-03-04
+P010;Yousef Khalil;yousef.khalil@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Giltig;2026-10-04;2027-10-03
+P011;Dragan Hodžić;dragan.hodzic@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Giltig;2026-01-19;2027-01-18
+P011;Dragan Hodžić;dragan.hodzic@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Utgången;2024-07-05;2026-07-04
+P011;Dragan Hodžić;dragan.hodzic@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Giltig;2026-05-14;2027-05-13
+P012;Yousef Darwish;yousef.darwish@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Giltig;2026-08-31;2027-08-30
+P012;Yousef Darwish;yousef.darwish@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Giltig;2025-06-10;2027-06-09
+P012;Yousef Darwish;yousef.darwish@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Giltig;2026-01-27;2027-01-26
+P013;Johan Sandberg;johan.sandberg@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P013;Johan Sandberg;johan.sandberg@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Utgången;2024-09-11;2026-09-10
+P013;Johan Sandberg;johan.sandberg@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Ej genomförd;;
+P014;Ulrika Laaksonen;ulrika.laaksonen@swedin.flyg;Styrning och leverantörer;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P014;Ulrika Laaksonen;ulrika.laaksonen@swedin.flyg;Styrning och leverantörer;U07;Nätfiskeövning för IT;Utgången;2025-09-24;2026-09-23
+P015;Yousef Mansour;yousef.mansour@swedin.flyg;Styrning och leverantörer;U01;LIS – informationssäkerhet grund;Giltig;2026-08-23;2027-08-22
+P015;Yousef Mansour;yousef.mansour@swedin.flyg;Styrning och leverantörer;U07;Nätfiskeövning för IT;Utgången;2025-11-08;2026-11-07
+P016;Burak Aydin;burak.aydin@swedin.flyg;Styrning och leverantörer;U01;LIS – informationssäkerhet grund;Giltig;2026-04-06;2027-04-05
+P016;Burak Aydin;burak.aydin@swedin.flyg;Styrning och leverantörer;U07;Nätfiskeövning för IT;Giltig;2026-08-30;2027-08-29
+P017;Ida Björk;ida.bjork@swedin.flyg;Styrning och leverantörer;U01;LIS – informationssäkerhet grund;Giltig;2026-11-21;2027-11-20
+P017;Ida Björk;ida.bjork@swedin.flyg;Styrning och leverantörer;U02;Säkerhetsskydd;Utgången;2024-11-14;2026-11-13
+P017;Ida Björk;ida.bjork@swedin.flyg;Styrning och leverantörer;U07;Nätfiskeövning för IT;Utgången;2025-10-05;2026-10-04
+P018;Oskar Sundqvist;oskar.sundqvist@swedin.flyg;Styrning och leverantörer;U01;LIS – informationssäkerhet grund;Giltig;2026-08-05;2027-08-04
+P018;Oskar Sundqvist;oskar.sundqvist@swedin.flyg;Styrning och leverantörer;U07;Nätfiskeövning för IT;Utgången;2025-11-02;2026-11-01
+P019;Baran Kaya;baran.kaya@swedin.flyg;Styrning och leverantörer;U01;LIS – informationssäkerhet grund;Giltig;2026-11-04;2027-11-03
+P019;Baran Kaya;baran.kaya@swedin.flyg;Styrning och leverantörer;U07;Nätfiskeövning för IT;Giltig;2026-08-11;2027-08-10
+P020;Deepa Patel;deepa.patel@swedin.flyg;Enhetsledning;U01;LIS – informationssäkerhet grund;Giltig;2026-04-14;2027-04-13
+P020;Deepa Patel;deepa.patel@swedin.flyg;Enhetsledning;U07;Nätfiskeövning för IT;Giltig;2026-06-29;2027-06-28
+P021;Maria Lundgren;maria.lundgren@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-11-09;2027-11-08
+P021;Maria Lundgren;maria.lundgren@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-25;2026-12-24
+P022;Camilla Björk;camilla.bjork@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Utgången;2025-10-09;2026-10-08
+P022;Camilla Björk;camilla.bjork@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-10-26;2027-10-25
+P023;Mikael Dahl;mikael.dahl@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-11-24;2027-11-23
+P023;Mikael Dahl;mikael.dahl@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-05-02;2027-05-01
+P024;Helena Westerlund;helena.westerlund@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-11-09;2027-11-08
+P024;Helena Westerlund;helena.westerlund@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-08-07;2027-08-06
+P025;Linh Tran;linh.tran@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-04-16;2027-04-15
+P025;Linh Tran;linh.tran@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-04-27;2027-04-26
+P026;Ulrika Norberg;ulrika.norberg@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Utgången;2025-11-07;2026-11-06
+P026;Ulrika Norberg;ulrika.norberg@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Utgången;2025-11-25;2026-11-24
+P027;Matilda Wallin;matilda.wallin@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-07-25;2027-07-24
+P027;Matilda Wallin;matilda.wallin@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-06-13;2027-06-12
+P028;Sofia Falk;sofia.falk@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-03-17;2027-03-16
+P028;Sofia Falk;sofia.falk@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-01-19;2027-01-18
+P029;Samuel Gebremedhin;samuel.gebremedhin@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-07-23;2027-07-22
+P029;Samuel Gebremedhin;samuel.gebremedhin@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Utgången;2025-12-02;2026-12-01
+P030;Sara Björk;sara.bjork@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Utgången;2025-12-07;2026-12-06
+P030;Sara Björk;sara.bjork@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-11-11;2027-11-10
+P031;Johanna Strand;johanna.strand@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-11-06;2027-11-05
+P031;Johanna Strand;johanna.strand@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-02-03;2027-02-02
+P032;Anna Norberg;anna.norberg@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-08-04;2027-08-03
+P032;Anna Norberg;anna.norberg@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-11-24;2027-11-23
+P033;Anna Holm;anna.holm@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-07-30;2027-07-29
+P033;Anna Holm;anna.holm@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Giltig;2025-07-02;2027-07-01
+P033;Anna Holm;anna.holm@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Giltig;2026-09-29;2027-09-28
+P034;Nazanin Farahani;nazanin.farahani@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-02-22;2027-02-21
+P034;Nazanin Farahani;nazanin.farahani@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-18;2026-12-17
+P035;Omar Rahman;omar.rahman@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Giltig;2026-04-19;2027-04-18
+P035;Omar Rahman;omar.rahman@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Utgången;2025-10-28;2026-10-27
+P036;Ville Heikkinen;ville.heikkinen@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Giltig;2026-11-18;2027-11-17
+P036;Ville Heikkinen;ville.heikkinen@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Giltig;2026-03-21;2028-03-19
+P036;Ville Heikkinen;ville.heikkinen@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Giltig;2026-11-10;2027-11-09
+P037;Frida Hedlund;frida.hedlund@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Giltig;2026-09-05;2027-09-04
+P037;Frida Hedlund;frida.hedlund@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Giltig;2025-10-16;2027-10-15
+P037;Frida Hedlund;frida.hedlund@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Giltig;2026-03-09;2027-03-08
+P038;Emre Çelik;emre.celik@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Giltig;2026-08-19;2027-08-18
+P038;Emre Çelik;emre.celik@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Giltig;2025-05-23;2027-05-22
+P038;Emre Çelik;emre.celik@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Giltig;2026-03-31;2027-03-30
+P039;Erik Hellberg;erik.hellberg@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Giltig;2026-03-15;2027-03-14
+P039;Erik Hellberg;erik.hellberg@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Giltig;2025-08-09;2027-08-08
+P039;Erik Hellberg;erik.hellberg@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Giltig;2026-07-21;2027-07-20
+P040;Nazanin Karimi;nazanin.karimi@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-26;2026-12-25
+P040;Nazanin Karimi;nazanin.karimi@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Giltig;2026-02-28;2028-02-27
+P040;Nazanin Karimi;nazanin.karimi@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2026-01-02;2027-01-01
+P041;Elin Lindahl;elin.lindahl@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Utgången;2025-10-22;2026-10-21
+P041;Elin Lindahl;elin.lindahl@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Utgången;2024-08-10;2026-08-09
+P041;Elin Lindahl;elin.lindahl@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Ej genomförd;;
+P042;Timo Mäkelä;timo.makela@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Giltig;2026-08-13;2027-08-12
+P042;Timo Mäkelä;timo.makela@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Utgången;2024-07-05;2026-07-04
+P042;Timo Mäkelä;timo.makela@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Giltig;2026-08-04;2027-08-03
+P043;Dragan Petrović;dragan.petrovic@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Giltig;2026-05-23;2027-05-22
+P043;Dragan Petrović;dragan.petrovic@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Går ut inom 30 dagar;2025-01-03;2027-01-02
+P043;Dragan Petrović;dragan.petrovic@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Giltig;2026-07-13;2027-07-12
+P044;Aino Virtanen;aino.virtanen@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Giltig;2026-08-02;2027-08-01
+P044;Aino Virtanen;aino.virtanen@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-11-22;2027-11-21
+P044;Aino Virtanen;aino.virtanen@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Utgången;2024-09-26;2026-09-25
+P044;Aino Virtanen;aino.virtanen@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Giltig;2026-04-10;2027-04-09
+P045;Dragan Jovanović;dragan.jovanovic@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Utgången;2025-09-20;2026-09-19
+P045;Dragan Jovanović;dragan.jovanovic@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Giltig;2025-09-01;2027-08-31
+P045;Dragan Jovanović;dragan.jovanovic@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-08-07;2026-08-06
+P045;Dragan Jovanović;dragan.jovanovic@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Ej genomförd;;
+P045;Dragan Jovanović;dragan.jovanovic@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Utgången;2025-09-11;2026-09-10
+P046;Anan Pham;anan.pham@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Giltig;2026-07-10;2027-07-09
+P046;Anan Pham;anan.pham@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Giltig;2025-11-07;2027-11-06
+P046;Anan Pham;anan.pham@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-09-15;2028-09-13
+P046;Anan Pham;anan.pham@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Giltig;2026-04-07;2028-04-05
+P046;Anan Pham;anan.pham@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Utgången;2025-09-30;2026-09-29
+P047;Linh Nguyen;linh.nguyen@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P047;Linh Nguyen;linh.nguyen@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Giltig;2025-10-19;2027-10-18
+P047;Linh Nguyen;linh.nguyen@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-06-10;2028-06-08
+P047;Linh Nguyen;linh.nguyen@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Går ut inom 30 dagar;2025-01-06;2027-01-05
+P047;Linh Nguyen;linh.nguyen@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Utgången;2025-10-24;2026-10-23
+P048;Johanna Björk;johanna.bjork@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-26;2026-12-25
+P048;Johanna Björk;johanna.bjork@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Giltig;2025-08-19;2027-08-18
+P048;Johanna Björk;johanna.bjork@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-08-22;2028-08-20
+P048;Johanna Björk;johanna.bjork@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Giltig;2026-08-03;2028-08-01
+P048;Johanna Björk;johanna.bjork@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Giltig;2026-04-01;2027-03-31
+P049;Sanjay Patel;sanjay.patel@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Giltig;2026-10-04;2027-10-03
+P049;Sanjay Patel;sanjay.patel@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Utgången;2024-11-08;2026-11-07
+P049;Sanjay Patel;sanjay.patel@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-09-29;2027-09-28
+P049;Sanjay Patel;sanjay.patel@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Ej genomförd;;
+P049;Sanjay Patel;sanjay.patel@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Giltig;2026-10-18;2027-10-17
+P050;Amra Kovačević;amra.kovacevic@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Utgången;2025-11-04;2026-11-03
+P050;Amra Kovačević;amra.kovacevic@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Giltig;2025-04-23;2027-04-22
+P050;Amra Kovačević;amra.kovacevic@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-12-25;2027-12-24
+P050;Amra Kovačević;amra.kovacevic@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Utgången;2024-09-27;2026-09-26
+P050;Amra Kovačević;amra.kovacevic@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Utgången;2025-10-28;2026-10-27
+P051;Nikola Petrović;nikola.petrovic@swedin.flyg;Mobila enheter;U01;LIS – informationssäkerhet grund;Giltig;2026-04-30;2027-04-29
+P051;Nikola Petrović;nikola.petrovic@swedin.flyg;Mobila enheter;U07;Nätfiskeövning för IT;Giltig;2026-02-07;2027-02-06
+P052;Johan Engström;johan.engstrom@swedin.flyg;Mobila enheter;U01;LIS – informationssäkerhet grund;Utgången;2025-10-08;2026-10-07
+P052;Johan Engström;johan.engstrom@swedin.flyg;Mobila enheter;U07;Nätfiskeövning för IT;Giltig;2026-10-25;2027-10-24
+P053;Selam Tesfaye;selam.tesfaye@swedin.flyg;Mobila enheter;U01;LIS – informationssäkerhet grund;Giltig;2026-02-21;2027-02-20
+P053;Selam Tesfaye;selam.tesfaye@swedin.flyg;Mobila enheter;U07;Nätfiskeövning för IT;Giltig;2026-05-20;2027-05-19
+P054;Lucía Herrera;lucia.herrera@swedin.flyg;Mobila enheter;U01;LIS – informationssäkerhet grund;Utgången;2025-12-03;2026-12-02
+P054;Lucía Herrera;lucia.herrera@swedin.flyg;Mobila enheter;U07;Nätfiskeövning för IT;Giltig;2026-03-10;2027-03-09
+P055;Dariush Farahani;dariush.farahani@swedin.flyg;Enhetsledning;U01;LIS – informationssäkerhet grund;Giltig;2026-02-22;2027-02-21
+P055;Dariush Farahani;dariush.farahani@swedin.flyg;Enhetsledning;U07;Nätfiskeövning för IT;Giltig;2026-12-02;2027-12-01
+P056;Erik Lindqvist;erik.lindqvist@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-07-09;2027-07-08
+P056;Erik Lindqvist;erik.lindqvist@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Giltig;2026-04-20;2028-04-18
+P056;Erik Lindqvist;erik.lindqvist@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Giltig;2026-10-30;2027-10-29
+P057;Sahra Warsame;sahra.warsame@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-07-07;2027-07-06
+P057;Sahra Warsame;sahra.warsame@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Giltig;2025-09-29;2027-09-28
+P057;Sahra Warsame;sahra.warsame@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Giltig;2026-09-04;2027-09-03
+P058;Karl Lindqvist;karl.lindqvist@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Utgången;2025-11-01;2026-10-31
+P058;Karl Lindqvist;karl.lindqvist@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Utgången;2024-09-26;2026-09-25
+P058;Karl Lindqvist;karl.lindqvist@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Giltig;2026-04-03;2027-04-02
+P059;Marta Wiśniewski;marta.wisniewski@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-09-22;2027-09-21
+P059;Marta Wiśniewski;marta.wisniewski@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Giltig;2025-04-04;2027-04-03
+P059;Marta Wiśniewski;marta.wisniewski@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Giltig;2026-11-02;2027-11-01
+P060;Sanjay Nair;sanjay.nair@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-08-09;2027-08-08
+P060;Sanjay Nair;sanjay.nair@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Giltig;2025-11-03;2027-11-02
+P060;Sanjay Nair;sanjay.nair@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Utgången;2025-11-01;2026-10-31
+P061;Sofia Lindqvist;sofia.lindqvist@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-05-21;2027-05-20
+P061;Sofia Lindqvist;sofia.lindqvist@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Giltig;2026-03-15;2028-03-13
+P061;Sofia Lindqvist;sofia.lindqvist@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Giltig;2026-03-07;2027-03-06
+P062;Anders Nowak;anders.nowak@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-08-15;2027-08-14
+P062;Anders Nowak;anders.nowak@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Giltig;2026-06-29;2028-06-27
+P062;Anders Nowak;anders.nowak@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2026-01-06;2027-01-05
+P063;Ananya Patel;ananya.patel@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Utgången;2025-10-14;2026-10-13
+P063;Ananya Patel;ananya.patel@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Giltig;2026-07-31;2027-07-30
+P064;Lena Heikkinen;lena.heikkinen@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-13;2026-12-12
+P064;Lena Heikkinen;lena.heikkinen@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2026-03-20;2028-03-18
+P064;Lena Heikkinen;lena.heikkinen@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Utgången;2025-10-25;2026-10-24
+P065;Gustav Lundgren;gustav.lundgren@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-04-12;2027-04-11
+P065;Gustav Lundgren;gustav.lundgren@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Utgången;2024-07-24;2026-07-23
+P065;Gustav Lundgren;gustav.lundgren@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Utgången;2025-10-26;2026-10-25
+P066;Viktor Hellberg;viktor.hellberg@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-09-17;2027-09-16
+P066;Viktor Hellberg;viktor.hellberg@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2026-09-26;2028-09-24
+P066;Viktor Hellberg;viktor.hellberg@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Giltig;2026-05-28;2027-05-27
+P067;Mehmet Demir;mehmet.demir@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-09-03;2027-09-02
+P067;Mehmet Demir;mehmet.demir@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Utgången;2024-12-08;2026-12-07
+P067;Mehmet Demir;mehmet.demir@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Utgången;2025-12-03;2026-12-02
+P068;Agnieszka Zielinski;agnieszka.zielinski@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-01-30;2027-01-29
+P068;Agnieszka Zielinski;agnieszka.zielinski@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2025-10-29;2027-10-28
+P068;Agnieszka Zielinski;agnieszka.zielinski@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Utgången;2025-11-02;2026-11-01
+P069;Elin Rahman;elin.rahman@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-03-30;2027-03-29
+P069;Elin Rahman;elin.rahman@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2025-11-28;2027-11-27
+P069;Elin Rahman;elin.rahman@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Giltig;2026-10-20;2027-10-19
+P070;Henrik Ekström;henrik.ekstrom@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Utgången;2025-09-13;2026-09-12
+P070;Henrik Ekström;henrik.ekstrom@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2025-02-21;2027-02-20
+P070;Henrik Ekström;henrik.ekstrom@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Giltig;2026-11-06;2027-11-05
+P071;Anders Engström;anders.engstrom@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-03-22;2027-03-21
+P071;Anders Engström;anders.engstrom@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2026-11-09;2028-11-07
+P071;Anders Engström;anders.engstrom@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Giltig;2026-09-24;2027-09-23
+P072;Fredrik Forsberg;fredrik.forsberg@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Giltig;2026-03-27;2027-03-26
+P072;Fredrik Forsberg;fredrik.forsberg@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Giltig;2025-07-30;2027-07-29
+P072;Fredrik Forsberg;fredrik.forsberg@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Giltig;2026-11-02;2027-11-01
+P073;Helena Lindqvist;helena.lindqvist@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Giltig;2026-02-21;2027-02-20
+P073;Helena Lindqvist;helena.lindqvist@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Giltig;2026-09-30;2028-09-28
+P073;Helena Lindqvist;helena.lindqvist@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Giltig;2026-03-30;2027-03-29
+P074;Jonas Åkesson;jonas.akesson@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Giltig;2026-01-28;2027-01-27
+P074;Jonas Åkesson;jonas.akesson@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Giltig;2025-10-12;2027-10-11
+P074;Jonas Åkesson;jonas.akesson@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Utgången;2025-09-23;2026-09-22
+P075;Anders Nyström;anders.nystrom@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Utgången;2025-11-16;2026-11-15
+P075;Anders Nyström;anders.nystrom@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Giltig;2026-12-04;2028-12-02
+P075;Anders Nyström;anders.nystrom@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Utgången;2025-11-09;2026-11-08
+P076;Maria Forsberg;maria.forsberg@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Giltig;2026-03-27;2027-03-26
+P076;Maria Forsberg;maria.forsberg@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Utgången;2024-08-18;2026-08-17
+P076;Maria Forsberg;maria.forsberg@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Giltig;2026-07-19;2027-07-18
+P077;Daniel Engström;daniel.engstrom@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-16;2026-12-15
+P077;Daniel Engström;daniel.engstrom@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Giltig;2025-08-11;2027-08-10
+P077;Daniel Engström;daniel.engstrom@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Giltig;2026-10-06;2027-10-05
+P078;Hao Li;hao.li@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Giltig;2026-03-05;2027-03-04
+P078;Hao Li;hao.li@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2025-08-04;2027-08-03
+P078;Hao Li;hao.li@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Utgången;2025-10-23;2026-10-22
+P079;Linnea Dahl;linnea.dahl@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Giltig;2026-04-10;2027-04-09
+P079;Linnea Dahl;linnea.dahl@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2026-07-31;2028-07-29
+P079;Linnea Dahl;linnea.dahl@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Utgången;2025-09-15;2026-09-14
+P080;Karin Hedlund;karin.hedlund@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Giltig;2026-06-22;2027-06-21
+P080;Karin Hedlund;karin.hedlund@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2025-03-29;2027-03-28
+P080;Karin Hedlund;karin.hedlund@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Utgången;2025-11-01;2026-10-31
+P081;Camila Muñoz;camila.munoz@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P081;Camila Muñoz;camila.munoz@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2026-01-09;2028-01-08
+P081;Camila Muñoz;camila.munoz@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-02-13;2027-02-12
+P082;Martin Hedlund;martin.hedlund@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Giltig;2026-06-30;2027-06-29
+P082;Martin Hedlund;martin.hedlund@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2026-05-08;2028-05-06
+P082;Martin Hedlund;martin.hedlund@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Ej genomförd;;
+P083;Anders Forsberg;anders.forsberg@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Utgången;2025-10-11;2026-10-10
+P083;Anders Forsberg;anders.forsberg@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2025-04-17;2027-04-16
+P083;Anders Forsberg;anders.forsberg@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2026-01-06;2027-01-05
+P084;Oskar Hellberg;oskar.hellberg@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Utgången;2025-10-03;2026-10-02
+P084;Oskar Hellberg;oskar.hellberg@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2026-04-17;2028-04-15
+P084;Oskar Hellberg;oskar.hellberg@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-07-30;2027-07-29
+P085;Per Hedlund;per.hedlund@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Utgången;2025-10-10;2026-10-09
+P085;Per Hedlund;per.hedlund@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2025-05-22;2027-05-21
+P085;Per Hedlund;per.hedlund@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-02-08;2027-02-07
+P086;Anna Lindqvist;anna.lindqvist@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Utgången;2025-09-22;2026-09-21
+P086;Anna Lindqvist;anna.lindqvist@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2026-04-08;2028-04-06
+P086;Anna Lindqvist;anna.lindqvist@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-11-13;2027-11-12
+P087;Yasmin Khalil;yasmin.khalil@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Giltig;2026-11-28;2027-11-27
+P087;Yasmin Khalil;yasmin.khalil@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2026-01-25;2028-01-24
+P087;Yasmin Khalil;yasmin.khalil@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-05-12;2027-05-11
+P088;Lin Zhang;lin.zhang@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Utgången;2025-11-07;2026-11-06
+P088;Lin Zhang;lin.zhang@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-10-27;2027-10-26
+P089;Rebwar Rashid;rebwar.rashid@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-23;2026-12-22
+P089;Rebwar Rashid;rebwar.rashid@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Giltig;2025-11-26;2027-11-25
+P089;Rebwar Rashid;rebwar.rashid@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Giltig;2026-03-05;2027-03-04
+P090;Elin Åkesson;elin.akesson@swedin.flyg;Enhetsledning;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-20;2026-12-19
+P090;Elin Åkesson;elin.akesson@swedin.flyg;Enhetsledning;U07;Nätfiskeövning för IT;Giltig;2026-11-05;2027-11-04
+P091;Rahul Reddy;rahul.reddy@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Utgången;2025-10-08;2026-10-07
+P091;Rahul Reddy;rahul.reddy@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Giltig;2025-04-27;2027-04-26
+P091;Rahul Reddy;rahul.reddy@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Ej genomförd;;
+P092;Nikos Papadopoulos;nikos.papadopoulos@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Giltig;2026-01-27;2027-01-26
+P092;Nikos Papadopoulos;nikos.papadopoulos@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Giltig;2025-08-12;2027-08-11
+P092;Nikos Papadopoulos;nikos.papadopoulos@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Giltig;2026-10-13;2027-10-12
+P093;Daniel Dahl;daniel.dahl@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Giltig;2026-10-10;2027-10-09
+P093;Daniel Dahl;daniel.dahl@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Giltig;2026-04-16;2028-04-14
+P093;Daniel Dahl;daniel.dahl@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Giltig;2026-09-05;2027-09-04
+P094;Gustav Westerlund;gustav.westerlund@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Giltig;2026-10-29;2027-10-28
+P094;Gustav Westerlund;gustav.westerlund@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Giltig;2026-06-26;2028-06-24
+P094;Gustav Westerlund;gustav.westerlund@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Utgången;2025-09-28;2026-09-27
+P095;Omar Saleh;omar.saleh@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Utgången;2025-11-10;2026-11-09
+P095;Omar Saleh;omar.saleh@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Ej genomförd;;
+P095;Omar Saleh;omar.saleh@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Giltig;2026-02-25;2027-02-24
+P096;Anna Hedlund;anna.hedlund@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Giltig;2026-02-19;2027-02-18
+P096;Anna Hedlund;anna.hedlund@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Giltig;2025-10-22;2027-10-21
+P096;Anna Hedlund;anna.hedlund@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Giltig;2026-04-27;2027-04-26
+P097;Magnus Khalil;magnus.khalil@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Giltig;2026-12-04;2027-12-03
+P097;Magnus Khalil;magnus.khalil@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Giltig;2026-03-09;2028-03-07
+P097;Magnus Khalil;magnus.khalil@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-10-31;2026-10-30
+P097;Magnus Khalil;magnus.khalil@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Giltig;2025-07-14;2027-07-13
+P097;Magnus Khalil;magnus.khalil@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Giltig;2026-10-07;2027-10-06
+P098;Camilla Holm;camilla.holm@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Utgången;2025-11-10;2026-11-09
+P098;Camilla Holm;camilla.holm@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Giltig;2025-07-03;2027-07-02
+P098;Camilla Holm;camilla.holm@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-04-16;2027-04-15
+P098;Camilla Holm;camilla.holm@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Giltig;2026-11-24;2028-11-22
+P098;Camilla Holm;camilla.holm@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Giltig;2026-10-21;2027-10-20
+P099;Hanna Virtanen;hanna.virtanen@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Giltig;2026-06-16;2027-06-15
+P099;Hanna Virtanen;hanna.virtanen@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Giltig;2025-11-11;2027-11-10
+P099;Hanna Virtanen;hanna.virtanen@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-01-24;2028-01-23
+P099;Hanna Virtanen;hanna.virtanen@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Giltig;2025-01-29;2027-01-28
+P099;Hanna Virtanen;hanna.virtanen@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Ej genomförd;;
+P100;Mikael Engström;mikael.engstrom@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Giltig;2026-11-01;2027-10-31
+P100;Mikael Engström;mikael.engstrom@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Giltig;2025-05-08;2027-05-07
+P100;Mikael Engström;mikael.engstrom@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-03-13;2027-03-12
+P100;Mikael Engström;mikael.engstrom@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Giltig;2026-08-21;2028-08-19
+P100;Mikael Engström;mikael.engstrom@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Giltig;2026-05-02;2027-05-01
+P101;Elin Holm;elin.holm@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Utgången;2025-11-09;2026-11-08
+P101;Elin Holm;elin.holm@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Giltig;2026-08-02;2028-07-31
+P101;Elin Holm;elin.holm@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-10-13;2027-10-12
+P101;Elin Holm;elin.holm@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Utgången;2024-07-02;2026-07-01
+P101;Elin Holm;elin.holm@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Giltig;2026-08-15;2027-08-14
+P102;Timo Heikkinen;timo.heikkinen@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Giltig;2026-10-24;2027-10-23
+P102;Timo Heikkinen;timo.heikkinen@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Giltig;2025-05-17;2027-05-16
+P102;Timo Heikkinen;timo.heikkinen@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-02-15;2027-02-14
+P102;Timo Heikkinen;timo.heikkinen@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Giltig;2025-10-17;2027-10-16
+P102;Timo Heikkinen;timo.heikkinen@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Utgången;2025-11-15;2026-11-14
+P103;Mikael Bergström;mikael.bergstrom@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Utgången;2025-12-08;2026-12-07
+P103;Mikael Bergström;mikael.bergstrom@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-12-13;2027-12-12
+P103;Mikael Bergström;mikael.bergstrom@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Giltig;2025-09-04;2027-09-03
+P103;Mikael Bergström;mikael.bergstrom@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Giltig;2026-01-31;2027-01-30
+P104;Mohamed Abdullahi;mohamed.abdullahi@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2026-01-07;2027-01-06
+P104;Mohamed Abdullahi;mohamed.abdullahi@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Giltig;2025-08-23;2027-08-22
+P104;Mohamed Abdullahi;mohamed.abdullahi@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-03-09;2028-03-07
+P104;Mohamed Abdullahi;mohamed.abdullahi@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Giltig;2026-06-02;2028-05-31
+P104;Mohamed Abdullahi;mohamed.abdullahi@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Giltig;2026-04-12;2027-04-11
+P105;Burak Yilmaz;burak.yilmaz@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Giltig;2026-06-29;2027-06-28
+P105;Burak Yilmaz;burak.yilmaz@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Giltig;2025-09-06;2027-09-05
+P105;Burak Yilmaz;burak.yilmaz@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-11-27;2026-11-26
+P105;Burak Yilmaz;burak.yilmaz@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Utgången;2024-11-04;2026-11-03
+P105;Burak Yilmaz;burak.yilmaz@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Utgången;2025-10-08;2026-10-07
+P106;Krzysztof Kowalski;krzysztof.kowalski@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Giltig;2026-02-20;2027-02-19
+P106;Krzysztof Kowalski;krzysztof.kowalski@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Giltig;2026-12-02;2028-11-30
+P106;Krzysztof Kowalski;krzysztof.kowalski@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-05-17;2027-05-16
+P106;Krzysztof Kowalski;krzysztof.kowalski@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Giltig;2025-07-30;2027-07-29
+P106;Krzysztof Kowalski;krzysztof.kowalski@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Giltig;2026-01-14;2027-01-13
+P107;Helena Sandberg;helena.sandberg@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Giltig;2026-08-10;2027-08-09
+P107;Helena Sandberg;helena.sandberg@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Giltig;2026-07-22;2028-07-20
+P107;Helena Sandberg;helena.sandberg@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-10-02;2026-10-01
+P107;Helena Sandberg;helena.sandberg@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Giltig;2025-06-21;2027-06-20
+P107;Helena Sandberg;helena.sandberg@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-24;2026-12-23
+P108;Anna Sundqvist;anna.sundqvist@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Giltig;2026-11-19;2027-11-18
+P108;Anna Sundqvist;anna.sundqvist@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Utgången;2024-10-13;2026-10-12
+P108;Anna Sundqvist;anna.sundqvist@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-06-13;2027-06-12
+P108;Anna Sundqvist;anna.sundqvist@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Giltig;2026-06-19;2028-06-17
+P108;Anna Sundqvist;anna.sundqvist@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Giltig;2026-09-11;2027-09-10
+P109;Lena Holm;lena.holm@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Giltig;2026-03-04;2027-03-03
+P109;Lena Holm;lena.holm@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Ej genomförd;;
+P109;Lena Holm;lena.holm@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-06-27;2026-06-26
+P109;Lena Holm;lena.holm@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Giltig;2026-05-03;2028-05-01
+P109;Lena Holm;lena.holm@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Giltig;2026-02-05;2027-02-04
+P110;Timo Virtanen;timo.virtanen@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Giltig;2026-09-14;2027-09-13
+P110;Timo Virtanen;timo.virtanen@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Giltig;2026-04-26;2028-04-24
+P110;Timo Virtanen;timo.virtanen@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-06-05;2027-06-04
+P110;Timo Virtanen;timo.virtanen@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Giltig;2025-05-11;2027-05-10
+P110;Timo Virtanen;timo.virtanen@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Utgången;2025-12-04;2026-12-03
+P111;Yonas Haile;yonas.haile@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Giltig;2026-07-05;2027-07-04
+P111;Yonas Haile;yonas.haile@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Giltig;2026-03-02;2028-02-29
+P111;Yonas Haile;yonas.haile@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-09-29;2028-09-27
+P111;Yonas Haile;yonas.haile@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Giltig;2026-05-15;2028-05-13
+P111;Yonas Haile;yonas.haile@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Giltig;2026-05-29;2027-05-28
+P112;Fredrik Sundqvist;fredrik.sundqvist@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Giltig;2026-09-07;2027-09-06
+P112;Fredrik Sundqvist;fredrik.sundqvist@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Giltig;2025-04-02;2027-04-01
+P112;Fredrik Sundqvist;fredrik.sundqvist@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-10-20;2027-10-19
+P112;Fredrik Sundqvist;fredrik.sundqvist@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Utgången;2024-06-21;2026-06-20
+P112;Fredrik Sundqvist;fredrik.sundqvist@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Giltig;2026-05-07;2027-05-06
+P113;Tiina Salminen;tiina.salminen@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Giltig;2026-06-20;2027-06-19
+P113;Tiina Salminen;tiina.salminen@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Giltig;2025-06-25;2027-06-24
+P113;Tiina Salminen;tiina.salminen@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-08-31;2026-08-30
+P113;Tiina Salminen;tiina.salminen@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Giltig;2025-02-21;2027-02-20
+P113;Tiina Salminen;tiina.salminen@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Giltig;2026-04-11;2027-04-10
+P114;Johanna Holm;johanna.holm@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Utgången;2025-11-09;2026-11-08
+P114;Johanna Holm;johanna.holm@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Giltig;2026-10-12;2028-10-10
+P114;Johanna Holm;johanna.holm@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-05-18;2027-05-17
+P114;Johanna Holm;johanna.holm@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Giltig;2025-03-17;2027-03-16
+P114;Johanna Holm;johanna.holm@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Giltig;2026-03-24;2027-03-23
+P115;Oskar Falk;oskar.falk@swedin.flyg;Enhetsledning;U01;LIS – informationssäkerhet grund;Giltig;2026-11-07;2027-11-06
+P115;Oskar Falk;oskar.falk@swedin.flyg;Enhetsledning;U07;Nätfiskeövning för IT;Utgången;2025-10-10;2026-10-09
+P116;Ida Westerlund;ida.westerlund@swedin.flyg;Ekonomi- och HR-system;U01;LIS – informationssäkerhet grund;Giltig;2026-08-23;2027-08-22
+P116;Ida Westerlund;ida.westerlund@swedin.flyg;Ekonomi- och HR-system;U07;Nätfiskeövning för IT;Utgången;2025-11-21;2026-11-20
+P117;Gustav Sjöberg;gustav.sjoberg@swedin.flyg;Ekonomi- och HR-system;U01;LIS – informationssäkerhet grund;Giltig;2026-06-27;2027-06-26
+P117;Gustav Sjöberg;gustav.sjoberg@swedin.flyg;Ekonomi- och HR-system;U07;Nätfiskeövning för IT;Utgången;2025-10-18;2026-10-17
+P118;Matilda Lundgren;matilda.lundgren@swedin.flyg;Ekonomi- och HR-system;U01;LIS – informationssäkerhet grund;Utgången;2025-10-18;2026-10-17
+P118;Matilda Lundgren;matilda.lundgren@swedin.flyg;Ekonomi- och HR-system;U07;Nätfiskeövning för IT;Utgången;2025-11-25;2026-11-24
+P119;Oskar Wiśniewski;oskar.wisniewski@swedin.flyg;Ekonomi- och HR-system;U01;LIS – informationssäkerhet grund;Giltig;2026-07-09;2027-07-08
+P119;Oskar Wiśniewski;oskar.wisniewski@swedin.flyg;Ekonomi- och HR-system;U07;Nätfiskeövning för IT;Utgången;2025-09-22;2026-09-21
+P120;Karl Holm;karl.holm@swedin.flyg;Ekonomi- och HR-system;U01;LIS – informationssäkerhet grund;Giltig;2026-04-19;2027-04-18
+P120;Karl Holm;karl.holm@swedin.flyg;Ekonomi- och HR-system;U07;Nätfiskeövning för IT;Utgången;2025-11-21;2026-11-20
+P121;Shirin Farahani;shirin.farahani@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Giltig;2026-01-17;2027-01-16
+P121;Shirin Farahani;shirin.farahani@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Giltig;2026-09-10;2027-09-09
+P122;Viktor Heikkinen;viktor.heikkinen@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Giltig;2026-09-28;2027-09-27
+P122;Viktor Heikkinen;viktor.heikkinen@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Giltig;2026-09-22;2027-09-21
+P123;Dilan Barzani;dilan.barzani@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Utgången;2025-09-18;2026-09-17
+P123;Dilan Barzani;dilan.barzani@swedin.flyg;Integration;U02;Säkerhetsskydd;Ej genomförd;;
+P123;Dilan Barzani;dilan.barzani@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Giltig;2026-06-04;2027-06-03
+P124;Sara Rahman;sara.rahman@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-23;2026-12-22
+P124;Sara Rahman;sara.rahman@swedin.flyg;Integration;U02;Säkerhetsskydd;Giltig;2025-07-21;2027-07-20
+P124;Sara Rahman;sara.rahman@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Utgången;2025-11-23;2026-11-22
+P125;Camilla Engström;camilla.engstrom@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Giltig;2026-03-23;2027-03-22
+P125;Camilla Engström;camilla.engstrom@swedin.flyg;Integration;U02;Säkerhetsskydd;Giltig;2025-09-05;2027-09-04
+P125;Camilla Engström;camilla.engstrom@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Giltig;2026-07-25;2027-07-24
+P126;Yasmin Rahman;yasmin.rahman@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Giltig;2026-09-06;2027-09-05
+P126;Yasmin Rahman;yasmin.rahman@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Giltig;2026-01-17;2027-01-16
+P127;Sara Bergström;sara.bergstrom@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Giltig;2026-06-16;2027-06-15
+P127;Sara Bergström;sara.bergstrom@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Giltig;2026-03-23;2027-03-22
+P128;Fredrik Hedlund;fredrik.hedlund@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Giltig;2026-10-05;2027-10-04
+P128;Fredrik Hedlund;fredrik.hedlund@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2026-01-08;2027-01-07
+P129;Martin Lindqvist;martin.lindqvist@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Utgången;2025-12-04;2026-12-03
+P129;Martin Lindqvist;martin.lindqvist@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-25;2026-12-24
+P130;Arash Tehrani;arash.tehrani@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Utgången;2025-11-11;2026-11-10
+P130;Arash Tehrani;arash.tehrani@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Giltig;2026-06-17;2027-06-16
+P131;Niklas Falk;niklas.falk@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Giltig;2026-11-06;2027-11-05
+P131;Niklas Falk;niklas.falk@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Utgången;2025-11-17;2026-11-16
+P132;Shirin Karimi;shirin.karimi@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-31;2026-12-30
+P132;Shirin Karimi;shirin.karimi@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Giltig;2026-06-11;2027-06-10
+P133;Magnus Sjöberg;magnus.sjoberg@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Giltig;2026-07-02;2027-07-01
+P133;Magnus Sjöberg;magnus.sjoberg@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Giltig;2026-09-16;2027-09-15
+P134;Dawit Haile;dawit.haile@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Giltig;2026-04-21;2027-04-20
+P134;Dawit Haile;dawit.haile@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Utgången;2025-09-27;2026-09-26
+P135;Dilan Rashid;dilan.rashid@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Giltig;2026-07-13;2027-07-12
+P135;Dilan Rashid;dilan.rashid@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Giltig;2026-10-05;2027-10-04
+P136;Linnea Holm;linnea.holm@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P136;Linnea Holm;linnea.holm@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Giltig;2026-05-10;2027-05-09
+P137;Sanjay Reddy;sanjay.reddy@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Utgången;2025-10-23;2026-10-22
+P137;Sanjay Reddy;sanjay.reddy@swedin.flyg;Data, analys och AI;U02;Säkerhetsskydd;Giltig;2026-05-22;2028-05-20
+P137;Sanjay Reddy;sanjay.reddy@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Giltig;2026-07-12;2027-07-11
+P138;Karin Forsberg;karin.forsberg@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Giltig;2026-04-23;2027-04-22
+P138;Karin Forsberg;karin.forsberg@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Giltig;2026-09-01;2027-08-31
+P139;Ida Norberg;ida.norberg@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+P139;Ida Norberg;ida.norberg@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-17;2026-12-16
+P140;Jonas Dahl;jonas.dahl@swedin.flyg;Enhetsledning;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-12;2026-12-11
+P140;Jonas Dahl;jonas.dahl@swedin.flyg;Enhetsledning;U07;Nätfiskeövning för IT;Giltig;2026-07-31;2027-07-30
+P141;Maria Björk;maria.bjork@swedin.flyg;Incident och problem;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-21;2026-12-20
+P141;Maria Björk;maria.bjork@swedin.flyg;Incident och problem;U07;Nätfiskeövning för IT;Giltig;2026-10-29;2027-10-28
+P142;Pim Tran;pim.tran@swedin.flyg;Incident och problem;U01;LIS – informationssäkerhet grund;Giltig;2026-07-06;2027-07-05
+P142;Pim Tran;pim.tran@swedin.flyg;Incident och problem;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-30;2026-12-29
+P143;Jonas Engström;jonas.engstrom@swedin.flyg;Incident och problem;U01;LIS – informationssäkerhet grund;Giltig;2026-05-11;2027-05-10
+P143;Jonas Engström;jonas.engstrom@swedin.flyg;Incident och problem;U07;Nätfiskeövning för IT;Ej genomförd;;
+P144;Anna Zielinski;anna.zielinski@swedin.flyg;Incident och problem;U01;LIS – informationssäkerhet grund;Giltig;2026-11-03;2027-11-02
+P144;Anna Zielinski;anna.zielinski@swedin.flyg;Incident och problem;U07;Nätfiskeövning för IT;Giltig;2026-11-13;2027-11-12
+P145;Sofia Strand;sofia.strand@swedin.flyg;Ändring och CAB;U01;LIS – informationssäkerhet grund;Utgången;2025-11-25;2026-11-24
+P145;Sofia Strand;sofia.strand@swedin.flyg;Ändring och CAB;U07;Nätfiskeövning för IT;Giltig;2026-06-01;2027-05-31
+P146;Emma Ekström;emma.ekstrom@swedin.flyg;Ändring och CAB;U01;LIS – informationssäkerhet grund;Giltig;2026-07-19;2027-07-18
+P146;Emma Ekström;emma.ekstrom@swedin.flyg;Ändring och CAB;U07;Nätfiskeövning för IT;Giltig;2026-02-02;2027-02-01
+P147;Erik Ekström;erik.ekstrom@swedin.flyg;Release;U01;LIS – informationssäkerhet grund;Utgången;2025-09-24;2026-09-23
+P147;Erik Ekström;erik.ekstrom@swedin.flyg;Release;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2026-01-05;2027-01-04
+P148;Jun Wang;jun.wang@swedin.flyg;Release;U01;LIS – informationssäkerhet grund;Giltig;2026-08-28;2027-08-27
+P148;Jun Wang;jun.wang@swedin.flyg;Release;U07;Nätfiskeövning för IT;Går ut inom 30 dagar;2025-12-23;2026-12-22
+P149;Dariush Tehrani;dariush.tehrani@swedin.flyg;CMDB och konfiguration;U01;LIS – informationssäkerhet grund;Giltig;2026-10-31;2027-10-30
+P149;Dariush Tehrani;dariush.tehrani@swedin.flyg;CMDB och konfiguration;U07;Nätfiskeövning för IT;Giltig;2026-07-25;2027-07-24
+P150;Johanna Engström;johanna.engstrom@swedin.flyg;CMDB och konfiguration;U01;LIS – informationssäkerhet grund;Giltig;2026-09-19;2027-09-18
+P150;Johanna Engström;johanna.engstrom@swedin.flyg;CMDB och konfiguration;U07;Nätfiskeövning för IT;Utgången;2025-11-06;2026-11-05
+N001;Marek Wójcik;marek.wojcik@swedin.flyg;CMDB och konfiguration;U01;LIS – informationssäkerhet grund;Bokad;;
+N001;Marek Wójcik;marek.wojcik@swedin.flyg;CMDB och konfiguration;U07;Nätfiskeövning för IT;Bokad;;
+N002;Elias Hallberg;elias.hallberg@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N002;Elias Hallberg;elias.hallberg@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Ej påbörjad;;
+N002;Elias Hallberg;elias.hallberg@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N003;Paweł Wójcik;pawel.wojcik@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N003;Paweł Wójcik;pawel.wojcik@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Ej påbörjad;;
+N003;Paweł Wójcik;pawel.wojcik@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N003;Paweł Wójcik;pawel.wojcik@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Bokad;;
+N003;Paweł Wójcik;pawel.wojcik@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N004;Wilma Jonsson;wilma.jonsson@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N004;Wilma Jonsson;wilma.jonsson@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Ej påbörjad;;
+N004;Wilma Jonsson;wilma.jonsson@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Ej påbörjad;;
+N004;Wilma Jonsson;wilma.jonsson@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Bokad;;
+N004;Wilma Jonsson;wilma.jonsson@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N005;Anton Törnqvist;anton.tornqvist@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N005;Anton Törnqvist;anton.tornqvist@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Ej påbörjad;;
+N005;Anton Törnqvist;anton.tornqvist@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Bokad;;
+N006;Hassan Yassin;hassan.yassin@swedin.flyg;Ekonomi- och HR-system;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N006;Hassan Yassin;hassan.yassin@swedin.flyg;Ekonomi- och HR-system;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N007;Navid Rostami;navid.rostami@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Bokad;;
+N007;Navid Rostami;navid.rostami@swedin.flyg;Integration;U02;Säkerhetsskydd;Ej påbörjad;;
+N007;Navid Rostami;navid.rostami@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Bokad;;
+N008;Hugo Rosén;hugo.rosen@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N008;Hugo Rosén;hugo.rosen@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Ej påbörjad;;
+N008;Hugo Rosén;hugo.rosen@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N009;Ebba Ahlberg;ebba.ahlberg@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N009;Ebba Ahlberg;ebba.ahlberg@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Ej påbörjad;;
+N009;Ebba Ahlberg;ebba.ahlberg@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Ej påbörjad;;
+N009;Ebba Ahlberg;ebba.ahlberg@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Bokad;;
+N009;Ebba Ahlberg;ebba.ahlberg@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N010;Josefin Nordin;josefin.nordin@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Bokad;;
+N010;Josefin Nordin;josefin.nordin@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Ej påbörjad;;
+N010;Josefin Nordin;josefin.nordin@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N011;Wilma Edlund;wilma.edlund@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Bokad;;
+N011;Wilma Edlund;wilma.edlund@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Bokad;;
+N011;Wilma Edlund;wilma.edlund@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N011;Wilma Edlund;wilma.edlund@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Bokad;;
+N011;Wilma Edlund;wilma.edlund@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Bokad;;
+N012;Rasmus Grahn;rasmus.grahn@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N012;Rasmus Grahn;rasmus.grahn@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Bokad;;
+N012;Rasmus Grahn;rasmus.grahn@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N013;Maksym Shevchenko;maksym.shevchenko@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N013;Maksym Shevchenko;maksym.shevchenko@swedin.flyg;Data, analys och AI;U02;Säkerhetsskydd;Ej påbörjad;;
+N013;Maksym Shevchenko;maksym.shevchenko@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Bokad;;
+N014;Albin Wikström;albin.wikstrom@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N014;Albin Wikström;albin.wikstrom@swedin.flyg;Klient och arbetsplats;U02;Säkerhetsskydd;Bokad;;
+N014;Albin Wikström;albin.wikstrom@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N015;Albin Edlund;albin.edlund@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Bokad;;
+N015;Albin Edlund;albin.edlund@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Bokad;;
+N015;Albin Edlund;albin.edlund@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N016;Haris Marković;haris.markovic@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N016;Haris Marković;haris.markovic@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Bokad;;
+N016;Haris Marković;haris.markovic@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N017;Lei Liu;lei.liu@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N017;Lei Liu;lei.liu@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Ej påbörjad;;
+N017;Lei Liu;lei.liu@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N018;Neha Menon;neha.menon@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N018;Neha Menon;neha.menon@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Bokad;;
+N018;Neha Menon;neha.menon@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N018;Neha Menon;neha.menon@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Ej påbörjad;;
+N018;Neha Menon;neha.menon@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N019;Anton Malmberg;anton.malmberg@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Bokad;;
+N019;Anton Malmberg;anton.malmberg@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Ej påbörjad;;
+N019;Anton Malmberg;anton.malmberg@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N020;Ivana Marković;ivana.markovic@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N020;Ivana Marković;ivana.markovic@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Bokad;;
+N020;Ivana Marković;ivana.markovic@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Bokad;;
+N021;Stina Lilja;stina.lilja@swedin.flyg;Arkitektur;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N021;Stina Lilja;stina.lilja@swedin.flyg;Arkitektur;U02;Säkerhetsskydd;Bokad;;
+N021;Stina Lilja;stina.lilja@swedin.flyg;Arkitektur;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N022;Wilma Nordin;wilma.nordin@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N022;Wilma Nordin;wilma.nordin@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Bokad;;
+N023;Emilia Rantanen;emilia.rantanen@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Bokad;;
+N023;Emilia Rantanen;emilia.rantanen@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Ej påbörjad;;
+N023;Emilia Rantanen;emilia.rantanen@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N024;Dalia Yassin;dalia.yassin@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Bokad;;
+N024;Dalia Yassin;dalia.yassin@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Ej påbörjad;;
+N024;Dalia Yassin;dalia.yassin@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N025;Elias Lilja;elias.lilja@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Bokad;;
+N025;Elias Lilja;elias.lilja@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Bokad;;
+N025;Elias Lilja;elias.lilja@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N025;Elias Lilja;elias.lilja@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Bokad;;
+N025;Elias Lilja;elias.lilja@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Bokad;;
+N026;Hamza Osman;hamza.osman@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N026;Hamza Osman;hamza.osman@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Bokad;;
+N026;Hamza Osman;hamza.osman@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N027;Joel Malmberg;joel.malmberg@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Bokad;;
+N027;Joel Malmberg;joel.malmberg@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Ej påbörjad;;
+N027;Joel Malmberg;joel.malmberg@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Ej påbörjad;;
+N027;Joel Malmberg;joel.malmberg@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Bokad;;
+N027;Joel Malmberg;joel.malmberg@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Bokad;;
+N028;Bereket Asfaw;bereket.asfaw@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N028;Bereket Asfaw;bereket.asfaw@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Bokad;;
+N028;Bereket Asfaw;bereket.asfaw@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N028;Bereket Asfaw;bereket.asfaw@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Ej påbörjad;;
+N028;Bereket Asfaw;bereket.asfaw@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Bokad;;
+N029;Hedvig Kronqvist;hedvig.kronqvist@swedin.flyg;Ändring och CAB;U01;LIS – informationssäkerhet grund;Bokad;;
+N029;Hedvig Kronqvist;hedvig.kronqvist@swedin.flyg;Ändring och CAB;U07;Nätfiskeövning för IT;Bokad;;
+N030;Rebecka Grahn;rebecka.grahn@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Bokad;;
+N030;Rebecka Grahn;rebecka.grahn@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Bokad;;
+N030;Rebecka Grahn;rebecka.grahn@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N031;Alva Wikström;alva.wikstrom@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Bokad;;
+N031;Alva Wikström;alva.wikstrom@swedin.flyg;Data, analys och AI;U02;Säkerhetsskydd;Ej påbörjad;;
+N031;Alva Wikström;alva.wikstrom@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N032;Maksym Kovalenko;maksym.kovalenko@swedin.flyg;Incheckning och gate;U01;LIS – informationssäkerhet grund;Bokad;;
+N032;Maksym Kovalenko;maksym.kovalenko@swedin.flyg;Incheckning och gate;U02;Säkerhetsskydd;Ej påbörjad;;
+N032;Maksym Kovalenko;maksym.kovalenko@swedin.flyg;Incheckning och gate;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N032;Maksym Kovalenko;maksym.kovalenko@swedin.flyg;Incheckning och gate;U04;Körtillstånd flygsidan;Bokad;;
+N032;Maksym Kovalenko;maksym.kovalenko@swedin.flyg;Incheckning och gate;U07;Nätfiskeövning för IT;Bokad;;
+N033;Hugo Edlund;hugo.edlund@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N033;Hugo Edlund;hugo.edlund@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Ej påbörjad;;
+N033;Hugo Edlund;hugo.edlund@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N033;Hugo Edlund;hugo.edlund@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Bokad;;
+N033;Hugo Edlund;hugo.edlund@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Bokad;;
+N034;Wilma Persson;wilma.persson@swedin.flyg;Incident och problem;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N034;Wilma Persson;wilma.persson@swedin.flyg;Incident och problem;U02;Säkerhetsskydd;Ej påbörjad;;
+N034;Wilma Persson;wilma.persson@swedin.flyg;Incident och problem;U07;Nätfiskeövning för IT;Bokad;;
+N035;Alva Hallberg;alva.hallberg@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Bokad;;
+N035;Alva Hallberg;alva.hallberg@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Bokad;;
+N035;Alva Hallberg;alva.hallberg@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N036;Daniela Ortega;daniela.ortega@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N036;Daniela Ortega;daniela.ortega@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Ej påbörjad;;
+N036;Daniela Ortega;daniela.ortega@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Bokad;;
+N037;Ali Hamdan;ali.hamdan@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Bokad;;
+N037;Ali Hamdan;ali.hamdan@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Ej påbörjad;;
+N037;Ali Hamdan;ali.hamdan@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N038;Derya Arslan;derya.arslan@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N038;Derya Arslan;derya.arslan@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Ej påbörjad;;
+N038;Derya Arslan;derya.arslan@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N039;Tove Nordin;tove.nordin@swedin.flyg;Data, analys och AI;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N039;Tove Nordin;tove.nordin@swedin.flyg;Data, analys och AI;U02;Säkerhetsskydd;Bokad;;
+N039;Tove Nordin;tove.nordin@swedin.flyg;Data, analys och AI;U07;Nätfiskeövning för IT;Bokad;;
+N040;Sofía Vargas;sofia.vargas@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N040;Sofía Vargas;sofia.vargas@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N041;Ludvig Blomqvist;ludvig.blomqvist@swedin.flyg;Klient och arbetsplats;U01;LIS – informationssäkerhet grund;Bokad;;
+N041;Ludvig Blomqvist;ludvig.blomqvist@swedin.flyg;Klient och arbetsplats;U07;Nätfiskeövning för IT;Bokad;;
+N042;Linus Blomqvist;linus.blomqvist@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Bokad;;
+N042;Linus Blomqvist;linus.blomqvist@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Ej påbörjad;;
+N042;Linus Blomqvist;linus.blomqvist@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N043;Sherzad Mahmoud;sherzad.mahmoud@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N043;Sherzad Mahmoud;sherzad.mahmoud@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Bokad;;
+N043;Sherzad Mahmoud;sherzad.mahmoud@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Bokad;;
+N044;Marko Marković;marko.markovic@swedin.flyg;Servicedesk (1st line);U01;LIS – informationssäkerhet grund;Bokad;;
+N044;Marko Marković;marko.markovic@swedin.flyg;Servicedesk (1st line);U02;Säkerhetsskydd;Bokad;;
+N044;Marko Marković;marko.markovic@swedin.flyg;Servicedesk (1st line);U07;Nätfiskeövning för IT;Ej påbörjad;;
+N045;Stina Edlund;stina.edlund@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Bokad;;
+N045;Stina Edlund;stina.edlund@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Ej påbörjad;;
+N045;Stina Edlund;stina.edlund@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Ej påbörjad;;
+N045;Stina Edlund;stina.edlund@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Bokad;;
+N045;Stina Edlund;stina.edlund@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Bokad;;
+N046;Jussi Nieminen;jussi.nieminen@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Bokad;;
+N046;Jussi Nieminen;jussi.nieminen@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Bokad;;
+N046;Jussi Nieminen;jussi.nieminen@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Ej påbörjad;;
+N046;Jussi Nieminen;jussi.nieminen@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Ej påbörjad;;
+N046;Jussi Nieminen;jussi.nieminen@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Bokad;;
+N047;Stina Törnqvist;stina.tornqvist@swedin.flyg;Passer- och säkerhetssystem;U01;LIS – informationssäkerhet grund;Bokad;;
+N047;Stina Törnqvist;stina.tornqvist@swedin.flyg;Passer- och säkerhetssystem;U02;Säkerhetsskydd;Ej påbörjad;;
+N047;Stina Törnqvist;stina.tornqvist@swedin.flyg;Passer- och säkerhetssystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Ej påbörjad;;
+N047;Stina Törnqvist;stina.tornqvist@swedin.flyg;Passer- och säkerhetssystem;U04;Körtillstånd flygsidan;Bokad;;
+N047;Stina Törnqvist;stina.tornqvist@swedin.flyg;Passer- och säkerhetssystem;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N048;Stina Kronqvist;stina.kronqvist@swedin.flyg;IT-säkerhet;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N048;Stina Kronqvist;stina.kronqvist@swedin.flyg;IT-säkerhet;U02;Säkerhetsskydd;Ej påbörjad;;
+N048;Stina Kronqvist;stina.kronqvist@swedin.flyg;IT-säkerhet;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N049;Klara Edlund;klara.edlund@swedin.flyg;Mobila enheter;U01;LIS – informationssäkerhet grund;Bokad;;
+N049;Klara Edlund;klara.edlund@swedin.flyg;Mobila enheter;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N050;Hugo Lilja;hugo.lilja@swedin.flyg;Teknisk support i terminal;U01;LIS – informationssäkerhet grund;Bokad;;
+N050;Hugo Lilja;hugo.lilja@swedin.flyg;Teknisk support i terminal;U02;Säkerhetsskydd;Bokad;;
+N050;Hugo Lilja;hugo.lilja@swedin.flyg;Teknisk support i terminal;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N050;Hugo Lilja;hugo.lilja@swedin.flyg;Teknisk support i terminal;U04;Körtillstånd flygsidan;Ej påbörjad;;
+N050;Hugo Lilja;hugo.lilja@swedin.flyg;Teknisk support i terminal;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N051;Klara Ahlberg;klara.ahlberg@swedin.flyg;Bagagesystem;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N051;Klara Ahlberg;klara.ahlberg@swedin.flyg;Bagagesystem;U02;Säkerhetsskydd;Ej påbörjad;;
+N051;Klara Ahlberg;klara.ahlberg@swedin.flyg;Bagagesystem;U03;Luftfartsskydd – säkerhetsmedvetenhet;Bokad;;
+N051;Klara Ahlberg;klara.ahlberg@swedin.flyg;Bagagesystem;U04;Körtillstånd flygsidan;Bokad;;
+N051;Klara Ahlberg;klara.ahlberg@swedin.flyg;Bagagesystem;U07;Nätfiskeövning för IT;Bokad;;
+N052;Jussi Rantanen;jussi.rantanen@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N052;Jussi Rantanen;jussi.rantanen@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Bokad;;
+N052;Jussi Rantanen;jussi.rantanen@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N053;Tove Törnqvist;tove.tornqvist@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N053;Tove Törnqvist;tove.tornqvist@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Ej påbörjad;;
+N053;Tove Törnqvist;tove.tornqvist@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Bokad;;
+N054;Meera Gupta;meera.gupta@swedin.flyg;Nätverk och kommunikation;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N054;Meera Gupta;meera.gupta@swedin.flyg;Nätverk och kommunikation;U02;Säkerhetsskydd;Bokad;;
+N054;Meera Gupta;meera.gupta@swedin.flyg;Nätverk och kommunikation;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N055;Emil Grahn;emil.grahn@swedin.flyg;Server, lagring och moln;U01;LIS – informationssäkerhet grund;Bokad;;
+N055;Emil Grahn;emil.grahn@swedin.flyg;Server, lagring och moln;U02;Säkerhetsskydd;Ej påbörjad;;
+N055;Emil Grahn;emil.grahn@swedin.flyg;Server, lagring och moln;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N056;Joel Fransson;joel.fransson@swedin.flyg;Integration;U01;LIS – informationssäkerhet grund;Bokad;;
+N056;Joel Fransson;joel.fransson@swedin.flyg;Integration;U02;Säkerhetsskydd;Ej påbörjad;;
+N056;Joel Fransson;joel.fransson@swedin.flyg;Integration;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N057;Ifrah Jama;ifrah.jama@swedin.flyg;Flyginformation och skyltning;U01;LIS – informationssäkerhet grund;Ej påbörjad;;
+N057;Ifrah Jama;ifrah.jama@swedin.flyg;Flyginformation och skyltning;U02;Säkerhetsskydd;Ej påbörjad;;
+N057;Ifrah Jama;ifrah.jama@swedin.flyg;Flyginformation och skyltning;U07;Nätfiskeövning för IT;Bokad;;
+N058;Klara Wikström;klara.wikstrom@swedin.flyg;Driftcentral 24/7;U01;LIS – informationssäkerhet grund;Bokad;;
+N058;Klara Wikström;klara.wikstrom@swedin.flyg;Driftcentral 24/7;U02;Säkerhetsskydd;Bokad;;
+N058;Klara Wikström;klara.wikstrom@swedin.flyg;Driftcentral 24/7;U07;Nätfiskeövning för IT;Bokad;;
+N059;Lauri Lehtonen;lauri.lehtonen@swedin.flyg;Identitet och behörighet;U01;LIS – informationssäkerhet grund;Bokad;;
+N059;Lauri Lehtonen;lauri.lehtonen@swedin.flyg;Identitet och behörighet;U02;Säkerhetsskydd;Ej påbörjad;;
+N059;Lauri Lehtonen;lauri.lehtonen@swedin.flyg;Identitet och behörighet;U07;Nätfiskeövning för IT;Ej påbörjad;;
+N060;Aditya Menon;aditya.menon@swedin.flyg;Utveckling;U01;LIS – informationssäkerhet grund;Bokad;;
+N060;Aditya Menon;aditya.menon@swedin.flyg;Utveckling;U07;Nätfiskeövning för IT;Bokad;;
+V001;Göran Svedin;goran.svedin@swedin.flyg;Flygplatsledning;U01;LIS – informationssäkerhet grund;Giltig;2026-11-12;2027-11-11
+V001;Göran Svedin;goran.svedin@swedin.flyg;Flygplatsledning;U02;Säkerhetsskydd;Giltig;2026-06-19;2028-06-17
+V002;Åsa Ek;asa.ek@swedin.flyg;Flygplatsledning;U01;LIS – informationssäkerhet grund;Utgången;2025-09-24;2026-09-23
+V002;Åsa Ek;asa.ek@swedin.flyg;Flygplatsledning;U02;Säkerhetsskydd;Giltig;2026-07-27;2028-07-25
+V003;Ulla Jansson;ulla.jansson@swedin.flyg;Flygplatsledning;U01;LIS – informationssäkerhet grund;Giltig;2026-05-10;2027-05-09
+V003;Ulla Jansson;ulla.jansson@swedin.flyg;Flygplatsledning;U02;Säkerhetsskydd;Giltig;2026-01-14;2028-01-13
+V004;Håkan Larsson;hakan.larsson@swedin.flyg;Flygplatsledning;U01;LIS – informationssäkerhet grund;Giltig;2026-08-03;2027-08-02
+V004;Håkan Larsson;hakan.larsson@swedin.flyg;Flygplatsledning;U02;Säkerhetsskydd;Giltig;2026-07-27;2028-07-25
+V005;Håkan Gustafsson;hakan.gustafsson@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-05-13;2027-05-12
+V005;Håkan Gustafsson;hakan.gustafsson@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Utgången;2024-08-05;2026-08-04
+V005;Håkan Gustafsson;hakan.gustafsson@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-11-18;2027-11-17
+V005;Håkan Gustafsson;hakan.gustafsson@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2025-02-21;2027-02-20
+V006;Olle Bäckström;olle.backstrom@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-02-27;2027-02-26
+V006;Olle Bäckström;olle.backstrom@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2026-06-14;2028-06-12
+V006;Olle Bäckström;olle.backstrom@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-04-09;2027-04-08
+V006;Olle Bäckström;olle.backstrom@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Utgången;2024-07-19;2026-07-18
+V007;Gizem Yıldız;gizem.yldz@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-11-14;2027-11-13
+V007;Gizem Yıldız;gizem.yldz@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2025-08-05;2027-08-04
+V007;Gizem Yıldız;gizem.yldz@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-01-27;2027-01-26
+V007;Gizem Yıldız;gizem.yldz@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2025-04-15;2027-04-14
+V008;David Gustafsson;david.gustafsson@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-09-17;2027-09-16
+V008;David Gustafsson;david.gustafsson@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2026-01-03;2028-01-02
+V008;David Gustafsson;david.gustafsson@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-07-14;2027-07-13
+V008;David Gustafsson;david.gustafsson@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2025-07-01;2027-06-30
+V009;Satu Hämäläinen;satu.hamalainen@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-05-20;2027-05-19
+V009;Satu Hämäläinen;satu.hamalainen@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2026-09-14;2028-09-12
+V009;Satu Hämäläinen;satu.hamalainen@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-07-16;2028-07-14
+V009;Satu Hämäläinen;satu.hamalainen@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2026-09-10;2028-09-08
+V010;Grzegorz Krawczyk;grzegorz.krawczyk@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-02-17;2027-02-16
+V010;Grzegorz Krawczyk;grzegorz.krawczyk@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2026-05-23;2028-05-21
+V010;Grzegorz Krawczyk;grzegorz.krawczyk@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-06-27;2026-06-26
+V010;Grzegorz Krawczyk;grzegorz.krawczyk@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2026-11-02;2028-10-31
+V011;Björn Hägglund;bjorn.hagglund@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Utgången;2025-12-09;2026-12-08
+V011;Björn Hägglund;bjorn.hagglund@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2025-05-19;2027-05-18
+V011;Björn Hägglund;bjorn.hagglund@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-06-27;2028-06-25
+V011;Björn Hägglund;bjorn.hagglund@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2025-10-20;2027-10-19
+V012;Omid Rahimi;omid.rahimi@swedin.flyg;Ledningscentral (APOC);U01;LIS – informationssäkerhet grund;Giltig;2026-08-03;2027-08-02
+V012;Omid Rahimi;omid.rahimi@swedin.flyg;Ledningscentral (APOC);U02;Säkerhetsskydd;Giltig;2026-08-31;2028-08-29
+V012;Omid Rahimi;omid.rahimi@swedin.flyg;Ledningscentral (APOC);U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-03-23;2028-03-21
+V012;Omid Rahimi;omid.rahimi@swedin.flyg;Ledningscentral (APOC);U04;Körtillstånd flygsidan;Giltig;2025-08-02;2027-08-01
+V013;Tobias Nilsson;tobias.nilsson@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-03-19;2027-03-18
+V013;Tobias Nilsson;tobias.nilsson@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-03-02;2028-02-29
+V013;Tobias Nilsson;tobias.nilsson@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-09-20;2028-09-18
+V013;Tobias Nilsson;tobias.nilsson@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2025-04-09;2027-04-08
+V013;Tobias Nilsson;tobias.nilsson@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-06-13;2027-06-12
+V014;Mahad Hersi;mahad.hersi@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-09-22;2027-09-21
+V014;Mahad Hersi;mahad.hersi@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-03-17;2028-03-15
+V014;Mahad Hersi;mahad.hersi@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-10-13;2027-10-12
+V014;Mahad Hersi;mahad.hersi@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-05-11;2028-05-09
+V014;Mahad Hersi;mahad.hersi@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-10-14;2027-10-13
+V015;Rafał Krawczyk;rafal.krawczyk@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-07-22;2027-07-21
+V015;Rafał Krawczyk;rafal.krawczyk@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2025-05-20;2027-05-19
+V015;Rafał Krawczyk;rafal.krawczyk@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-03-20;2028-03-18
+V015;Rafał Krawczyk;rafal.krawczyk@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-08-09;2028-08-07
+V015;Rafał Krawczyk;rafal.krawczyk@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-06-26;2027-06-25
+V016;Mats Gustafsson;mats.gustafsson@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-02-20;2027-02-19
+V016;Mats Gustafsson;mats.gustafsson@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Utgången;2024-09-25;2026-09-24
+V016;Mats Gustafsson;mats.gustafsson@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Går ut inom 30 dagar;2024-12-31;2026-12-30
+V016;Mats Gustafsson;mats.gustafsson@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-01-01;2027-12-31
+V016;Mats Gustafsson;mats.gustafsson@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-05-29;2027-05-28
+V017;Golnar Hosseini;golnar.hosseini@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-03-19;2027-03-18
+V017;Golnar Hosseini;golnar.hosseini@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-08-20;2028-08-18
+V017;Golnar Hosseini;golnar.hosseini@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-08-24;2027-08-23
+V017;Golnar Hosseini;golnar.hosseini@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2025-09-18;2027-09-17
+V017;Golnar Hosseini;golnar.hosseini@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-01-14;2027-01-13
+V018;Khaled Hussein;khaled.hussein@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-04-07;2027-04-06
+V018;Khaled Hussein;khaled.hussein@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Ej genomförd;;
+V018;Khaled Hussein;khaled.hussein@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-01-23;2027-01-22
+V018;Khaled Hussein;khaled.hussein@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-10-13;2028-10-11
+V018;Khaled Hussein;khaled.hussein@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-06-06;2027-06-05
+V019;Farid Hosseini;farid.hosseini@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-11-03;2027-11-02
+V019;Farid Hosseini;farid.hosseini@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-07-19;2028-07-17
+V019;Farid Hosseini;farid.hosseini@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-07-10;2028-07-08
+V019;Farid Hosseini;farid.hosseini@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-09-10;2028-09-08
+V019;Farid Hosseini;farid.hosseini@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-03-21;2027-03-20
+V020;Amina Hersi;amina.hersi@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-09-02;2027-09-01
+V020;Amina Hersi;amina.hersi@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-08-28;2028-08-26
+V020;Amina Hersi;amina.hersi@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-09-12;2026-09-11
+V020;Amina Hersi;amina.hersi@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2025-02-05;2027-02-04
+V020;Amina Hersi;amina.hersi@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-04-24;2027-04-23
+V021;Björn Hedman;bjorn.hedman@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-11;2026-12-10
+V021;Björn Hedman;bjorn.hedman@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Ej genomförd;;
+V021;Björn Hedman;bjorn.hedman@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-10-23;2027-10-22
+V021;Björn Hedman;bjorn.hedman@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2025-06-12;2027-06-11
+V021;Björn Hedman;bjorn.hedman@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-08-30;2027-08-29
+V022;Cecilia Ek;cecilia.ek@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Utgången;2025-10-22;2026-10-21
+V022;Cecilia Ek;cecilia.ek@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-02-01;2028-01-31
+V022;Cecilia Ek;cecilia.ek@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-05-22;2028-05-20
+V022;Cecilia Ek;cecilia.ek@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Går ut inom 30 dagar;2024-12-12;2026-12-11
+V022;Cecilia Ek;cecilia.ek@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Ej genomförd;;
+V023;Farid Rahimi;farid.rahimi@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-06-27;2027-06-26
+V023;Farid Rahimi;farid.rahimi@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Utgången;2024-10-19;2026-10-18
+V023;Farid Rahimi;farid.rahimi@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-09-28;2026-09-27
+V023;Farid Rahimi;farid.rahimi@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Utgången;2024-10-23;2026-10-22
+V023;Farid Rahimi;farid.rahimi@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-07-04;2027-07-03
+V024;Håkan Hägglund;hakan.hagglund@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-03-08;2027-03-07
+V024;Håkan Hägglund;hakan.hagglund@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2025-12-10;2027-12-09
+V024;Håkan Hägglund;hakan.hagglund@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-11-08;2027-11-07
+V024;Håkan Hägglund;hakan.hagglund@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2025-08-09;2027-08-08
+V024;Håkan Hägglund;hakan.hagglund@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-03-24;2027-03-23
+V025;Therese Dahlgren;therese.dahlgren@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Utgången;2025-11-19;2026-11-18
+V025;Therese Dahlgren;therese.dahlgren@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-09-28;2028-09-26
+V025;Therese Dahlgren;therese.dahlgren@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-08-01;2027-07-31
+V025;Therese Dahlgren;therese.dahlgren@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-04-23;2028-04-21
+V025;Therese Dahlgren;therese.dahlgren@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-08-06;2027-08-05
+V026;Grzegorz Mazur;grzegorz.mazur@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-07-07;2027-07-06
+V026;Grzegorz Mazur;grzegorz.mazur@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2025-05-04;2027-05-03
+V026;Grzegorz Mazur;grzegorz.mazur@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-11-28;2027-11-27
+V026;Grzegorz Mazur;grzegorz.mazur@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-11-27;2028-11-25
+V026;Grzegorz Mazur;grzegorz.mazur@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-05-24;2027-05-23
+V027;Lisa Karlsson;lisa.karlsson@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-10-13;2027-10-12
+V027;Lisa Karlsson;lisa.karlsson@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2026-08-31;2028-08-29
+V027;Lisa Karlsson;lisa.karlsson@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-08-21;2028-08-19
+V027;Lisa Karlsson;lisa.karlsson@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-01-02;2028-01-01
+V027;Lisa Karlsson;lisa.karlsson@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-02-09;2027-02-08
+V028;Somchai Bui;somchai.bui@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-01-16;2027-01-15
+V028;Somchai Bui;somchai.bui@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2025-08-19;2027-08-18
+V028;Somchai Bui;somchai.bui@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-04-05;2028-04-03
+V028;Somchai Bui;somchai.bui@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Utgången;2024-08-16;2026-08-15
+V028;Somchai Bui;somchai.bui@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Utgången;2025-10-21;2026-10-20
+V029;Andreas Dahlgren;andreas.dahlgren@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-08-05;2027-08-04
+V029;Andreas Dahlgren;andreas.dahlgren@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Utgången;2024-06-21;2026-06-20
+V029;Andreas Dahlgren;andreas.dahlgren@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-10-16;2026-10-15
+V029;Andreas Dahlgren;andreas.dahlgren@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-10-11;2028-10-09
+V029;Andreas Dahlgren;andreas.dahlgren@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-06-07;2027-06-06
+V030;Rana Nasser;rana.nasser@swedin.flyg;Säkerhetskontroll;U01;LIS – informationssäkerhet grund;Giltig;2026-11-13;2027-11-12
+V030;Rana Nasser;rana.nasser@swedin.flyg;Säkerhetskontroll;U02;Säkerhetsskydd;Giltig;2025-02-13;2027-02-12
+V030;Rana Nasser;rana.nasser@swedin.flyg;Säkerhetskontroll;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-06-18;2028-06-16
+V030;Rana Nasser;rana.nasser@swedin.flyg;Säkerhetskontroll;U04;Körtillstånd flygsidan;Giltig;2026-02-06;2028-02-05
+V030;Rana Nasser;rana.nasser@swedin.flyg;Säkerhetskontroll;U05;Certifiering säkerhetskontrollant;Giltig;2026-10-17;2027-10-16
+V031;Leyla Rahimi;leyla.rahimi@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Utgången;2025-09-20;2026-09-19
+V031;Leyla Rahimi;leyla.rahimi@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2026-03-19;2028-03-17
+V031;Leyla Rahimi;leyla.rahimi@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-06-24;2028-06-22
+V031;Leyla Rahimi;leyla.rahimi@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Giltig;2025-05-20;2027-05-19
+V031;Leyla Rahimi;leyla.rahimi@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-04-19;2027-04-18
+V032;Ulla Hedman;ulla.hedman@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-11-23;2027-11-22
+V032;Ulla Hedman;ulla.hedman@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Utgången;2024-07-16;2026-07-15
+V032;Ulla Hedman;ulla.hedman@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-10-10;2026-10-09
+V032;Ulla Hedman;ulla.hedman@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Giltig;2025-04-23;2027-04-22
+V032;Ulla Hedman;ulla.hedman@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-04-03;2027-04-02
+V033;Jari Hämäläinen;jari.hamalainen@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-04-11;2027-04-10
+V033;Jari Hämäläinen;jari.hamalainen@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Ej genomförd;;
+V033;Jari Hämäläinen;jari.hamalainen@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-07-17;2026-07-16
+V033;Jari Hämäläinen;jari.hamalainen@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Giltig;2025-02-22;2027-02-21
+V033;Jari Hämäläinen;jari.hamalainen@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-08-26;2027-08-25
+V034;Ulf Ek;ulf.ek@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Utgången;2025-09-21;2026-09-20
+V034;Ulf Ek;ulf.ek@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2026-12-02;2028-11-30
+V034;Ulf Ek;ulf.ek@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Går ut inom 30 dagar;2024-12-14;2026-12-13
+V034;Ulf Ek;ulf.ek@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Utgången;2024-08-06;2026-08-05
+V034;Ulf Ek;ulf.ek@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Utgången;2025-10-25;2026-10-24
+V035;Mateo Sepúlveda;mateo.sepulveda@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-12-05;2027-12-04
+V035;Mateo Sepúlveda;mateo.sepulveda@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2025-02-04;2027-02-03
+V035;Mateo Sepúlveda;mateo.sepulveda@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-08-03;2026-08-02
+V035;Mateo Sepúlveda;mateo.sepulveda@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Giltig;2026-02-01;2028-01-31
+V035;Mateo Sepúlveda;mateo.sepulveda@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-11-20;2027-11-19
+V036;Cecilia Dahlgren;cecilia.dahlgren@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-04-16;2027-04-15
+V036;Cecilia Dahlgren;cecilia.dahlgren@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2025-07-06;2027-07-05
+V036;Cecilia Dahlgren;cecilia.dahlgren@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-07-16;2026-07-15
+V036;Cecilia Dahlgren;cecilia.dahlgren@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Utgången;2024-11-09;2026-11-08
+V036;Cecilia Dahlgren;cecilia.dahlgren@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-03-15;2027-03-14
+V037;Tobias Ek;tobias.ek@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-04-02;2027-04-01
+V037;Tobias Ek;tobias.ek@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2026-06-26;2028-06-24
+V037;Tobias Ek;tobias.ek@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-10-06;2028-10-04
+V037;Tobias Ek;tobias.ek@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Utgången;2024-08-22;2026-08-21
+V037;Tobias Ek;tobias.ek@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-02-06;2027-02-05
+V038;Serkan Doğan;serkan.dogan@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-02-27;2027-02-26
+V038;Serkan Doğan;serkan.dogan@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2026-06-20;2028-06-18
+V038;Serkan Doğan;serkan.dogan@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-06-24;2027-06-23
+V038;Serkan Doğan;serkan.dogan@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Giltig;2026-01-09;2028-01-08
+V038;Serkan Doğan;serkan.dogan@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-09-21;2027-09-20
+V039;Tobias Karlsson;tobias.karlsson@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Utgången;2025-09-27;2026-09-26
+V039;Tobias Karlsson;tobias.karlsson@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2025-11-15;2027-11-14
+V039;Tobias Karlsson;tobias.karlsson@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-02-14;2027-02-13
+V039;Tobias Karlsson;tobias.karlsson@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Går ut inom 30 dagar;2024-12-11;2026-12-10
+V039;Tobias Karlsson;tobias.karlsson@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-05-25;2027-05-24
+V040;Jesper Viklund;jesper.viklund@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Utgången;2025-10-18;2026-10-17
+V040;Jesper Viklund;jesper.viklund@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2026-05-21;2028-05-19
+V040;Jesper Viklund;jesper.viklund@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-06-27;2028-06-25
+V040;Jesper Viklund;jesper.viklund@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Utgången;2024-11-09;2026-11-08
+V040;Jesper Viklund;jesper.viklund@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-05-20;2027-05-19
+V041;Björn Wallgren;bjorn.wallgren@swedin.flyg;Räddningstjänst;U01;LIS – informationssäkerhet grund;Giltig;2026-11-03;2027-11-02
+V041;Björn Wallgren;bjorn.wallgren@swedin.flyg;Räddningstjänst;U02;Säkerhetsskydd;Giltig;2026-02-19;2028-02-18
+V041;Björn Wallgren;bjorn.wallgren@swedin.flyg;Räddningstjänst;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-12-12;2027-12-11
+V041;Björn Wallgren;bjorn.wallgren@swedin.flyg;Räddningstjänst;U04;Körtillstånd flygsidan;Utgången;2024-09-15;2026-09-14
+V041;Björn Wallgren;bjorn.wallgren@swedin.flyg;Räddningstjänst;U06;Brand och räddning – repetition;Giltig;2026-02-10;2027-02-09
+V042;Birgitta Norlin;birgitta.norlin@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-02-07;2027-02-06
+V043;Golnar Rahimi;golnar.rahimi@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-05-23;2027-05-22
+V044;David Bäckström;david.backstrom@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-02-16;2027-02-15
+V045;Stefan Hägglund;stefan.hagglund@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-03-24;2027-03-23
+V046;Hanna Hedman;hanna.hedman@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-09-14;2027-09-13
+V047;Mats Jansson;mats.jansson@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-11-15;2027-11-14
+V048;Andreas Hedman;andreas.hedman@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Utgången;2025-11-12;2026-11-11
+V049;Yusuf Hersi;yusuf.hersi@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-11-22;2027-11-21
+V050;Sofie Forsman;sofie.forsman@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-11-16;2027-11-15
+V051;Jenny Karlsson;jenny.karlsson@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-11-21;2027-11-20
+V052;Lisa Isaksson;lisa.isaksson@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-03-21;2027-03-20
+V053;Samira Nasser;samira.nasser@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+V054;Åsa Isaksson;asa.isaksson@swedin.flyg;Terminal och kundservice;U01;LIS – informationssäkerhet grund;Giltig;2026-06-04;2027-06-03
+V055;Lisa Sandström;lisa.sandstrom@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-09-17;2027-09-16
+V055;Lisa Sandström;lisa.sandstrom@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Utgången;2024-10-18;2026-10-17
+V055;Lisa Sandström;lisa.sandstrom@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-06-12;2027-06-11
+V055;Lisa Sandström;lisa.sandstrom@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2025-11-24;2027-11-23
+V056;Satu Salonen;satu.salonen@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-02-07;2027-02-06
+V056;Satu Salonen;satu.salonen@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Giltig;2026-02-08;2028-02-07
+V056;Satu Salonen;satu.salonen@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-07-11;2027-07-10
+V056;Satu Salonen;satu.salonen@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2025-02-12;2027-02-11
+V057;Zoran Ilić;zoran.ilic@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-05-04;2027-05-03
+V057;Zoran Ilić;zoran.ilic@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Utgången;2024-10-04;2026-10-03
+V057;Zoran Ilić;zoran.ilic@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-03-09;2027-03-08
+V057;Zoran Ilić;zoran.ilic@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2025-05-17;2027-05-16
+V058;Göran Larsson;goran.larsson@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-11-28;2027-11-27
+V058;Göran Larsson;goran.larsson@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-09-12;2028-09-10
+V058;Göran Larsson;goran.larsson@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2025-11-30;2027-11-29
+V059;Samira Jaber;samira.jaber@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-10-12;2027-10-11
+V059;Samira Jaber;samira.jaber@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Giltig;2025-01-17;2027-01-16
+V059;Samira Jaber;samira.jaber@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-01-24;2028-01-23
+V059;Samira Jaber;samira.jaber@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Utgången;2024-11-29;2026-11-28
+V060;Annika Hägglund;annika.hagglund@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-03-25;2027-03-24
+V060;Annika Hägglund;annika.hagglund@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-05-04;2028-05-02
+V060;Annika Hägglund;annika.hagglund@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Utgången;2024-11-05;2026-11-04
+V061;Mats Olsson;mats.olsson@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-25;2026-12-24
+V061;Mats Olsson;mats.olsson@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Giltig;2025-04-24;2027-04-23
+V061;Mats Olsson;mats.olsson@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-09-06;2027-09-05
+V061;Mats Olsson;mats.olsson@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2026-04-25;2028-04-23
+V062;Christer Viklund;christer.viklund@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Utgången;2025-11-11;2026-11-10
+V062;Christer Viklund;christer.viklund@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-12-13;2027-12-12
+V062;Christer Viklund;christer.viklund@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Utgången;2024-06-24;2026-06-23
+V063;Patrik Olsson;patrik.olsson@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-10-28;2027-10-27
+V063;Patrik Olsson;patrik.olsson@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Ej genomförd;;
+V063;Patrik Olsson;patrik.olsson@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-11-03;2027-11-02
+V063;Patrik Olsson;patrik.olsson@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2025-12-06;2027-12-05
+V064;Serkan Yıldız;serkan.yldz@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-11-09;2027-11-08
+V064;Serkan Yıldız;serkan.yldz@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-06-07;2027-06-06
+V064;Serkan Yıldız;serkan.yldz@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Går ut inom 30 dagar;2024-12-21;2026-12-20
+V065;Mikael Norlin;mikael.norlin@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-07-07;2027-07-06
+V065;Mikael Norlin;mikael.norlin@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Giltig;2026-02-21;2028-02-20
+V065;Mikael Norlin;mikael.norlin@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-06-15;2026-06-14
+V065;Mikael Norlin;mikael.norlin@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Giltig;2026-11-01;2028-10-30
+V066;Håkan Viklund;hakan.viklund@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-31;2026-12-30
+V066;Håkan Viklund;hakan.viklund@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Giltig;2026-08-06;2028-08-04
+V066;Håkan Viklund;hakan.viklund@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-05-01;2027-04-30
+V066;Håkan Viklund;hakan.viklund@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Ej genomförd;;
+V067;Therese Gustafsson;therese.gustafsson@swedin.flyg;Markservice och ramp;U01;LIS – informationssäkerhet grund;Giltig;2026-02-20;2027-02-19
+V067;Therese Gustafsson;therese.gustafsson@swedin.flyg;Markservice och ramp;U02;Säkerhetsskydd;Giltig;2026-05-15;2028-05-13
+V067;Therese Gustafsson;therese.gustafsson@swedin.flyg;Markservice och ramp;U03;Luftfartsskydd – säkerhetsmedvetenhet;Utgången;2024-10-14;2026-10-13
+V067;Therese Gustafsson;therese.gustafsson@swedin.flyg;Markservice och ramp;U04;Körtillstånd flygsidan;Utgången;2024-10-05;2026-10-04
+V068;Senad Popović;senad.popovic@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Giltig;2026-08-11;2027-08-10
+V068;Senad Popović;senad.popovic@swedin.flyg;Teknik och fastighet;U02;Säkerhetsskydd;Giltig;2025-12-02;2027-12-01
+V068;Senad Popović;senad.popovic@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-01-27;2027-01-26
+V068;Senad Popović;senad.popovic@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Ej genomförd;;
+V069;Leif Olsson;leif.olsson@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2026-01-06;2027-01-05
+V069;Leif Olsson;leif.olsson@swedin.flyg;Teknik och fastighet;U02;Säkerhetsskydd;Utgången;2024-11-17;2026-11-16
+V069;Leif Olsson;leif.olsson@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-02-08;2028-02-07
+V069;Leif Olsson;leif.olsson@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Ej genomförd;;
+V070;Fredrik Sandström;fredrik.sandstrom@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Giltig;2026-08-22;2027-08-21
+V070;Fredrik Sandström;fredrik.sandstrom@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-10-05;2028-10-03
+V070;Fredrik Sandström;fredrik.sandstrom@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Giltig;2026-08-11;2028-08-09
+V071;Monika Mazur;monika.mazur@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Giltig;2026-08-08;2027-08-07
+V071;Monika Mazur;monika.mazur@swedin.flyg;Teknik och fastighet;U02;Säkerhetsskydd;Giltig;2025-12-24;2027-12-23
+V071;Monika Mazur;monika.mazur@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-10-22;2028-10-20
+V071;Monika Mazur;monika.mazur@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Utgången;2024-09-25;2026-09-24
+V072;Senad Mehić;senad.mehic@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Giltig;2026-11-08;2027-11-07
+V072;Senad Mehić;senad.mehic@swedin.flyg;Teknik och fastighet;U02;Säkerhetsskydd;Går ut inom 30 dagar;2024-12-16;2026-12-15
+V072;Senad Mehić;senad.mehic@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-10-27;2028-10-25
+V072;Senad Mehić;senad.mehic@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Utgången;2024-12-09;2026-12-08
+V073;Beata Krawczyk;beata.krawczyk@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Giltig;2026-08-28;2027-08-27
+V073;Beata Krawczyk;beata.krawczyk@swedin.flyg;Teknik och fastighet;U02;Säkerhetsskydd;Giltig;2025-04-03;2027-04-02
+V073;Beata Krawczyk;beata.krawczyk@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Går ut inom 30 dagar;2024-12-18;2026-12-17
+V073;Beata Krawczyk;beata.krawczyk@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Utgången;2024-08-27;2026-08-26
+V074;Kari Hämäläinen;kari.hamalainen@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+V074;Kari Hämäläinen;kari.hamalainen@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-02-09;2028-02-08
+V074;Kari Hämäläinen;kari.hamalainen@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Giltig;2025-01-13;2027-01-12
+V075;Karolina Andersson;karolina.andersson@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Utgången;2025-11-05;2026-11-04
+V075;Karolina Andersson;karolina.andersson@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2025-05-03;2027-05-02
+V075;Karolina Andersson;karolina.andersson@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Giltig;2025-12-01;2027-11-30
+V076;Maria Viklund;maria.viklund@swedin.flyg;Teknik och fastighet;U01;LIS – informationssäkerhet grund;Giltig;2026-11-14;2027-11-13
+V076;Maria Viklund;maria.viklund@swedin.flyg;Teknik och fastighet;U03;Luftfartsskydd – säkerhetsmedvetenhet;Giltig;2026-08-30;2028-08-28
+V076;Maria Viklund;maria.viklund@swedin.flyg;Teknik och fastighet;U04;Körtillstånd flygsidan;Utgången;2024-08-19;2026-08-18
+V077;Mikael Mattsson;mikael.mattsson@swedin.flyg;Ekonomi;U01;LIS – informationssäkerhet grund;Giltig;2026-11-13;2027-11-12
+V078;Samira Hussein;samira.hussein@swedin.flyg;Ekonomi;U01;LIS – informationssäkerhet grund;Giltig;2026-11-23;2027-11-22
+V079;Patrik Andersson;patrik.andersson@swedin.flyg;Ekonomi;U01;LIS – informationssäkerhet grund;Giltig;2026-01-12;2027-01-11
+V080;Hoa Bui;hoa.bui@swedin.flyg;Ekonomi;U01;LIS – informationssäkerhet grund;Giltig;2026-09-22;2027-09-21
+V081;Vera Hägglund;vera.hagglund@swedin.flyg;Ekonomi;U01;LIS – informationssäkerhet grund;Giltig;2026-05-22;2027-05-21
+V082;Sofie Ek;sofie.ek@swedin.flyg;HR;U01;LIS – informationssäkerhet grund;Giltig;2026-06-10;2027-06-09
+V083;Jenny Norlin;jenny.norlin@swedin.flyg;HR;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+V084;Cecilia Viklund;cecilia.viklund@swedin.flyg;HR;U01;LIS – informationssäkerhet grund;Giltig;2026-03-30;2027-03-29
+V085;Jorge Sepúlveda;jorge.sepulveda@swedin.flyg;HR;U01;LIS – informationssäkerhet grund;Giltig;2026-03-15;2027-03-14
+V086;Kari Turunen;kari.turunen@swedin.flyg;Kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-05-02;2027-05-01
+V087;Nathalie Jansson;nathalie.jansson@swedin.flyg;Kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-05-20;2027-05-19
+V088;Ulla Viklund;ulla.viklund@swedin.flyg;Kommunikation;U01;LIS – informationssäkerhet grund;Giltig;2026-02-11;2027-02-10
+V089;Sofie Sandström;sofie.sandstrom@swedin.flyg;Kommersiell verksamhet;U01;LIS – informationssäkerhet grund;Giltig;2026-02-09;2027-02-08
+V090;Ida Wallgren;ida.wallgren@swedin.flyg;Kommersiell verksamhet;U01;LIS – informationssäkerhet grund;Giltig;2026-09-09;2027-09-08
+V091;Leif Karlsson;leif.karlsson@swedin.flyg;Kommersiell verksamhet;U01;LIS – informationssäkerhet grund;Går ut inom 30 dagar;2025-12-19;2026-12-18
+V092;Kent Östlund;kent.ostlund@swedin.flyg;Kommersiell verksamhet;U01;LIS – informationssäkerhet grund;Giltig;2026-11-09;2027-11-08
+V093;Sofie Åberg;sofie.aberg@swedin.flyg;Flygsäkerhet och miljö;U01;LIS – informationssäkerhet grund;Giltig;2026-07-10;2027-07-09
+V094;Ulf Olsson;ulf.olsson@swedin.flyg;Flygsäkerhet och miljö;U01;LIS – informationssäkerhet grund;Ej genomförd;;
+V095;Mahad Ahmed;mahad.ahmed@swedin.flyg;Flygsäkerhet och miljö;U01;LIS – informationssäkerhet grund;Giltig;2026-02-11;2027-02-10
+V096;Marjo Salonen;marjo.salonen@swedin.flyg;Flygsäkerhet och miljö;U01;LIS – informationssäkerhet grund;Giltig;2026-04-01;2027-03-31
+V097;Mikael Sandström;mikael.sandstrom@swedin.flyg;Säkerhetsenhet;U01;LIS – informationssäkerhet grund;Giltig;2026-06-13;2027-06-12
+V097;Mikael Sandström;mikael.sandstrom@swedin.flyg;Säkerhetsenhet;U02;Säkerhetsskydd;Giltig;2025-09-01;2027-08-31
+V098;Leif Dahlgren;leif.dahlgren@swedin.flyg;Säkerhetsenhet;U01;LIS – informationssäkerhet grund;Utgången;2025-09-28;2026-09-27
+V098;Leif Dahlgren;leif.dahlgren@swedin.flyg;Säkerhetsenhet;U02;Säkerhetsskydd;Utgången;2024-09-22;2026-09-21
+V099;Stefan Pettersson;stefan.pettersson@swedin.flyg;Säkerhetsenhet;U01;LIS – informationssäkerhet grund;Giltig;2026-04-23;2027-04-22
+V099;Stefan Pettersson;stefan.pettersson@swedin.flyg;Säkerhetsenhet;U02;Säkerhetsskydd;Giltig;2026-09-14;2028-09-12
+V100;Björn Östlund;bjorn.ostlund@swedin.flyg;Säkerhetsenhet;U01;LIS – informationssäkerhet grund;Giltig;2026-11-06;2027-11-05
+V100;Björn Östlund;bjorn.ostlund@swedin.flyg;Säkerhetsenhet;U02;Säkerhetsskydd;Utgången;2024-08-06;2026-08-05

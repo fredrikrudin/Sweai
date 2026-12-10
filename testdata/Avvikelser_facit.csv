@@ -1,0 +1,45 @@
+﻿Avvikelse-ID;Typ;Konto eller UPN;Beskrivning;Förväntad åtgärd
+AV001;Slutat men kontot är aktivt;burak.yilmaz@swedin.flyg;Slutdatum 2026-11-02 i HR, kontot är fortfarande aktiverat och har använts efter slutdatum;"Inaktivera kontot, ta bort licens och grupper; utred inloggningen efter slutdatum som säkerhetsincident"
+AV002;Slutat men kontot är aktivt;oskar.sundqvist@swedin.flyg;Slutdatum 2026-11-13 i HR, kontot är fortfarande aktiverat och har använts efter slutdatum;"Inaktivera kontot, ta bort licens och grupper; utred inloggningen efter slutdatum som säkerhetsincident"
+AV003;Slutat men kontot är aktivt;lena.holm@swedin.flyg;Slutdatum 2026-10-21 i HR, kontot är fortfarande aktiverat och har använts efter slutdatum;"Inaktivera kontot, ta bort licens och grupper; utred inloggningen efter slutdatum som säkerhetsincident"
+AV004;Slutat men kontot är aktivt;rafal.krawczyk@swedin.flyg;Slutdatum 2026-10-22 i HR, kontot är fortfarande aktiverat;Inaktivera kontot, ta bort licens och grupper
+AV005;Dubblettkonto;maria.bjork2@swedin.flyg;Samma anställnings-ID (P141) som maria.bjork@swedin.flyg;Flytta eventuell data, ta bort dubbletten och licensen
+AV006;Dubblettkonto;anna.zielinski2@swedin.flyg;Samma anställnings-ID (P144) som anna.zielinski@swedin.flyg;Flytta eventuell data, ta bort dubbletten och licensen
+AV007;Dubblettkonto;sanjay.reddy2@swedin.flyg;Samma anställnings-ID (P137) som sanjay.reddy@swedin.flyg;Flytta eventuell data, ta bort dubbletten och licensen
+AV008;Chef saknas;nikola.petrovic@swedin.flyg;Fältet för chef är tomt, men HR har en närmaste chef;Rätta synken från HR-systemet
+AV009;Chef saknas;kari.turunen@swedin.flyg;Fältet för chef är tomt, men HR har en närmaste chef;Rätta synken från HR-systemet
+AV010;Chef saknas;ida.westerlund@swedin.flyg;Fältet för chef är tomt, men HR har en närmaste chef;Rätta synken från HR-systemet
+AV011;Chef saknas;niklas.falk@swedin.flyg;Fältet för chef är tomt, men HR har en närmaste chef;Rätta synken från HR-systemet
+AV012;Chef saknas;fredrik.hedlund@swedin.flyg;Fältet för chef är tomt, men HR har en närmaste chef;Rätta synken från HR-systemet
+AV013;Inaktivt konto;anna.lindqvist@swedin.flyg;Senaste inloggning 2026-03-21, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV014;Inaktivt konto;dragan.jovanovic@swedin.flyg;Senaste inloggning 2026-06-17, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV015;Inaktivt konto;anders.nowak@swedin.flyg;Senaste inloggning 2026-03-26, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV016;Inaktivt konto;cecilia.dahlgren@swedin.flyg;Senaste inloggning 2026-02-12, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV017;Inaktivt konto;dragan.petrovic@swedin.flyg;Senaste inloggning 2025-12-31, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV018;Inaktivt konto;khaled.hussein@swedin.flyg;Senaste inloggning 2026-06-20, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV019;Inaktivt konto;anna.zielinski@swedin.flyg;Senaste inloggning 2026-02-21, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV020;Inaktivt konto;viktor.hellberg@swedin.flyg;Senaste inloggning 2026-06-21, över 90 dagar sedan;Kontrollera med chefen om kontot behövs, annars inaktivera
+AV021;Licens på inaktiverat konto;kari.hamalainen@swedin.flyg;Kontot är inaktiverat men har fortfarande Microsoft 365 F3;Ta bort licensen
+AV022;Licens på inaktiverat konto;goran.larsson@swedin.flyg;Kontot är inaktiverat men har fortfarande Microsoft 365 F3;Ta bort licensen
+AV023;Licens på inaktiverat konto;maria.bjork2@swedin.flyg;Kontot är inaktiverat men har fortfarande Microsoft 365 E5;Ta bort licensen
+AV024;Utgånget gästkonto är aktivt;nina.larsen_conveyra.example#EXT#@swedin.onmicro.flyg;Giltigt till 2026-11-29 men kontot är aktiverat;Inaktivera och ta bort gästkontot
+AV025;Utgånget gästkonto är aktivt;julia.astrom_fibernord.example#EXT#@swedin.onmicro.flyg;Giltigt till 2026-12-01 men kontot är aktiverat;Inaktivera och ta bort gästkontot
+AV026;Gäst saknar värd;nina.larsen_conveyra.example#EXT#@swedin.onmicro.flyg;Gästkontot har ingen värd (sponsor);Utse en värd eller ta bort kontot
+AV027;Tjänstekonto saknar ägare;svc-print-edsbyn@swedin.onmicro.flyg;Ingen ägare registrerad;Utse ägare eller avveckla kontot
+AV028;Lösenord som aldrig går ut;svc-print-edsbyn@swedin.onmicro.flyg;Lösenordet är satt att aldrig gå ut;Byt till hanterad identitet eller inför lösenordsrotation
+AV029;Tjänstekonto saknar ägare;svc-legacy-ftp@swedin.onmicro.flyg;Ingen ägare registrerad;Utse ägare eller avveckla kontot
+AV030;Lösenord som aldrig går ut;svc-legacy-ftp@swedin.onmicro.flyg;Lösenordet är satt att aldrig gå ut;Byt till hanterad identitet eller inför lösenordsrotation
+AV031;Adm-konto utan behov;karl.lindqvist@swedin.onmicro.flyg;Personen har inget sys-adm-konto enligt behörighetsregistret;Inaktivera adm-kontot och ta bort P1-licensen
+AV032;Adm-konto utan behov;camilla.holm@swedin.onmicro.flyg;Personen har inget sys-adm-konto enligt behörighetsregistret;Inaktivera adm-kontot och ta bort P1-licensen
+AV033;Fel licens;cecilia.viklund@swedin.flyg;Har E5 i Entra men ska ha F3 enligt rollen;Byt licens till F3
+AV034;Fel licens;maria.viklund@swedin.flyg;Har E5 i Entra men ska ha F3 enligt rollen;Byt licens till F3
+AV035;Namn skiljer sig från HR;sahra.warsame@swedin.flyg;Visningsnamnet är Sahra Lindberg men HR har Sahra Warsame;Kontrollera namnbyte och rätta källan
+AV036;Konto saknar HR-post;test.anvandare@swedin.flyg;Kontot finns inte i HR-systemet och har inget anställnings-ID;Utred ägare, inaktivera och ta bort
+AV037;Konto saknar HR-post;konsult.temp@swedin.flyg;Kontot finns inte i HR-systemet och har inget anställnings-ID;Utred ägare, inaktivera och ta bort
+AV038;Enhet ej återlämnad;oskar.sundqvist@swedin.flyg;Dator HP EliteBook 840 G11 (ENH0035) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune
+AV039;Enhet ej återlämnad;oskar.sundqvist@swedin.flyg;Mobil iPhone 16e (ENH0036) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune
+AV040;Enhet ej återlämnad;burak.yilmaz@swedin.flyg;Dator Lenovo ThinkPad T14 Gen 5 (ENH0209) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune
+AV041;Enhet ej återlämnad;burak.yilmaz@swedin.flyg;Mobil iPhone 15 (ENH0210) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune
+AV042;Enhet ej återlämnad;lena.holm@swedin.flyg;Dator Lenovo ThinkPad T14 Gen 4 (ENH0217) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune
+AV043;Enhet ej återlämnad;lena.holm@swedin.flyg;Mobil iPhone 16e (ENH0218) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune
+AV044;Enhet ej återlämnad;rafal.krawczyk@swedin.flyg;Mobil iPhone 15 (ENH0448) är kopplad till en person som har slutat;Återkräv enheten och rensa den i Intune

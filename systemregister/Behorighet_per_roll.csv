@@ -1,0 +1,112 @@
+﻿Roll (grupp);System;Behörighetsroll;Typ;Beställs via;Ledtid (dagar)
+Alla i IT;E-post och kalender;Användare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Teams;Användare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Intranät;Läsare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Fillagring;Användare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Katalogtjänst och identitet;Användare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;HR-system;Medarbetare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Tidrapportering;Medarbetare;Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Ärendehantering ITSM;Agent (ITIL);Grundbehörighet;Automatiskt vid anställning;0
+Alla i IT;Dokumentation och wiki;Läsare;Grundbehörighet;ServiceNow-beställning;1
+Alla i IT;Behörighetshantering (IGA);Beställare;Grundbehörighet;Automatiskt vid anställning;0
+Servicedesk (1st line);Fjärrsupport;Supporttekniker;Rollbehörighet;Omada med chefsattest;2
+Servicedesk (1st line);Klienthantering;Helpdeskoperatör;Rollbehörighet;Omada med chefsattest;3
+Servicedesk (1st line);Katalogtjänst och identitet;Helpdeskadministratör;Rollbehörighet;Omada med chefsattest;3
+Servicedesk (1st line);Active Directory;Kontooperatör;Rollbehörighet;Omada med chefsattest;3
+Servicedesk (1st line);Konfigurationsdatabas;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Klient och arbetsplats;Klienthantering;Intune-administratör;Rollbehörighet;Omada med chefsattest;3
+Klient och arbetsplats;Klienthantering on-prem;Fullständig administratör;Rollbehörighet;Omada med chefsattest;3
+Klient och arbetsplats;Skydd för klienter och servrar;Läsbehörighet;Rollbehörighet;Omada med chefsattest;3
+Klient och arbetsplats;Fjärrsupport;Supporttekniker;Rollbehörighet;Omada med chefsattest;2
+Klient och arbetsplats;Privilegierade konton (PAM);Användare av adminkonto;Rollbehörighet;Omada med chefsattest;5
+Teknisk support i terminal;Fjärrsupport;Supporttekniker;Rollbehörighet;Omada med chefsattest;2
+Teknisk support i terminal;Gemensamma incheckningsdiskar (CUPPS);Supporttekniker;Rollbehörighet;Omada med chefsattest;7
+Teknisk support i terminal;Självincheckning och bagagelämning;Supporttekniker;Rollbehörighet;Omada med chefsattest;7
+Teknisk support i terminal;Flyginformationsskyltning (FIDS);Läsbehörighet;Rollbehörighet;Omada med chefsattest;5
+Teknisk support i terminal;Klienthantering;Helpdeskoperatör;Rollbehörighet;Omada med chefsattest;3
+Mobila enheter;Mobilhantering iOS;Administratör;Rollbehörighet;Omada med chefsattest;3
+Mobila enheter;Klienthantering;Intune-administratör;Rollbehörighet;Omada med chefsattest;3
+Mobila enheter;Fjärrsupport;Supporttekniker;Rollbehörighet;Omada med chefsattest;2
+Nätverk och kommunikation;Nätverkshantering;Nätverksadministratör;Rollbehörighet;Omada med chefsattest;5
+Nätverk och kommunikation;Nätverksåtkomstkontroll;Policyadministratör;Rollbehörighet;Omada med chefsattest;5
+Nätverk och kommunikation;Brandväggshantering;Regeladministratör;Rollbehörighet;Omada med chefsattest;7
+Nätverk och kommunikation;Trådlöst nätverk;Administratör;Rollbehörighet;Omada med chefsattest;3
+Nätverk och kommunikation;Nätverksövervakning;Administratör;Rollbehörighet;Omada med chefsattest;3
+Nätverk och kommunikation;Privilegierade konton (PAM);Användare av adminkonto;Rollbehörighet;Omada med chefsattest;5
+Server, lagring och moln;Virtualisering;Administratör;Rollbehörighet;Omada med chefsattest;3
+Server, lagring och moln;Molnplattform;Contributor;Rollbehörighet;Omada med chefsattest;3
+Server, lagring och moln;Säkerhetskopiering;Backupadministratör;Rollbehörighet;Omada med chefsattest;3
+Server, lagring och moln;Lagring;Lagringsadministratör;Rollbehörighet;Omada med chefsattest;3
+Server, lagring och moln;Applikationsövervakning;Operatör;Rollbehörighet;ServiceNow-beställning;2
+Server, lagring och moln;Privilegierade konton (PAM);Användare av adminkonto;Rollbehörighet;Omada med chefsattest;5
+Identitet och behörighet;Katalogtjänst och identitet;Global administratör;Rollbehörighet;Omada med chefsattest;5
+Identitet och behörighet;Active Directory;Domänadministratör;Rollbehörighet;Omada med chefsattest;5
+Identitet och behörighet;Behörighetshantering (IGA);Behörighetsadministratör;Rollbehörighet;Omada med chefsattest;3
+Identitet och behörighet;Privilegierade konton (PAM);PAM-administratör;Rollbehörighet;Omada med chefsattest;5
+Driftcentral 24/7;Händelse- och larmhantering;Operatör;Rollbehörighet;ServiceNow-beställning;2
+Driftcentral 24/7;Applikationsövervakning;Operatör;Rollbehörighet;ServiceNow-beställning;2
+Driftcentral 24/7;Loggplattform;Sökanvändare;Rollbehörighet;Omada med chefsattest;3
+Driftcentral 24/7;Nätverksövervakning;Operatör;Rollbehörighet;Omada med chefsattest;3
+Driftcentral 24/7;Konfigurationsdatabas;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Driftcentral 24/7;Flyginformationsskyltning (FIDS);Läsbehörighet;Rollbehörighet;Omada med chefsattest;5
+Flyginformation och skyltning;Flygplatsdatabas (AODB);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15
+Flyginformation och skyltning;Flyginformationsskyltning (FIDS);Systemadministratör;Rollbehörighet;Omada med chefsattest;5
+Flyginformation och skyltning;Resursplanering gate och uppställningsplats;Systemadministratör;Rollbehörighet;Omada med chefsattest;5
+Flyginformation och skyltning;Samordnad beslutsdata (A-CDM);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15
+Flyginformation och skyltning;Integrationsplattform;Läsbehörighet;Rollbehörighet;Omada med chefsattest;3
+Incheckning och gate;Gemensamma incheckningsdiskar (CUPPS);Plattformsadministratör;Rollbehörighet;Omada med chefsattest;7
+Incheckning och gate;Självincheckning och bagagelämning;Administratör;Rollbehörighet;Omada med chefsattest;7
+Incheckning och gate;Flygplatsdatabas (AODB);Läsbehörighet;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15
+Incheckning och gate;Bagageavstämning (BRS);Läsbehörighet;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15
+Bagagesystem;Styrsystem bagagehantering;Underhållstekniker;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20
+Bagagesystem;Bagageavstämning (BRS);Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15
+Bagagesystem;Flygplatsdatabas (AODB);Läsbehörighet;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;15
+Bagagesystem;Applikationsövervakning;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Passer- och säkerhetssystem;Passersystem;Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20
+Passer- och säkerhetssystem;Videoövervakning;Systemadministratör;Rollbehörighet;Omada med chefsattest och säkerhetsprövning;20
+Passer- och säkerhetssystem;Privilegierade konton (PAM);Användare av adminkonto;Rollbehörighet;Omada med chefsattest;5
+Passer- och säkerhetssystem;Nätverksåtkomstkontroll;Helpdesk;Rollbehörighet;Omada med chefsattest;5
+Ekonomi- och HR-system;Affärssystem;Basis-administratör;Rollbehörighet;Omada med chefsattest;5
+Ekonomi- och HR-system;HR-system;HR-administratör;Rollbehörighet;Omada med chefsattest;5
+Ekonomi- och HR-system;Tidrapportering;Administratör;Rollbehörighet;Omada med chefsattest;3
+Ekonomi- och HR-system;E-handel och inköp;Administratör;Rollbehörighet;ServiceNow-beställning;2
+Integration;Integrationsplattform;Utvecklare;Rollbehörighet;Omada med chefsattest;3
+Integration;Molnintegration;Logic App Contributor;Rollbehörighet;Omada med chefsattest;3
+Integration;Molnplattform;Reader;Rollbehörighet;Omada med chefsattest;3
+Integration;Kodlagring;Utvecklare;Rollbehörighet;ServiceNow-beställning;1
+Integration;Utvecklingsplattform;Basic;Rollbehörighet;ServiceNow-beställning;1
+Utveckling;Utvecklingsplattform;Basic;Rollbehörighet;ServiceNow-beställning;1
+Utveckling;Kodlagring;Utvecklare;Rollbehörighet;ServiceNow-beställning;1
+Utveckling;Kodkvalitet;Användare;Rollbehörighet;ServiceNow-beställning;1
+Utveckling;Molnplattform;Contributor;Rollbehörighet;Omada med chefsattest;3
+Utveckling;Releasehantering;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;1
+Data, analys och AI;Rapportering och analys;Arbetsyteadministratör;Rollbehörighet;ServiceNow-beställning;1
+Data, analys och AI;Dataplattform;Dataingenjör;Rollbehörighet;Omada med chefsattest;3
+Data, analys och AI;AI-utvecklingsplattform;Utvecklare;Rollbehörighet;Omada med chefsattest;3
+Data, analys och AI;AI-assistent;Licensierad användare;Rollbehörighet;ServiceNow-beställning;2
+Data, analys och AI;Kodlagring;Utvecklare;Rollbehörighet;ServiceNow-beställning;1
+Incident och problem;Ärendehantering ITSM;Processägare;Rollbehörighet;ServiceNow-beställning;1
+Incident och problem;Händelse- och larmhantering;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Incident och problem;Konfigurationsdatabas;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Ändring och CAB;Ändringshantering;Change manager;Rollbehörighet;ServiceNow-beställning;1
+Ändring och CAB;Konfigurationsdatabas;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Ändring och CAB;Releasehantering;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;1
+Release;Releasehantering;Releaseansvarig;Rollbehörighet;ServiceNow-beställning;1
+Release;Ändringshantering;Implementatör;Rollbehörighet;ServiceNow-beställning;1
+Release;Utvecklingsplattform;Intressent;Rollbehörighet;ServiceNow-beställning;1
+CMDB och konfiguration;Konfigurationsdatabas;CMDB-administratör;Rollbehörighet;ServiceNow-beställning;2
+CMDB och konfiguration;Arkitekturregister;Läsare;Rollbehörighet;ServiceNow-beställning;1
+CMDB och konfiguration;Licenshantering;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+IT-säkerhet;Säkerhetsövervakning (SIEM);Responder;Rollbehörighet;Omada med chefsattest;7
+IT-säkerhet;Skydd för klienter och servrar;Säkerhetsadministratör;Rollbehörighet;Omada med chefsattest;3
+IT-säkerhet;Sårbarhetsskanning;Skanningsoperatör;Rollbehörighet;Omada med chefsattest;5
+IT-säkerhet;Informationsskydd;Granskare;Rollbehörighet;Omada med chefsattest;3
+IT-säkerhet;Loggplattform;Power user;Rollbehörighet;Omada med chefsattest;3
+Arkitektur;Arkitekturregister;Redaktör;Rollbehörighet;ServiceNow-beställning;1
+Arkitektur;Dokumentation och wiki;Redaktör;Rollbehörighet;ServiceNow-beställning;1
+Arkitektur;Konfigurationsdatabas;Läsbehörighet;Rollbehörighet;ServiceNow-beställning;2
+Arkitektur;Molnplattform;Reader;Rollbehörighet;Omada med chefsattest;3
+Styrning och leverantörer;Licenshantering;Licensanalytiker;Rollbehörighet;ServiceNow-beställning;2
+Styrning och leverantörer;Upphandling och avtal;Handläggare;Rollbehörighet;ServiceNow-beställning;2
+Styrning och leverantörer;E-handel och inköp;Attestant;Rollbehörighet;ServiceNow-beställning;2
+Styrning och leverantörer;Affärssystem;Attestant;Rollbehörighet;Omada med chefsattest;5

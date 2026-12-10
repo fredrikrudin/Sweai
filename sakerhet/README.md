@@ -208,3 +208,94 @@ Raden är källan och kolumnen målet. Allt som inte är markerat Ja eller Begr�
 - SYS029 Säkerhetskopiering
 - SYS030 Lagring
 - SYS033 Sårbarhetsskanning
+
+## Kolumner per fil
+
+### `Zoner.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Zon | Nätverkszon där systemet finns (se sakerhet/README.md) |
+| Namn | För- och efternamn (fiktivt) |
+| VLAN | Fiktivt VLAN |
+| Nät (fiktivt) | Fiktivt IP-nät |
+| Förtroende | Zonens förtroendenivå |
+| Innehåll | Vad zonen innehåller |
+| Nås från | Varifrån zonen får nås |
+
+### `System_per_zon.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| ID | Unikt ID (prefix anger typ: P = medarbetare IT, N = nyanställd, V = verksamhet, G = gäst, SYS/FLY/EXT/SAAS = system) |
+| System | Systemets namn |
+| Produkt | Produkt eller fiktivt produktnamn |
+| Zon | Nätverkszon där systemet finns (se sakerhet/README.md) |
+
+### `Flodesmatris.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Från \ Till | Källzon (rad) |
+| INTERNET | Flöde till zonen INTERNET |
+| DMZ | Flöde till zonen DMZ |
+| CLIENT | Flöde till zonen CLIENT |
+| VPN | Flöde till zonen VPN |
+| MOBIL | Flöde till zonen MOBIL |
+| GUEST | Flöde till zonen GUEST |
+| SERVER | Flöde till zonen SERVER |
+| OP | Flöde till zonen OP |
+| OT | Flöde till zonen OT |
+| IOT | Flöde till zonen IOT |
+| MGMT | Flöde till zonen MGMT |
+
+### `NAC_nivaer.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Nivå | Nivå 0–5 i PortWarden NAC |
+| Namn | För- och efternamn (fiktivt) |
+| Krav | Krav för nivån |
+| Autentisering | Hur enheten autentiseras |
+| MFA | MFA-metod enligt roll |
+| Åtkomst | Vilka zoner och VLAN nivån ger |
+| Typiska enheter | Exempel på enheter på nivån |
+
+### `NAC_regler.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Regel | Regelns ID eller namn |
+| Namn | För- och efternamn (fiktivt) |
+| Villkor | Villkor som ska vara uppfyllda |
+| NAC-nivå | Nivå i PortWarden NAC |
+| Resultat | VLAN och åtkomstlista |
+| Kommentar | Kommentar |
+
+### `Natverksenheter.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Enhets-ID | Enhetens ID |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Plats | Flygplats |
+| Zon | Nätverkszon där systemet finns (se sakerhet/README.md) |
+| VLAN | Fiktivt VLAN |
+| Autentisering | Hur enheten autentiseras |
+| NAC-nivå | Nivå i PortWarden NAC |
+| System | Systemets namn |
+| MAC-adress (fiktiv) | Fiktiv MAC-adress |
+| Status | Aktuell status |
+| Avvikelse | Avsiktligt fel för test, med förväntad åtgärd |
+
+### `Sakerhetstester.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Test-ID | Testets ID |
+| Område | Testområde |
+| Test | Vad som testas |
+| Testdata | Testdata som används |
+| Förväntat resultat | Förväntat utfall |
+| Kontroll | Kontroll i ISO/IEC 27001:2022 Annex A eller lag |
+

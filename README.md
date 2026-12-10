@@ -21,13 +21,16 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 | Fil | Vad den innehåller |
 | --- | --- |
 | `01_Agentbeskrivning_007.docx` | Beskrivning av agenten 007: vad som startar den, vilka källor den använder, vad den levererar och vilka kunskapsluckor som finns |
-| `02_Organisation_och_system.xlsx` | Hela datamängden på fem flikar: Medarbetare (150 fiktiva personer, med distansarbete, VPN-profil, säkerhetsklass och registerkontroll), Systemregister (59 system med klassning enligt LIS), Behörighet per roll, Flygbolag och Flygplatser |
+| `02_Organisation_och_system.xlsx` | Hela datamängden i en arbetsbok med 24 blad: personal, gäster, system, behörigheter, flygbolag, flygplatser, testdata, nätverkszoner, NAC och säkerhetstester. Varje område finns också som egen mapp med Markdown och CSV |
 | `03_Systemdokumentation.docx` | Dokumentation enligt ISO/IEC 27001:2022 med klassning enligt LIS (K/R/T 0–3, enligt MSB:s metodstöd) för fem centrala system |
 | `04_Befattningsbeskrivning_Servicedesktekniker.docx` | Roll- och befattningsbeskrivning, behörigheter och vägen till startbanan |
 | `05_Cheatsheet_007_Copilot_Studio.docx` | Så bygger ni 007: fält, kunskapskällor, startfrågor, testpromptar och tips |
 | `kunskapskallor_007/` | Färdiga filer att ladda upp i Copilot Studio, plus instruktionstexten i `007_instruktioner.txt` |
+| `organisation/` | IT-avdelningens 150 medarbetare med organisation, chefer och sammanställning av licenser, säkerhetsklass och distansarbete |
+| `systemregister/` | De 59 IT-systemen med zon, ägare, systemförvaltare och klassning enligt LIS, samt behörighet per roll |
+| `flygplatser/` | De tre flygplatserna och de tre fiktiva flygbolagen |
 | `flygsystem/` | 30 påhittade system för flygplatsdriften med behörighetsroller, klassning enligt LIS och beställningslänkar, samt behörighet per roll. Finns som Markdown och CSV |
-| `behorighetspaket/` | 34 påhittade behörighetspaket (grund, roll, flygplats och tillägg) kopplade till system och roller, med attestregler och beställningslänkar |
+| `behorighetspaket/` | 36 påhittade behörighetspaket (grund, roll, flygplats och tillägg) kopplade till system och roller, med attestregler och beställningslänkar |
 | `nyanstallda/` | 60 påhittade nyanställda med roll, chef, placering, startdatum, paket att beställa och status. Används av 007 för att slå upp nyanställda och chefernas listor |
 | `externa_appar/` | 15 påhittade externa applikationer, till exempel leverantörs-, flygbolags- och myndighetsportaler, som alltid kräver MFA |
 | `mfa/` | Fiktiv rutin för MFA-onboarding: tillfällig kod dag 1, Authenticator, nyckel (passkey), FIDO2 och vad man gör vid förlorad telefon |
@@ -48,7 +51,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 
 1. Skapa en ny agent och ge den namnet **007**.
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
-3. Ladda upp alla arton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
+3. Ladda upp alla arton kunskapskällor i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
 5. Kör testpromptarna och gränstesterna innan agenten tas i bruk.
 
@@ -96,3 +99,7 @@ Licenserna finns i kolumnerna *Licens* och *Licens adm-konto*. Gäster har inga 
 - Säkerhetsprövning tar 15–20 dagar för flygplatssystemen. 9 av de 30 flygsystemen kräver den.
 - Passerkort beställs utanför IGA, och processen skiljer sig mellan flygplatserna.
 - Ärendehistoriken innehåller personuppgifter i fritext och kan inte användas som källa ännu.
+
+## Licens
+
+Materialet är licensierat under [Creative Commons Erkännande-IckeKommersiell 4.0 Internationell (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.sv). Du får dela och bearbeta det om du anger upphovet och inte använder det kommersiellt. Se `LICENSE`.

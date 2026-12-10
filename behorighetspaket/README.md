@@ -535,3 +535,45 @@ Krisledningsverktyg och radio; kräver säkerhetsprövning. Attest: Chef, system
 | --- | --- | --- | --- | --- |
 | FLY023 | Krisledning och beredskap | Krisledningsgrupp | 15 | Ja |
 | FLY022 | Radiokommunikation (Rakel-gränssnitt) | Användare | 20 | Ja |
+
+## Kolumner per fil
+
+### `Behorighetspaket.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Paket-ID | Behörighetspaketets ID, till exempel PKG-R-SD |
+| Paket | Paketets namn |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Målgrupp | Vilka paketet är avsett för |
+| Flygplats | Flygplats som paketet gäller (Alla, Edsbyn, Öregrund eller Bohus) |
+| Beskrivning | Kort beskrivning |
+| Antal behörigheter | Antal behörigheter i paketet |
+| Attest | Vem som ska attestera |
+| Säkerhetsprövning | Om säkerhetsprövning krävs (Ja/Nej) |
+| Längsta ledtid (dagar) | Längsta ledtiden bland behörigheterna, i arbetsdagar |
+| Omprövning | Hur ofta behörigheten omprövas |
+| Beställningslänk | Fiktiv länk till beställning i Omada |
+
+### `Paketinnehall.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Paket-ID | Behörighetspaketets ID, till exempel PKG-R-SD |
+| Paket | Paketets namn |
+| System-ID | Systemets ID (SYS, FLY, EXT eller SAAS) |
+| System | Systemets namn |
+| Behörighetsroll | Rollen i systemet |
+| Ledtid (dagar) | Ledtid i arbetsdagar från beställning till behörighet |
+| Säkerhetsprövning | Om säkerhetsprövning krävs (Ja/Nej) |
+
+### `Roll_till_paket.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Roll (grupp) | IT-grupp som rollen gäller |
+| Grundpaket | Grundpaket som alla får |
+| Rollpaket | Gruppens rollpaket |
+| Flygplatspaket | Paket för placeringen |
+| Tilläggspaket | Paket som beställs vid behov |
+

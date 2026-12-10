@@ -44,106 +44,144 @@
 
 ## Alla
 
-| ID | Namn | E-post | Mobil | Mobiltyp | MFA | Titel | Avdelning | Närmaste chef | Chefens e-post | Chefens mobil | Placering | Adminroll i system | Distansarbete | VPN-profil | Säkerhetsklass | Registerkontroll | Registerkontrollerad | Datum registerkontroll | Säkerhetskontrollerad | Datum säkerhetskontroll | Badgenummer | Sys-adm-konto |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| V001 | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | iOS | FIDO2-säkerhetsnyckel | Driftdirektör | Flygplatsledning | – | – | – | Edsbyn | – | Nej | – | Säkerhetsklass 2 | Genomförd | Ja | 2010-09-20 | Ja | 2010-09-26 | 2938163251190 | Nej |
-| V002 | Åsa Ek | asa.ek@swedin.flyg | 079-0415422 | iOS | FIDO2-säkerhetsnyckel | Flygplatschef Edsbyn | Flygplatsledning | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2017-12-19 | Ja | 2018-01-13 | 2936199686900 | Nej |
-| V003 | Ulla Jansson | ulla.jansson@swedin.flyg | 079-7615569 | Android | FIDO2-säkerhetsnyckel | Flygplatschef Öregrund | Flygplatsledning | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2023-01-09 | Ja | 2023-02-08 | 2919318223170 | Nej |
-| V004 | Håkan Larsson | hakan.larsson@swedin.flyg | 079-9580839 | iOS | FIDO2-säkerhetsnyckel | Flygplatschef Bohus | Flygplatsledning | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2020-12-25 | Ja | 2020-12-29 | 2942184479105 | Nej |
-| V005 | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | iOS | Authenticator (nummermatchning) | Chef ledningscentral | Ledningscentral (APOC) | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2017-04-25 | Ja | 2017-05-12 | 2996837634359 | Nej |
-| V006 | Olle Bäckström | olle.backstrom@swedin.flyg | 079-5323748 | iOS | FIDO2-säkerhetsnyckel | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2012-07-28 | Ja | 2012-08-11 | 2990342643042 | Nej |
-| V007 | Gizem Yıldız | gizem.yldz@swedin.flyg | 079-0270224 | Android | FIDO2-säkerhetsnyckel | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Uppföljning pågår | Ja | 2011-08-30 | Ja | 2011-09-04 | 2922354103719 | Nej |
-| V008 | David Gustafsson | david.gustafsson@swedin.flyg | 079-9633221 | iOS | Authenticator + nyckel (passkey) | Driftledare | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | Administratör i FLY020 Flygplatsens ledningscentral (APOC) | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2011-03-22 | Ja | 2011-03-26 | 2940604247211 | Nej |
-| V009 | Satu Hämäläinen | satu.hamalainen@swedin.flyg | 079-0586414 | iOS | FIDO2-säkerhetsnyckel | Driftledare | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2014-11-07 | Ja | 2014-11-28 | 2903430500516 | Nej |
-| V010 | Grzegorz Krawczyk | grzegorz.krawczyk@swedin.flyg | 079-9141191 | iOS | FIDO2-säkerhetsnyckel | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2021-10-25 | Ja | 2021-11-02 | 2938942281622 | Nej |
-| V011 | Björn Hägglund | bjorn.hagglund@swedin.flyg | 079-9296288 | iOS | FIDO2-säkerhetsnyckel | Driftledare | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2013-03-07 | Ja | 2013-03-13 | 2919091793846 | Nej |
-| V012 | Omid Rahimi | omid.rahimi@swedin.flyg | 079-1764318 | iOS | FIDO2-säkerhetsnyckel | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | hakan.gustafsson@swedin.flyg | 079-1407622 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2011-05-14 | Ja | 2011-06-03 | 2982026636655 | Nej |
-| V013 | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | iOS | Authenticator (nummermatchning) | Chef säkerhetskontroll | Säkerhetskontroll | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2010-04-26 | Ja | 2010-05-18 | 2934755240887 | Nej |
-| V014 | Mahad Hersi | mahad.hersi@swedin.flyg | 079-1644702 | Android | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2021-04-18 | Ja | 2021-05-13 | 2981369723978 | Nej |
-| V015 | Rafał Krawczyk | rafal.krawczyk@swedin.flyg | 079-1539604 | iOS | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2020-07-17 | Ja | 2020-07-20 | 2929595573738 | Nej |
-| V016 | Mats Gustafsson | mats.gustafsson@swedin.flyg | 079-5827664 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Pågår | Nej |  | Nej |  | 2959718072961 | Nej |
-| V017 | Golnar Hosseini | golnar.hosseini@swedin.flyg | 079-7334025 | iOS | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-12-23 | Ja | 2011-01-04 | 2954223574702 | Nej |
-| V018 | Khaled Hussein | khaled.hussein@swedin.flyg | 079-9225540 | iOS | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2015-02-13 | Ja | 2015-02-20 | 2996553391062 | Nej |
-| V019 | Farid Hosseini | farid.hosseini@swedin.flyg | 079-1713740 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2026-12-01 | Ja | 2026-12-09 | 2904324766872 | Nej |
-| V020 | Amina Hersi | amina.hersi@swedin.flyg | 079-4895269 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-02-15 | Ja | 2010-03-07 | 2902691091542 | Nej |
-| V021 | Björn Hedman | bjorn.hedman@swedin.flyg | 079-0063612 | iOS | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2020-11-26 | Ja | 2020-12-21 | 2965098456604 | Nej |
-| V022 | Cecilia Ek | cecilia.ek@swedin.flyg | 079-5700676 | Android | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2019-05-17 | Ja | 2019-05-29 | 2921396661553 | Nej |
-| V023 | Farid Rahimi | farid.rahimi@swedin.flyg | 079-0373839 | Android | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2015-10-29 | Ja | 2015-11-17 | 2901043150036 | Nej |
-| V024 | Håkan Hägglund | hakan.hagglund@swedin.flyg | 079-7657836 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2025-07-14 | Ja | 2025-07-22 | 2908105538108 | Nej |
-| V025 | Therese Dahlgren | therese.dahlgren@swedin.flyg | 079-3046923 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-08-06 | Ja | 2010-08-28 | 2981098709397 | Nej |
-| V026 | Grzegorz Mazur | grzegorz.mazur@swedin.flyg | 079-0841552 | iOS | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-10-07 | Ja | 2010-10-20 | 2948260388217 | Nej |
-| V027 | Lisa Karlsson | lisa.karlsson@swedin.flyg | 079-7029956 | Android | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2026-01-07 | Ja | 2026-01-23 | 2920332798070 | Nej |
-| V028 | Somchai Bui | somchai.bui@swedin.flyg | 079-1023425 | iOS | FIDO2-säkerhetsnyckel | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Uppföljning pågår | Ja | 2014-09-12 | Ja | 2014-10-11 | 2961020533955 | Nej |
-| V029 | Andreas Dahlgren | andreas.dahlgren@swedin.flyg | 079-9066076 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2021-06-15 | Ja | 2021-06-22 | 2997116617001 | Nej |
-| V030 | Rana Nasser | rana.nasser@swedin.flyg | 079-9193686 | iOS | FIDO2-säkerhetsnyckel | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | tobias.nilsson@swedin.flyg | 079-8798703 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2007-01-31 | Ja | 2007-02-24 | 2903380758159 | Nej |
-| V031 | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | iOS | Authenticator (nummermatchning) | Räddningschef | Räddningstjänst | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2025-01-18 | Ja | 2025-02-11 | 2913711886468 | Nej |
-| V032 | Ulla Hedman | ulla.hedman@swedin.flyg | 079-4351822 | iOS | FIDO2-säkerhetsnyckel | Brandman | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Uppföljning pågår | Ja | 2020-01-23 | Ja | 2020-02-04 | 2903852651544 | Nej |
-| V033 | Jari Hämäläinen | jari.hamalainen@swedin.flyg | 079-8385493 | iOS | FIDO2-säkerhetsnyckel | Brandman | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2015-05-28 | Ja | 2015-06-19 | 2904932627398 | Nej |
-| V034 | Ulf Ek | ulf.ek@swedin.flyg | 079-1550979 | iOS | FIDO2-säkerhetsnyckel | Brandman | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-12-02 | Ja | 2010-12-30 | 2947753354654 | Nej |
-| V035 | Mateo Sepúlveda | mateo.sepulveda@swedin.flyg | 079-0869512 | iOS | FIDO2-säkerhetsnyckel | Styrkeledare | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-12-13 | Ja | 2011-01-10 | 2930076324824 | Nej |
-| V036 | Cecilia Dahlgren | cecilia.dahlgren@swedin.flyg | 079-7646249 | iOS | FIDO2-säkerhetsnyckel | Styrkeledare | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Uppföljning pågår | Ja | 2020-07-02 | Ja | 2020-07-28 | 2928635987092 | Nej |
-| V037 | Tobias Ek | tobias.ek@swedin.flyg | 079-8018281 | iOS | FIDO2-säkerhetsnyckel | Styrkeledare | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2016-02-25 | Ja | 2016-03-15 | 2989741823810 | Nej |
-| V038 | Serkan Doğan | serkan.dogan@swedin.flyg | 079-4213068 | Android | FIDO2-säkerhetsnyckel | Styrkeledare | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Öregrund | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2019-07-22 | Ja | 2019-08-06 | 2967191507009 | Nej |
-| V039 | Tobias Karlsson | tobias.karlsson@swedin.flyg | 079-3905436 | iOS | FIDO2-säkerhetsnyckel | Styrkeledare | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-10-01 | Ja | 2010-10-29 | 2928597494348 | Nej |
-| V040 | Jesper Viklund | jesper.viklund@swedin.flyg | 079-6551128 | iOS | FIDO2-säkerhetsnyckel | Brandman | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2007-05-20 | Ja | 2007-06-03 | 2914051581129 | Nej |
-| V041 | Björn Wallgren | bjorn.wallgren@swedin.flyg | 079-0652628 | Android | FIDO2-säkerhetsnyckel | Styrkeledare | Räddningstjänst | Leyla Rahimi | leyla.rahimi@swedin.flyg | 079-5672142 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2023-08-23 | Ja | 2023-09-03 | 2962551074009 | Nej |
-| V042 | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | iOS | Authenticator (nummermatchning) | Chef terminal och kundservice | Terminal och kundservice | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2019-12-23 | 2904690534679 | Nej |
-| V043 | Golnar Rahimi | golnar.rahimi@swedin.flyg | 079-6660263 | iOS | Authenticator (nummermatchning) | Kundvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2008-09-02 | 2929840328359 | Nej |
-| V044 | David Bäckström | david.backstrom@swedin.flyg | 079-9492943 | iOS | Authenticator (nummermatchning) | Kundvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Öregrund | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2013-10-09 | 2981371981366 | Nej |
-| V045 | Stefan Hägglund | stefan.hagglund@swedin.flyg | 079-0172320 | iOS | Authenticator (nummermatchning) | Informationsvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2010-08-28 | 2926798823042 | Nej |
-| V046 | Hanna Hedman | hanna.hedman@swedin.flyg | 079-1707868 | iOS | Authenticator (nummermatchning) | Kundvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Bohus | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2024-08-09 | 2937810617594 | Nej |
-| V047 | Mats Jansson | mats.jansson@swedin.flyg | 079-4688071 | iOS | Authenticator (nummermatchning) | Assistans för resenärer | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2013-07-17 | 2933455400621 | Nej |
-| V048 | Andreas Hedman | andreas.hedman@swedin.flyg | 079-3105696 | iOS | Authenticator (nummermatchning) | Informationsvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2020-04-15 | 2945160751592 | Nej |
-| V049 | Yusuf Hersi | yusuf.hersi@swedin.flyg | 079-6520559 | iOS | Authenticator (nummermatchning) | Kundvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Öregrund | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2007-12-26 | 2968900127815 | Nej |
-| V050 | Sofie Forsman | sofie.forsman@swedin.flyg | 079-0005066 | iOS | Authenticator (nummermatchning) | Informationsvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-07-31 | 2935236642671 | Nej |
-| V051 | Jenny Karlsson | jenny.karlsson@swedin.flyg | 079-3117208 | iOS | Authenticator (nummermatchning) | Informationsvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Bohus | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-07-05 | 2992852912649 | Nej |
-| V052 | Lisa Isaksson | lisa.isaksson@swedin.flyg | 079-6973345 | iOS | Authenticator (nummermatchning) | Kundvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2011-04-18 | 2913183830624 | Nej |
-| V053 | Samira Nasser | samira.nasser@swedin.flyg | 079-2710030 | iOS | Authenticator (nummermatchning) | Assistans för resenärer | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2008-11-19 | 2924032440505 | Nej |
-| V054 | Åsa Isaksson | asa.isaksson@swedin.flyg | 079-9565070 | iOS | Authenticator (nummermatchning) | Kundvärd | Terminal och kundservice | Birgitta Norlin | birgitta.norlin@swedin.flyg | 079-9284088 | Bohus | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2018-08-05 | 2982123375402 | Nej |
-| V055 | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | iOS | Authenticator + nyckel (passkey) | Chef markservice | Markservice och ramp | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | Administratör i FLY005 Turnaroundplanering | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2023-04-27 | Ja | 2023-05-16 | 2909717830437 | Nej |
-| V056 | Satu Salonen | satu.salonen@swedin.flyg | 079-5213717 | Android | Authenticator + nyckel (passkey) | Avisningsledare | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Edsbyn | Administratör i FLY006 Avisningshantering | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2011-07-12 | Ja | 2011-07-31 | 2941301550574 | Nej |
-| V057 | Zoran Ilić | zoran.ilic@swedin.flyg | 079-3678795 | iOS | FIDO2-säkerhetsnyckel | Avisningsledare | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2024-12-28 | Ja | 2025-01-08 | 2937797855439 | Nej |
-| V058 | Göran Larsson | goran.larsson@swedin.flyg | 079-1198668 | iOS | FIDO2-säkerhetsnyckel | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Bohus | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2011-01-04 | 2964749084524 | Nej |
-| V059 | Samira Jaber | samira.jaber@swedin.flyg | 079-2372357 | iOS | FIDO2-säkerhetsnyckel | Avisningsoperatör | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2013-06-20 | Ja | 2013-07-17 | 2990870890284 | Nej |
-| V060 | Annika Hägglund | annika.hagglund@swedin.flyg | 079-8537612 | Android | FIDO2-säkerhetsnyckel | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Öregrund | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2007-02-26 | 2960367295045 | Nej |
-| V061 | Mats Olsson | mats.olsson@swedin.flyg | 079-0988902 | iOS | FIDO2-säkerhetsnyckel | Avisningsledare | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2012-09-03 | Ja | 2012-09-16 | 2944893603260 | Nej |
-| V062 | Christer Viklund | christer.viklund@swedin.flyg | 079-9230925 | iOS | FIDO2-säkerhetsnyckel | Avisningsoperatör | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Öregrund | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2009-12-13 | 2998524940958 | Nej |
-| V063 | Patrik Olsson | patrik.olsson@swedin.flyg | 079-5593541 | iOS | FIDO2-säkerhetsnyckel | Rampagent | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2020-12-20 | Ja | 2021-01-01 | 2979555210883 | Nej |
-| V064 | Serkan Yıldız | serkan.yldz@swedin.flyg | 079-1683336 | iOS | FIDO2-säkerhetsnyckel | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Bohus | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2010-12-23 | 2962769485772 | Nej |
-| V065 | Mikael Norlin | mikael.norlin@swedin.flyg | 079-9887093 | iOS | FIDO2-säkerhetsnyckel | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2010-03-02 | Ja | 2010-03-29 | 2948410403784 | Nej |
-| V066 | Håkan Viklund | hakan.viklund@swedin.flyg | 079-9798262 | iOS | FIDO2-säkerhetsnyckel | Avisningsledare | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2019-08-18 | Ja | 2019-08-22 | 2999124047757 | Nej |
-| V067 | Therese Gustafsson | therese.gustafsson@swedin.flyg | 079-4835791 | iOS | FIDO2-säkerhetsnyckel | Avisningsoperatör | Markservice och ramp | Lisa Sandström | lisa.sandstrom@swedin.flyg | 079-3550668 | Bohus | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2023-06-21 | Ja | 2023-07-07 | 2941011476300 | Nej |
-| V068 | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Android | Authenticator (nummermatchning) | Chef teknik och fastighet | Teknik och fastighet | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2009-05-16 | Ja | 2009-05-29 | 2912167879772 | Nej |
-| V069 | Leif Olsson | leif.olsson@swedin.flyg | 079-1649699 | Android | FIDO2-säkerhetsnyckel | Fastighetstekniker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Pågår | Nej |  | Nej |  | 2966110036514 | Nej |
-| V070 | Fredrik Sandström | fredrik.sandstrom@swedin.flyg | 079-6716119 | Android | FIDO2-säkerhetsnyckel | Elektriker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2013-02-04 | 2910371258567 | Nej |
-| V071 | Monika Mazur | monika.mazur@swedin.flyg | 079-9779302 | Android | FIDO2-säkerhetsnyckel | Elektriker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Bohus | – | Nej | – | Säkerhetsklass 3 | Pågår | Nej |  | Nej |  | 2942392995848 | Nej |
-| V072 | Senad Mehić | senad.mehic@swedin.flyg | 079-5553808 | Android | FIDO2-säkerhetsnyckel | Fastighetstekniker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Edsbyn | – | Nej | – | Säkerhetsklass 3 | Genomförd | Ja | 2021-02-14 | Ja | 2021-02-23 | 2921663912760 | Nej |
-| V073 | Beata Krawczyk | beata.krawczyk@swedin.flyg | 079-0878183 | iOS | FIDO2-säkerhetsnyckel | Fastighetstekniker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Bohus | – | Nej | – | Säkerhetsklass 3 | Pågår | Nej |  | Nej |  | 2935627622596 | Nej |
-| V074 | Kari Hämäläinen | kari.hamalainen@swedin.flyg | 079-5773433 | iOS | FIDO2-säkerhetsnyckel | Elektriker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2022-08-02 | 2984354352689 | Nej |
-| V075 | Karolina Andersson | karolina.andersson@swedin.flyg | 079-6732924 | iOS | FIDO2-säkerhetsnyckel | Elektriker | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2013-05-15 | 2961349609454 | Nej |
-| V076 | Maria Viklund | maria.viklund@swedin.flyg | 079-0601051 | iOS | FIDO2-säkerhetsnyckel | Underhållstekniker banbelysning | Teknik och fastighet | Senad Popović | senad.popovic@swedin.flyg | 079-3215522 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2012-07-29 | 2913289094296 | Nej |
-| V077 | Mikael Mattsson | mikael.mattsson@swedin.flyg | 079-8434743 | Android | Authenticator (nummermatchning) | Ekonomichef | Ekonomi | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2024-01-26 | 2939335058760 | Nej |
-| V078 | Samira Hussein | samira.hussein@swedin.flyg | 079-9980294 | iOS | Authenticator (nummermatchning) | Redovisningsekonom | Ekonomi | Mikael Mattsson | mikael.mattsson@swedin.flyg | 079-8434743 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2009-05-17 | 2945333872598 | Nej |
-| V079 | Patrik Andersson | patrik.andersson@swedin.flyg | 079-5287713 | Android | Authenticator (nummermatchning) | Controller | Ekonomi | Mikael Mattsson | mikael.mattsson@swedin.flyg | 079-8434743 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2021-02-19 | 2993723414873 | Nej |
-| V080 | Hoa Bui | hoa.bui@swedin.flyg | 079-3731488 | Android | Authenticator (nummermatchning) | Controller | Ekonomi | Mikael Mattsson | mikael.mattsson@swedin.flyg | 079-8434743 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2011-01-07 | 2929549189633 | Nej |
-| V081 | Vera Hägglund | vera.hagglund@swedin.flyg | 079-5705705 | iOS | Authenticator + nyckel (passkey) | Debiteringshandläggare | Ekonomi | Mikael Mattsson | mikael.mattsson@swedin.flyg | 079-8434743 | Edsbyn | Administratör i FLY027 Flygplatsavgifter och debitering | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2008-03-22 | 2901915098817 | Nej |
-| V082 | Sofie Ek | sofie.ek@swedin.flyg | 079-5068158 | Android | Authenticator (nummermatchning) | HR-chef | HR | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2022-05-15 | 2915631562538 | Nej |
-| V083 | Jenny Norlin | jenny.norlin@swedin.flyg | 079-9367959 | iOS | Authenticator (nummermatchning) | HR-partner | HR | Sofie Ek | sofie.ek@swedin.flyg | 079-5068158 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2019-11-12 | 2973291911134 | Nej |
-| V084 | Cecilia Viklund | cecilia.viklund@swedin.flyg | 079-2877025 | iOS | Authenticator (nummermatchning) | Lönespecialist | HR | Sofie Ek | sofie.ek@swedin.flyg | 079-5068158 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2019-12-29 | 2988615328017 | Nej |
-| V085 | Jorge Sepúlveda | jorge.sepulveda@swedin.flyg | 079-1049411 | iOS | Authenticator + nyckel (passkey) | Personalplanerare | HR | Sofie Ek | sofie.ek@swedin.flyg | 079-5068158 | Edsbyn | Administratör i FLY028 Personalplanering markservice | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2024-04-12 | 2959735873763 | Nej |
-| V086 | Kari Turunen | kari.turunen@swedin.flyg | 079-9234723 | iOS | Authenticator (nummermatchning) | Kommunikationschef | Kommunikation | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2024-09-19 | 2953417074318 | Nej |
-| V087 | Nathalie Jansson | nathalie.jansson@swedin.flyg | 079-7801424 | iOS | Authenticator (nummermatchning) | Kommunikatör | Kommunikation | Kari Turunen | kari.turunen@swedin.flyg | 079-9234723 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2022-01-14 | 2945197100004 | Nej |
-| V088 | Ulla Viklund | ulla.viklund@swedin.flyg | 079-6318158 | iOS | Authenticator (nummermatchning) | Kommunikatör | Kommunikation | Kari Turunen | kari.turunen@swedin.flyg | 079-9234723 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2021-02-08 | 2993307155338 | Nej |
-| V089 | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | iOS | Authenticator (nummermatchning) | Kommersiell chef | Kommersiell verksamhet | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-06-09 | 2970744167810 | Nej |
-| V090 | Ida Wallgren | ida.wallgren@swedin.flyg | 079-0094008 | iOS | Authenticator (nummermatchning) | Affärsutvecklare | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2017-09-28 | 2934024530695 | Nej |
-| V091 | Leif Karlsson | leif.karlsson@swedin.flyg | 079-0571783 | Android | Authenticator + nyckel (passkey) | Parkeringsansvarig | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | Administratör i FLY029 Parkering och taxi | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2022-03-22 | 2949501750404 | Nej |
-| V092 | Kent Östlund | kent.ostlund@swedin.flyg | 079-5524798 | iOS | Authenticator (nummermatchning) | Hyresgästansvarig | Kommersiell verksamhet | Sofie Sandström | sofie.sandstrom@swedin.flyg | 079-1946795 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2026-11-05 | 2901778622242 | Nej |
-| V093 | Sofie Åberg | sofie.aberg@swedin.flyg | 079-8885902 | iOS | Authenticator + nyckel (passkey) | Flygsäkerhetschef | Flygsäkerhet och miljö | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | Administratör i FLY024 Avvikelserapportering (SMS) | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2008-10-15 | 2916298394906 | Nej |
-| V094 | Ulf Olsson | ulf.olsson@swedin.flyg | 079-4489528 | iOS | Authenticator + nyckel (passkey) | Viltansvarig | Flygsäkerhet och miljö | Sofie Åberg | sofie.aberg@swedin.flyg | 079-8885902 | Edsbyn | Administratör i FLY025 Fågel- och viltrapportering | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2018-04-09 | 2992513721245 | Nej |
-| V095 | Mahad Ahmed | mahad.ahmed@swedin.flyg | 079-9365888 | iOS | Authenticator (nummermatchning) | Flygsäkerhetshandläggare | Flygsäkerhet och miljö | Sofie Åberg | sofie.aberg@swedin.flyg | 079-8885902 | Edsbyn | – | Nej | – | Ingen | Ej aktuell | Nej |  | Ja | 2021-11-23 | 2993119171977 | Nej |
-| V096 | Marjo Salonen | marjo.salonen@swedin.flyg | 079-8710890 | iOS | Authenticator + nyckel (passkey) | Miljöhandläggare | Flygsäkerhet och miljö | Sofie Åberg | sofie.aberg@swedin.flyg | 079-8885902 | Edsbyn | Administratör i FLY026 Bullermätning och miljöövervakning | Hemma 2 dagar/vecka | Kontor | Ingen | Ej aktuell | Nej |  | Ja | 2022-09-18 | 2966401172303 | Nej |
-| V097 | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | iOS | Authenticator (nummermatchning) | Säkerhetschef | Säkerhetsenhet | Göran Svedin | goran.svedin@swedin.flyg | 079-1167059 | Edsbyn | – | Nej | – | Säkerhetsklass 2 | Genomförd | Ja | 2010-06-30 | Ja | 2010-07-05 | 2980346800978 | Nej |
-| V098 | Leif Dahlgren | leif.dahlgren@swedin.flyg | 079-9210574 | iOS | Authenticator + nyckel (passkey) | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | Edsbyn | Administratör i FLY009 Körtillstånd flygsidan | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2014-09-19 | Ja | 2014-09-23 | 2968606104806 | Nej |
-| V099 | Stefan Pettersson | stefan.pettersson@swedin.flyg | 079-2773282 | iOS | Authenticator (nummermatchning) | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2020-10-14 | Ja | 2020-10-23 | 2949364793587 | Nej |
-| V100 | Björn Östlund | bjorn.ostlund@swedin.flyg | 079-7664110 | iOS | Authenticator (nummermatchning) | Säkerhetshandläggare | Säkerhetsenhet | Mikael Sandström | mikael.sandstrom@swedin.flyg | 079-8538005 | Edsbyn | – | Hemma 2 dagar/vecka | Kontor | Säkerhetsklass 3 | Genomförd | Ja | 2011-07-10 | Ja | 2011-08-08 | 2942850077826 | Nej |
-Samma data finns som `Verksamhet.xlsx`, `Verksamhet.csv` och som bladet Verksamhet i `02_Organisation_och_system.xlsx` och `Kontaktkatalog.xlsx`.
+| ID | Namn | Titel | Avdelning | Närmaste chef | Placering | Licens | E-post |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| V001 | Göran Svedin | Driftdirektör | Flygplatsledning | – | Edsbyn | Microsoft 365 E5 | goran.svedin@swedin.flyg |
+| V002 | Åsa Ek | Flygplatschef Edsbyn | Flygplatsledning | Göran Svedin | Edsbyn | Microsoft 365 E5 | asa.ek@swedin.flyg |
+| V003 | Ulla Jansson | Flygplatschef Öregrund | Flygplatsledning | Göran Svedin | Öregrund | Microsoft 365 E5 | ulla.jansson@swedin.flyg |
+| V004 | Håkan Larsson | Flygplatschef Bohus | Flygplatsledning | Göran Svedin | Bohus | Microsoft 365 E5 | hakan.larsson@swedin.flyg |
+| V005 | Håkan Gustafsson | Chef ledningscentral | Ledningscentral (APOC) | Göran Svedin | Edsbyn | Microsoft 365 E5 | hakan.gustafsson@swedin.flyg |
+| V006 | Olle Bäckström | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | olle.backstrom@swedin.flyg |
+| V007 | Gizem Yıldız | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | gizem.yldz@swedin.flyg |
+| V008 | David Gustafsson | Driftledare | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | david.gustafsson@swedin.flyg |
+| V009 | Satu Hämäläinen | Driftledare | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | satu.hamalainen@swedin.flyg |
+| V010 | Grzegorz Krawczyk | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | grzegorz.krawczyk@swedin.flyg |
+| V011 | Björn Hägglund | Driftledare | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | bjorn.hagglund@swedin.flyg |
+| V012 | Omid Rahimi | Trafikledare flygsida | Ledningscentral (APOC) | Håkan Gustafsson | Edsbyn | Microsoft 365 E5 | omid.rahimi@swedin.flyg |
+| V013 | Tobias Nilsson | Chef säkerhetskontroll | Säkerhetskontroll | Göran Svedin | Edsbyn | Microsoft 365 E5 | tobias.nilsson@swedin.flyg |
+| V014 | Mahad Hersi | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | mahad.hersi@swedin.flyg |
+| V015 | Rafał Krawczyk | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | rafal.krawczyk@swedin.flyg |
+| V016 | Mats Gustafsson | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | mats.gustafsson@swedin.flyg |
+| V017 | Golnar Hosseini | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | golnar.hosseini@swedin.flyg |
+| V018 | Khaled Hussein | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Bohus | Microsoft 365 F3 | khaled.hussein@swedin.flyg |
+| V019 | Farid Hosseini | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | farid.hosseini@swedin.flyg |
+| V020 | Amina Hersi | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | amina.hersi@swedin.flyg |
+| V021 | Björn Hedman | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | bjorn.hedman@swedin.flyg |
+| V022 | Cecilia Ek | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | cecilia.ek@swedin.flyg |
+| V023 | Farid Rahimi | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Bohus | Microsoft 365 F3 | farid.rahimi@swedin.flyg |
+| V024 | Håkan Hägglund | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | hakan.hagglund@swedin.flyg |
+| V025 | Therese Dahlgren | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | therese.dahlgren@swedin.flyg |
+| V026 | Grzegorz Mazur | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | grzegorz.mazur@swedin.flyg |
+| V027 | Lisa Karlsson | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | lisa.karlsson@swedin.flyg |
+| V028 | Somchai Bui | Säkerhetskontrollant | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | somchai.bui@swedin.flyg |
+| V029 | Andreas Dahlgren | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Öregrund | Microsoft 365 F3 | andreas.dahlgren@swedin.flyg |
+| V030 | Rana Nasser | Gruppledare säkerhetskontroll | Säkerhetskontroll | Tobias Nilsson | Edsbyn | Microsoft 365 F3 | rana.nasser@swedin.flyg |
+| V031 | Leyla Rahimi | Räddningschef | Räddningstjänst | Göran Svedin | Edsbyn | Microsoft 365 E5 | leyla.rahimi@swedin.flyg |
+| V032 | Ulla Hedman | Brandman | Räddningstjänst | Leyla Rahimi | Edsbyn | Microsoft 365 F3 | ulla.hedman@swedin.flyg |
+| V033 | Jari Hämäläinen | Brandman | Räddningstjänst | Leyla Rahimi | Bohus | Microsoft 365 F3 | jari.hamalainen@swedin.flyg |
+| V034 | Ulf Ek | Brandman | Räddningstjänst | Leyla Rahimi | Öregrund | Microsoft 365 F3 | ulf.ek@swedin.flyg |
+| V035 | Mateo Sepúlveda | Styrkeledare | Räddningstjänst | Leyla Rahimi | Bohus | Microsoft 365 F3 | mateo.sepulveda@swedin.flyg |
+| V036 | Cecilia Dahlgren | Styrkeledare | Räddningstjänst | Leyla Rahimi | Edsbyn | Microsoft 365 F3 | cecilia.dahlgren@swedin.flyg |
+| V037 | Tobias Ek | Styrkeledare | Räddningstjänst | Leyla Rahimi | Edsbyn | Microsoft 365 F3 | tobias.ek@swedin.flyg |
+| V038 | Serkan Doğan | Styrkeledare | Räddningstjänst | Leyla Rahimi | Öregrund | Microsoft 365 F3 | serkan.dogan@swedin.flyg |
+| V039 | Tobias Karlsson | Styrkeledare | Räddningstjänst | Leyla Rahimi | Edsbyn | Microsoft 365 F3 | tobias.karlsson@swedin.flyg |
+| V040 | Jesper Viklund | Brandman | Räddningstjänst | Leyla Rahimi | Edsbyn | Microsoft 365 F3 | jesper.viklund@swedin.flyg |
+| V041 | Björn Wallgren | Styrkeledare | Räddningstjänst | Leyla Rahimi | Bohus | Microsoft 365 F3 | bjorn.wallgren@swedin.flyg |
+| V042 | Birgitta Norlin | Chef terminal och kundservice | Terminal och kundservice | Göran Svedin | Edsbyn | Microsoft 365 E5 | birgitta.norlin@swedin.flyg |
+| V043 | Golnar Rahimi | Kundvärd | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | golnar.rahimi@swedin.flyg |
+| V044 | David Bäckström | Kundvärd | Terminal och kundservice | Birgitta Norlin | Öregrund | Microsoft 365 F3 | david.backstrom@swedin.flyg |
+| V045 | Stefan Hägglund | Informationsvärd | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | stefan.hagglund@swedin.flyg |
+| V046 | Hanna Hedman | Kundvärd | Terminal och kundservice | Birgitta Norlin | Bohus | Microsoft 365 F3 | hanna.hedman@swedin.flyg |
+| V047 | Mats Jansson | Assistans för resenärer | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | mats.jansson@swedin.flyg |
+| V048 | Andreas Hedman | Informationsvärd | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | andreas.hedman@swedin.flyg |
+| V049 | Yusuf Hersi | Kundvärd | Terminal och kundservice | Birgitta Norlin | Öregrund | Microsoft 365 F3 | yusuf.hersi@swedin.flyg |
+| V050 | Sofie Forsman | Informationsvärd | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | sofie.forsman@swedin.flyg |
+| V051 | Jenny Karlsson | Informationsvärd | Terminal och kundservice | Birgitta Norlin | Bohus | Microsoft 365 F3 | jenny.karlsson@swedin.flyg |
+| V052 | Lisa Isaksson | Kundvärd | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | lisa.isaksson@swedin.flyg |
+| V053 | Samira Nasser | Assistans för resenärer | Terminal och kundservice | Birgitta Norlin | Edsbyn | Microsoft 365 F3 | samira.nasser@swedin.flyg |
+| V054 | Åsa Isaksson | Kundvärd | Terminal och kundservice | Birgitta Norlin | Bohus | Microsoft 365 F3 | asa.isaksson@swedin.flyg |
+| V055 | Lisa Sandström | Chef markservice | Markservice och ramp | Göran Svedin | Edsbyn | Microsoft 365 E5 | lisa.sandstrom@swedin.flyg |
+| V056 | Satu Salonen | Avisningsledare | Markservice och ramp | Lisa Sandström | Edsbyn | Microsoft 365 E5 | satu.salonen@swedin.flyg |
+| V057 | Zoran Ilić | Avisningsledare | Markservice och ramp | Lisa Sandström | Bohus | Microsoft 365 F3 | zoran.ilic@swedin.flyg |
+| V058 | Göran Larsson | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | Bohus | Microsoft 365 F3 | goran.larsson@swedin.flyg |
+| V059 | Samira Jaber | Avisningsoperatör | Markservice och ramp | Lisa Sandström | Edsbyn | Microsoft 365 F3 | samira.jaber@swedin.flyg |
+| V060 | Annika Hägglund | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | Öregrund | Microsoft 365 F3 | annika.hagglund@swedin.flyg |
+| V061 | Mats Olsson | Avisningsledare | Markservice och ramp | Lisa Sandström | Edsbyn | Microsoft 365 F3 | mats.olsson@swedin.flyg |
+| V062 | Christer Viklund | Avisningsoperatör | Markservice och ramp | Lisa Sandström | Öregrund | Microsoft 365 F3 | christer.viklund@swedin.flyg |
+| V063 | Patrik Olsson | Rampagent | Markservice och ramp | Lisa Sandström | Edsbyn | Microsoft 365 F3 | patrik.olsson@swedin.flyg |
+| V064 | Serkan Yıldız | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | Bohus | Microsoft 365 F3 | serkan.yldz@swedin.flyg |
+| V065 | Mikael Norlin | Fordonsförare flygsida | Markservice och ramp | Lisa Sandström | Edsbyn | Microsoft 365 F3 | mikael.norlin@swedin.flyg |
+| V066 | Håkan Viklund | Avisningsledare | Markservice och ramp | Lisa Sandström | Edsbyn | Microsoft 365 F3 | hakan.viklund@swedin.flyg |
+| V067 | Therese Gustafsson | Avisningsoperatör | Markservice och ramp | Lisa Sandström | Bohus | Microsoft 365 F3 | therese.gustafsson@swedin.flyg |
+| V068 | Senad Popović | Chef teknik och fastighet | Teknik och fastighet | Göran Svedin | Edsbyn | Microsoft 365 E5 | senad.popovic@swedin.flyg |
+| V069 | Leif Olsson | Fastighetstekniker | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 F3 | leif.olsson@swedin.flyg |
+| V070 | Fredrik Sandström | Elektriker | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 F3 | fredrik.sandstrom@swedin.flyg |
+| V071 | Monika Mazur | Elektriker | Teknik och fastighet | Senad Popović | Bohus | Microsoft 365 F3 | monika.mazur@swedin.flyg |
+| V072 | Senad Mehić | Fastighetstekniker | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 F3 | senad.mehic@swedin.flyg |
+| V073 | Beata Krawczyk | Fastighetstekniker | Teknik och fastighet | Senad Popović | Bohus | Microsoft 365 F3 | beata.krawczyk@swedin.flyg |
+| V074 | Kari Hämäläinen | Elektriker | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 F3 | kari.hamalainen@swedin.flyg |
+| V075 | Karolina Andersson | Elektriker | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 F3 | karolina.andersson@swedin.flyg |
+| V076 | Maria Viklund | Underhållstekniker banbelysning | Teknik och fastighet | Senad Popović | Edsbyn | Microsoft 365 F3 | maria.viklund@swedin.flyg |
+| V077 | Mikael Mattsson | Ekonomichef | Ekonomi | Göran Svedin | Edsbyn | Microsoft 365 E5 | mikael.mattsson@swedin.flyg |
+| V078 | Samira Hussein | Redovisningsekonom | Ekonomi | Mikael Mattsson | Edsbyn | Microsoft 365 F3 | samira.hussein@swedin.flyg |
+| V079 | Patrik Andersson | Controller | Ekonomi | Mikael Mattsson | Edsbyn | Microsoft 365 F3 | patrik.andersson@swedin.flyg |
+| V080 | Hoa Bui | Controller | Ekonomi | Mikael Mattsson | Edsbyn | Microsoft 365 F3 | hoa.bui@swedin.flyg |
+| V081 | Vera Hägglund | Debiteringshandläggare | Ekonomi | Mikael Mattsson | Edsbyn | Microsoft 365 E5 | vera.hagglund@swedin.flyg |
+| V082 | Sofie Ek | HR-chef | HR | Göran Svedin | Edsbyn | Microsoft 365 E5 | sofie.ek@swedin.flyg |
+| V083 | Jenny Norlin | HR-partner | HR | Sofie Ek | Edsbyn | Microsoft 365 F3 | jenny.norlin@swedin.flyg |
+| V084 | Cecilia Viklund | Lönespecialist | HR | Sofie Ek | Edsbyn | Microsoft 365 F3 | cecilia.viklund@swedin.flyg |
+| V085 | Jorge Sepúlveda | Personalplanerare | HR | Sofie Ek | Edsbyn | Microsoft 365 E5 | jorge.sepulveda@swedin.flyg |
+| V086 | Kari Turunen | Kommunikationschef | Kommunikation | Göran Svedin | Edsbyn | Microsoft 365 E5 | kari.turunen@swedin.flyg |
+| V087 | Nathalie Jansson | Kommunikatör | Kommunikation | Kari Turunen | Edsbyn | Microsoft 365 F3 | nathalie.jansson@swedin.flyg |
+| V088 | Ulla Viklund | Kommunikatör | Kommunikation | Kari Turunen | Edsbyn | Microsoft 365 F3 | ulla.viklund@swedin.flyg |
+| V089 | Sofie Sandström | Kommersiell chef | Kommersiell verksamhet | Göran Svedin | Edsbyn | Microsoft 365 E5 | sofie.sandstrom@swedin.flyg |
+| V090 | Ida Wallgren | Affärsutvecklare | Kommersiell verksamhet | Sofie Sandström | Edsbyn | Microsoft 365 F3 | ida.wallgren@swedin.flyg |
+| V091 | Leif Karlsson | Parkeringsansvarig | Kommersiell verksamhet | Sofie Sandström | Edsbyn | Microsoft 365 E5 | leif.karlsson@swedin.flyg |
+| V092 | Kent Östlund | Hyresgästansvarig | Kommersiell verksamhet | Sofie Sandström | Edsbyn | Microsoft 365 F3 | kent.ostlund@swedin.flyg |
+| V093 | Sofie Åberg | Flygsäkerhetschef | Flygsäkerhet och miljö | Göran Svedin | Edsbyn | Microsoft 365 E5 | sofie.aberg@swedin.flyg |
+| V094 | Ulf Olsson | Viltansvarig | Flygsäkerhet och miljö | Sofie Åberg | Edsbyn | Microsoft 365 E5 | ulf.olsson@swedin.flyg |
+| V095 | Mahad Ahmed | Flygsäkerhetshandläggare | Flygsäkerhet och miljö | Sofie Åberg | Edsbyn | Microsoft 365 F3 | mahad.ahmed@swedin.flyg |
+| V096 | Marjo Salonen | Miljöhandläggare | Flygsäkerhet och miljö | Sofie Åberg | Edsbyn | Microsoft 365 E5 | marjo.salonen@swedin.flyg |
+| V097 | Mikael Sandström | Säkerhetschef | Säkerhetsenhet | Göran Svedin | Edsbyn | Microsoft 365 E5 | mikael.sandstrom@swedin.flyg |
+| V098 | Leif Dahlgren | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | Edsbyn | Microsoft 365 E5 | leif.dahlgren@swedin.flyg |
+| V099 | Stefan Pettersson | Passerkortshandläggare | Säkerhetsenhet | Mikael Sandström | Edsbyn | Microsoft 365 E5 | stefan.pettersson@swedin.flyg |
+| V100 | Björn Östlund | Säkerhetshandläggare | Säkerhetsenhet | Mikael Sandström | Edsbyn | Microsoft 365 E5 | bjorn.ostlund@swedin.flyg |
+
+Alla kolumner finns i `Verksamhet.csv` och `Verksamhet.xlsx`.
+
+## Kolumner
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| ID | Unikt ID (prefix anger typ: P = medarbetare IT, N = nyanställd, V = verksamhet, G = gäst, SYS/FLY/EXT/SAAS = system) |
+| Namn | För- och efternamn (fiktivt) |
+| E-post | E-postadress, förnamn.efternamn@swedin.flyg för anställda |
+| Mobil | Fiktivt mobilnummer, 079-xxxxxxx (ring inte) |
+| Mobiltyp | iOS eller Android |
+| MFA | MFA-metod enligt roll |
+| Titel | Befattning |
+| Avdelning | Avdelning i verksamheten |
+| Närmaste chef | Närmaste chef |
+| Chefens e-post | Chefens e-post |
+| Chefens mobil | Chefens mobil |
+| Placering | Flygplats eller distans |
+| Adminroll i system | Adminroll i ett verksamhetssystem, om någon |
+| Distansarbete | Om och hur mycket personen arbetar hemifrån |
+| VPN-profil | VPN-profil: Kontor, Admin eller – |
+| Säkerhetsklass | Säkerhetsklass enligt säkerhetsskyddslagen (Ingen, 3, 2) |
+| Registerkontroll | Status för registerkontroll |
+| Registerkontrollerad | Ja om registerkontrollen är genomförd |
+| Datum registerkontroll | Datum då registerkontrollen genomfördes |
+| Säkerhetskontrollerad | Ja om säkerhetsprövning eller grundutredning är klar |
+| Datum säkerhetskontroll | Datum då säkerhetskontrollen blev klar |
+| Badgenummer | Passerkortets nummer, EAN-13 med prefix 29 |
+| Sys-adm-konto | Om personen har ett separat adminkonto (Ja/Nej) |
+| Licens | Microsoft 365-licens (E5 eller F3) |
+| Licens adm-konto | Licens på adminkontot (Entra ID P1) |
+| Kostnadsställe | Kostnadsställe, KS-41xx för IT och KS-51xx för verksamheten |
+| Anställningsform | Tillsvidare, visstid, provanställning eller säsongsanställning |
+| Omfattning | Heltid eller deltid |
+| Slutdatum | Sista anställningsdag, om personen slutar |
+| Avslutsorsak | Orsak till avslut |
+| Planerat rollbyte | Planerat byte av grupp och datum |
+| Anställningsdatum | Första anställningsdag |

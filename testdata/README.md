@@ -75,7 +75,7 @@ Alla anställda har fått kolumnerna *Slutdatum*, *Avslutsorsak* och *Planerat r
 
 ## 3. Enheter
 
-573 enheter: datorer och mobiler för anställda, beställda enheter för nyanställda och delade enheter för frontlinjepersonal (iPad i säkerhetskontroll och terminal, handdatorer på rampen och surfplattor i räddningstjänsten). Personal med F3-licens har ingen egen dator. Modellnamnen är exempel på vanliga enheter; serienummer är påhittade.
+573 enheter: datorer och mobiler för anställda, beställda enheter för nyanställda och delade enheter för frontlinjepersonal (iPad i säkerhetskontroll och terminal, handdatorer på rampen och surfplattor i räddningstjänsten). Personal med F3-licens har ingen egen dator. Modellnamnen är exempel på vanliga enheter; serienummer är påhittade. Kolumnen *NAC-nivå* visar vilken nivå enheten får i [PortWarden NAC](../sakerhet/PortWarden_NAC.md).
 
 | Efterlevnad i Intune | Antal |
 | --- | --- |
@@ -166,3 +166,119 @@ Alla anställda har fått kolumnerna *Slutdatum*, *Avslutsorsak* och *Planerat r
 ## 7. Kostnadsställe och anställningsform
 
 Alla anställda har fått kolumnerna *Kostnadsställe* (KS-41xx för IT, KS-51xx för verksamheten), *Anställningsform* (tillsvidare, visstid, provanställning eller säsongsanställning), *Omfattning* (heltid eller deltid) och *Anställningsdatum*.
+
+## Kolumner per fil
+
+### `Entra_konton.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| UPN | Användarnamn i Entra ID |
+| Visningsnamn | Namn som visas i Entra ID |
+| Kontotyp | Typ av konto |
+| Anställnings-ID | Koppling till personens ID |
+| Avdelning/grupp | Avdelning eller grupp i Entra ID |
+| Chef (UPN) | Chefens användarnamn i Entra ID |
+| Status | Aktuell status |
+| Skapad | Datum då kontot skapades |
+| Senaste inloggning | Senaste inloggning |
+| Licens | Microsoft 365-licens (E5 eller F3) |
+| MFA registrerad | Om MFA är registrerad |
+| Lösenord går aldrig ut | Om lösenordet är satt att aldrig gå ut |
+| Ägare | Ägare av tjänstekontot |
+
+### `Avvikelser_facit.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Avvikelse-ID | Avvikelsens ID i facit |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Konto eller UPN | Konto eller adress som avvikelsen gäller |
+| Beskrivning | Kort beskrivning |
+| Förväntad åtgärd | Vad systemet som testas ska föreslå |
+
+### `Enheter.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Enhets-ID | Enhetens ID |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Modell | Enhetens modell |
+| Serienummer | Fiktivt serienummer |
+| Operativsystem | Operativsystem och version |
+| Användare | Användare eller delad enhet |
+| UPN | Användarnamn i Entra ID |
+| Anställnings-ID | Koppling till personens ID |
+| Efterlevnad | Status i Intune |
+| NAC-nivå | Nivå i PortWarden NAC |
+| Avvikelse | Avsiktligt fel för test, med förväntad åtgärd |
+| Senaste synk | Senaste kontakt med Intune |
+| Krypterad | Om enheten är krypterad |
+| Hanteras av | Hanteringsverktyg |
+
+### `Grupper.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Grupp | Grupp eller avdelning |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Regel eller underhåll | Regel för dynamisk grupp, eller hur gruppen underhålls |
+| Beskrivning | Kort beskrivning |
+| Antal medlemmar | Antal medlemmar |
+
+### `Gruppmedlemskap.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Grupp | Grupp eller avdelning |
+| ID | Unikt ID (prefix anger typ: P = medarbetare IT, N = nyanställd, V = verksamhet, G = gäst, SYS/FLY/EXT/SAAS = system) |
+| Namn | För- och efternamn (fiktivt) |
+| UPN | Användarnamn i Entra ID |
+| Kontotyp | Typ av konto |
+
+### `Villkorlig_atkomst.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| ID | Unikt ID (prefix anger typ: P = medarbetare IT, N = nyanställd, V = verksamhet, G = gäst, SYS/FLY/EXT/SAAS = system) |
+| Regel | Regelns ID eller namn |
+| Gäller | Grupper som regeln gäller |
+| Appar | Appar som regeln gäller |
+| Krav | Krav för nivån |
+| Undantag | Undantag från regeln |
+| Läge | På eller endast rapport |
+
+### `Utbildningar.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Anställnings-ID | Koppling till personens ID |
+| Namn | För- och efternamn (fiktivt) |
+| E-post | E-postadress, förnamn.efternamn@swedin.flyg för anställda |
+| Grupp/avdelning | Personens grupp eller avdelning |
+| Kurs-ID | Kursens ID |
+| Kurs | Kursens namn |
+| Status | Aktuell status |
+| Genomförd | Datum då kursen genomfördes |
+| Giltig till | Sista dag kontot gäller |
+
+### `Arenden.csv`
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Nummer | Ärendenummer (INC eller RITM) |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Kort beskrivning | Ärendets rubrik |
+| System-ID | Systemets ID (SYS, FLY, EXT eller SAAS) |
+| System | Systemets namn |
+| Prioritet | Prioritet 1–4 |
+| Status | Aktuell status |
+| Anmälare | Person som anmälde |
+| Anmälarens e-post | Anmälarens e-post |
+| Plats | Flygplats |
+| Tilldelad grupp | Grupp som äger ärendet |
+| Handläggare | Handläggare i gruppen |
+| Öppnad | Datum och tid då ärendet öppnades |
+| Löst/stängd | Datum och tid då ärendet löstes |
+| Större incident | Ja för prioritet 1 |
+

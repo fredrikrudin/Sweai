@@ -50,6 +50,10 @@ Sammanställning av uppgifterna jag har fått i den här konversationen och vad 
 | 37 | Licenser: E5 för högre behörighet, F3 för lägre och P1 på adm-konton, plus förslag | Lade till licenskolumner (242 E5, 68 F3, 21 P1) och föreslog sju tillägg |
 | 38 | Gör alla sju tilläggen | Lade till `testdata/`: Entra-export med 44 avsiktliga fel och facit, avslut och rollbyten, enheter, grupper och villkorlig åtkomst, utbildningar, ServiceNow-ärenden samt kostnadsställe och anställningsform |
 | 39 | Summera uppgifterna i en md | Den här filen |
+| 40 | Tester av IT-säkerhet, vilka system som finns i vilken zon och ett fiktivt NAC-system | Lade till `sakerhet/` med tolv zoner, flödesmatris, PortWarden NAC med nivå 0–5 (nivå 5: compliant enhet, användar- och datorcertifikat, 802.1X och MFA/YubiKey), 118 nätverksenheter och 28 säkerhetstester; Zon-kolumn på alla system |
+| 41 | Mall med matris för klassning enligt LIS, säkerhetsskyddslagen och NIS2 | Lade till `Mall_klassning_LIS_SSL_NIS2.xlsx` och `.md` med beskrivning, listor, formler och exempel |
+| 42 | Kontrollera att det finns aktuell md för varje område, dataset och funktion | Lade till README i `organisation/`, `systemregister/`, `flygplatser/` och `kunskapskallor_007/`, uppdaterade tabellerna med alla kolumner och en kolumnbeskrivning för varje CSV |
+| 43 | Lägg till licens | Lade till `LICENSE` med CC BY-NC 4.0 |
 
 ## Var materialet finns
 

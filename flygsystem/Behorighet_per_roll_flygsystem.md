@@ -53,3 +53,17 @@ Samma data finns som `Behorighet_per_roll_flygsystem.csv`.
 | IT-säkerhet | FLY023 Krisledning och beredskap | Administratör | Rollbehörighet | 15 | Ja |
 | IT-säkerhet | FLY022 Radiokommunikation (Rakel-gränssnitt) | Användare | Rollbehörighet | 20 | Ja |
 | IT-säkerhet | FLY011 Säkerhetskontroll, skannerhantering | Övervakning | Rollbehörighet | 20 | Ja |
+
+## Kolumner
+
+| Kolumn | Beskrivning |
+| --- | --- |
+| Roll (grupp) | IT-grupp som rollen gäller |
+| ID | Unikt ID (prefix anger typ: P = medarbetare IT, N = nyanställd, V = verksamhet, G = gäst, SYS/FLY/EXT/SAAS = system) |
+| System | Systemets namn |
+| Behörighetsroll | Rollen i systemet |
+| Typ | Typ av post (paket, konto, ärende eller liknande beroende på fil) |
+| Beställs via | Hur behörigheten beställs |
+| Ledtid (dagar) | Ledtid i arbetsdagar från beställning till behörighet |
+| Kräver säkerhetsprövning | Om behörigheten kräver säkerhetsprövning (Ja/Nej) |
+| Beställningslänk | Fiktiv länk till beställning i Omada |

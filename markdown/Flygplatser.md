@@ -1,6 +1,6 @@
 # Flygplatser – SweDin Airports
 
-Fiktiva uppgifter för TÄNK-tävlingen. Alla systemägare och systemförvaltare sitter på huvudkontoret i Edsbyn.
+Fiktiva uppgifter som är testdata för införande av nya system inom flyget. Alla systemägare och systemförvaltare sitter på huvudkontoret i Edsbyn.
 
 | Flygplats | Trafik | IT på plats | Passerkort | Bra att veta första dagen |
 | --- | --- | --- | --- | --- |

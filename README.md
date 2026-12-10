@@ -1,10 +1,10 @@
-# 007 – onboarding på IT hos SweDin Airports
+# SweDin Airports – testdata för nya system inom flyget
 
-Material till TÄNK-tävlingen: "Designa AI-agenter med TÄNK-modellen".
+Det här projektet är **testdata för införande av nya system inom flyget**. Det beskriver ett påhittat flygplatsbolag, SweDin Airports, med organisation, personal, gäster, system, behörigheter, säkerhetsrutiner och kontaktuppgifter. Datan kan användas för att testa och demonstrera nya system, till exempel behörighetshantering, identitet och MFA, onboarding, systemregister och AI-agenter, utan att använda riktiga uppgifter. Onboardingagenten 007 är ett exempel på hur datan kan användas.
 
 **Allt är påhittat.** Alla adresser, länkar och e-post använder den påhittade domänen `swedin.flyg`. Personliga adresser har formatet `förnamn.efternamn@swedin.flyg`. Eftersom `.flyg` inte är en riktig toppdomän kan adresserna aldrig nå en verklig sida eller brevlåda. Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
 
-## Caset på en minut
+## Exempel: onboardingagenten 007
 
 **007** är en onboardingagent i Copilot Studio. Den hjälper nyanställda på IT från första dagen fram till *startbanan*, alltså tills de kan ta egna arbetsuppgifter. Den nyanställda väljer grupp och flygplats och får då:
 
@@ -14,13 +14,13 @@ Material till TÄNK-tävlingen: "Designa AI-agenter med TÄNK-modellen".
 
 En chef kan också se vilka av sina nyanställda som har sena beställningar. Agenten delar inte ut behörigheter och frågar aldrig efter personnummer.
 
-**Den viktigaste insikten (K):** 007 kan inte korta säkerhetsprövningen, som tar 15–20 dagar för flygplatssystemen. Men den kan se till att beställningen görs dag 1 i stället för vecka 2. Agenten visar dessutom själv var dokumentationen saknas.
+**Viktigaste lärdomen:** 007 kan inte korta säkerhetsprövningen, som tar 15–20 dagar för flygplatssystemen. Men den kan se till att beställningen görs dag 1 i stället för vecka 2. Agenten visar dessutom själv var dokumentationen saknas.
 
 ## Innehåll
 
 | Fil | Vad den innehåller |
 | --- | --- |
-| `01_TANK_Canvas_007.docx` | TÄNK-canvasen ifylld för 007, med T, Ä, N och K samt kontrollpunkterna |
+| `01_Agentbeskrivning_007.docx` | Beskrivning av agenten 007: vad som startar den, vilka källor den använder, vad den levererar och vilka kunskapsluckor som finns |
 | `02_Organisation_och_system.xlsx` | Hela datamängden på fem flikar: Medarbetare (150 fiktiva personer, med distansarbete, VPN-profil, säkerhetsklass och registerkontroll), Systemregister (59 system med klassning enligt LIS), Behörighet per roll, Flygbolag och Flygplatser |
 | `03_Systemdokumentation.docx` | Dokumentation enligt ISO/IEC 27001:2022 med klassning enligt LIS (K/R/T 0–3, enligt MSB:s metodstöd) för fem centrala system |
 | `04_Befattningsbeskrivning_Servicedesktekniker.docx` | Roll- och befattningsbeskrivning, behörigheter och vägen till startbanan |
@@ -46,7 +46,7 @@ En chef kan också se vilka av sina nyanställda som har sena beställningar. Ag
 2. Klistra in `kunskapskallor_007/007_instruktioner.txt` i fältet **Instructions**.
 3. Ladda upp alla arton filer i `kunskapskallor_007` under **Knowledge** (allt utom instruktionstexten). Ge varje källa en beskrivning enligt cheatsheetet.
 4. Lägg in startfrågorna från cheatsheetet.
-5. Kör testpromptarna och gränstesterna innan ni visar agenten för juryn.
+5. Kör testpromptarna och gränstesterna innan agenten tas i bruk.
 
 
 ## SweDin Airports
@@ -75,7 +75,7 @@ Huvudkontoret ligger i Edsbyn, och bolaget driver tre flygplatser. Alla systemä
 - **Verksamhetssystem:** Ekonomi- och HR-system; Integration; Utveckling; Data, analys och AI
 - **IT-servicestyrning:** Incident och problem, Ändring och CAB, Release, CMDB och konfiguration
 
-## Kända luckor (till K-rutan)
+## Kända luckor
 
 - Det finns bara en befattningsbeskrivning, för servicedesk. Därför är startbanan odefinierad för 22 av 23 grupper.
 - Rollprofiler i IGA saknas för 6 av 23 grupper.

@@ -4,7 +4,7 @@
 
 ## Om dokumentet
 
-Dokumentet beskriver informationssäkerheten för IT-systemen hos **SweDin Airports**. Det är ett påhittat bolag med huvudkontor i Edsbyn, som driver flygplatserna i Edsbyn, Öregrund och Bohus. Dokumentet är underlag till TÄNK-tävlingen. Organisation, personer, klassningar och ledtider är fiktiva, och produktnamnen visar bara exempel på typiska verktyg.
+Dokumentet beskriver informationssäkerheten för IT-systemen hos **SweDin Airports**. Det är ett påhittat bolag med huvudkontor i Edsbyn, som driver flygplatserna i Edsbyn, Öregrund och Bohus. Dokumentet är testdata för införande av nya system inom flyget. Organisation, personer, klassningar och ledtider är fiktiva, och produktnamnen visar bara exempel på typiska verktyg.
 
 - **Struktur:** Dokumentationen följer ISO/IEC 27001:2022. Varje system kopplas till kontroller i Annex A, som beskrivs närmare i ISO/IEC 27002:2022. Myndigheten för civilt försvar rekommenderar själv de två standarderna som stöd för cybersäkerhetsarbetet ([MCF, remissversion 2026](https://www.mcf.se/contentassets/2f9334a18345476ebbd422be1f9d1218/mcf-2026-04554-remissversion-sakerhetsatgarder-och-utbildning.pdf)).
 - **Klassning:** Klassningen görs enligt LIS, organisationens ledningssystem för informationssäkerhet. LIS bygger på MSB:s metodstöd för systematiskt informationssäkerhetsarbete. Sedan 2026 förvaltas det av Myndigheten för civilt försvar, MCF ([SU om MCF:s metodstöd](https://medarbetare.su.se/en/support-and-service/safety-and-crisis-management/information-security/information-classification)).
@@ -190,7 +190,7 @@ Tabellen visar vilka kontroller i Annex A som de dokumenterade systemen använde
 | 8.20 Nätverkssäkerhet | Teknisk | Passersystem |
 | 8.32 Ändringshantering | Teknisk | Intune, AODB |
 
-De kända luckorna i systemavsnitten kan ni ta direkt till K-rutan i TÄNK-canvasen. Tre av dem gäller onboarding: rollprofiler saknas, det tar lång tid att få säkerhetsprövning, och passerkort beställs i en separat process.
+De kända luckorna i systemavsnitten bör åtgärdas innan nya system införs. Tre av dem gäller onboarding: rollprofiler saknas, det tar lång tid att få säkerhetsprövning, och passerkort beställs i en separat process.
 
 ## Källor
 

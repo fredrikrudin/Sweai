@@ -1,6 +1,6 @@
 # Distansarbete och VPN – SweDin Airports
 
-Den som arbetar hemifrån använder VPN-klienten **SweDin Connect** för att nå interna system. Rutinen, klienten och adresserna är påhittade och tillhör TÄNK-tävlingen. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
+Den som arbetar hemifrån använder VPN-klienten **SweDin Connect** för att nå interna system. Rutinen, klienten och adresserna är påhittade och är testdata för införande av nya system inom flyget. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
 
 **Kortversion:** Chefen beställer paketet PKG-T-VPN i Omada. Klienten installeras automatiskt på din dator via Intune inom ett dygn. Du ansluter med ditt vanliga konto och MFA. E-post, Teams och andra molntjänster fungerar utan VPN.
 

@@ -1,6 +1,6 @@
 # MFA för nyanställda – SweDin Airports
 
-Alla på SweDin Airports loggar in med MFA, alltså lösenord plus något du har. Rutinen är påhittad och tillhör TÄNK-tävlingen. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
+Alla på SweDin Airports loggar in med MFA, alltså lösenord plus något du har. Rutinen är påhittad och är testdata för införande av nya system inom flyget. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
 
 **Kortversion:** Dag 1 får du en tillfällig engångskod av din chef. Med den registrerar du Microsoft Authenticator på `https://mfa.swedin.flyg`. Tekniker med administratörsroll eller tillgång till flygsidans system får dessutom en FIDO2-säkerhetsnyckel.
 

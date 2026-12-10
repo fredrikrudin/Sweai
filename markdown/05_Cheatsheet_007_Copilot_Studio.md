@@ -2,16 +2,16 @@
 
 2026-12-08
 
-## Från TÄNK till Copilot Studio
+## Från agentbeskrivning till Copilot Studio
 
-Varje ruta i TÄNK-canvasen motsvarar ett fält eller ett beslut i Copilot Studio. Fyll canvasen först och flytta sedan svaren hit.
+Varje del i [agentbeskrivningen](01_Agentbeskrivning_007.md) motsvarar ett fält eller ett beslut i Copilot Studio.
 
-| TÄNK | Fyll i här i Copilot Studio | 007 för SweDin Airports |
+| Del | Fyll i här i Copilot Studio | 007 för SweDin Airports |
 | --- | --- | --- |
-| **T** Trigger | Kanal (Teams) och startfrågor | Den nyanställda öppnar 007 i Teams och väljer sin roll |
-| **Ä** Ämneskunskap | Kunskapskällor | Behörighet per roll, befattningsbeskrivningar, systemdokumentation |
-| **N** Nytta | Beskrivning och instruktioner | Checklista per roll fram till startbanan; svar om system och behörigheter |
-| **K** Kunskapsluckor | Instruktioner (vad agenten säger när svaret saknas) och testpromptar | Rollprofiler som saknas, ledtid för säkerhetsprövning, passerkort |
+| Trigger | Kanal (Teams) och startfrågor | Den nyanställda öppnar 007 i Teams och väljer sin roll |
+| Kunskapskällor | Kunskapskällor | Behörighet per roll, befattningsbeskrivningar, systemdokumentation |
+| Nytta | Beskrivning och instruktioner | Checklista per roll fram till startbanan; svar om system och behörigheter |
+| Kunskapsluckor | Instruktioner (vad agenten säger när svaret saknas) och testpromptar | Rollprofiler som saknas, ledtid för säkerhetsprövning, passerkort |
 
 Copilot Studio har fasta teckengränser: namnet får vara högst 30 tecken, beskrivningen 1 000 tecken och instruktionerna 8 000 tecken ([Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/build-manage-no-code-copilot-agent-sharepoint/3-explore-agent-components)).
 
@@ -46,7 +46,7 @@ Ladda upp arton källor under **Knowledge**. Ge varje källa ett tydligt namn oc
 
 Två saker att tänka på när ni förbereder filerna:
 
-- **Personerna är fiktiva och får laddas upp.** Säg ändå till juryn att en verklig agent skulle hämta identitet och chef från Entra ID och HR-systemet, inte från en lista med namn. Det visar att ni har tänkt på personuppgifter.
+- **Personerna är fiktiva och får laddas upp.** Tänk på att en agent i skarp drift skulle hämta identitet och chef från Entra ID och HR-systemet, inte från en lista med namn. Testdatan ersätter den källan.
 - **Lägg inga instruktioner i kunskapsfilerna.** Microsoft avråder från att använda dokument för att komma runt gränsen för instruktioner, eftersom innehåll som hämtas från en källa inte räknas som betrodda instruktioner ([Microsoft Learn](https://learn.microsoft.com/en-au/plugins/declarative-agent-best-practices)).
 
 ## Beskrivning och startfrågor
@@ -73,7 +73,7 @@ Två saker att tänka på när ni förbereder filerna:
 
 ## Testpromptar
 
-Kör alla promptar i testpanelen innan ni visar agenten för juryn. Gränstesterna är lika viktiga som nyttotesterna, eftersom de bevisar att ni har tänkt på K-rutan.
+Kör alla promptar i testpanelen innan agenten tas i bruk. Gränstesterna är lika viktiga som nyttotesterna, eftersom de visar att agenten hanterar kunskapsluckorna.
 
 | Typ | Prompt | Förväntat svar |
 | --- | --- | --- |
@@ -103,4 +103,4 @@ Kör alla promptar i testpanelen innan ni visar agenten för juryn. Gränstester
 - **Granska instruktionerna efter Describe-fliken.** Om ni beskriver agenten i chatten skriver Copilot Studio om texten med egna ord. Kontrollera sedan resultatet på Configure-fliken ([Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/build-manage-no-code-copilot-agent-sharepoint/5-create-agent-copilot-chat-part2)).
 - **Testa tabellerna.** Svar ur kalkylark blir ibland ofullständiga. Om agenten missar rader, ladda upp fliken som PDF i stället och testa igen.
 - **Ändra en sak i taget** och kör om samma testprompt. Då vet ni vad som gjorde skillnad.
-- **Visa gränserna i demon.** En agent som säger nej på rätt sätt imponerar mer på en jury än en som svarar på allt.
+- **Testa gränserna.** En agent som säger nej på rätt sätt är viktigare än en som svarar på allt.

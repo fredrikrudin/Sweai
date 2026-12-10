@@ -4,7 +4,7 @@
 
 ## Om rollen
 
-Servicedesktekniker är den första kontaktvägen till IT för alla medarbetare på SweDin Airports flygplatser i Edsbyn, Öregrund och Bohus. Rollen löser ärenden eller skickar dem vidare dygnet runt, eftersom Edsbyn har chartertrafik hela dygnet. Bolaget är påhittat och tillhör TÄNK-tävlingen.
+Servicedesktekniker är den första kontaktvägen till IT för alla medarbetare på SweDin Airports flygplatser i Edsbyn, Öregrund och Bohus. Rollen löser ärenden eller skickar dem vidare dygnet runt, eftersom Edsbyn har chartertrafik hela dygnet. Bolaget är påhittat och beskrivningen är testdata för införande av nya system inom flyget.
 
 | Uppgift | Värde |
 | --- | --- |
@@ -97,4 +97,4 @@ En ny servicedesktekniker är redo för egna ärenden efter ungefär två veckor
 5. **Vecka 2:** Egna ärenden med fadder bredvid. Introduktion till flygplatssystemen och eskaleringsvägarna.
 6. **Startbanan:** Avstämning med chefen, och sedan eget pass i schemat.
 
-Om behörigheterna beställs först dag 1 förskjuts allt ovan med 2–3 arbetsdagar. I TÄNK-caset är det exakt det glappet som onboardingagenten ska stänga.
+Om behörigheterna beställs först dag 1 förskjuts allt ovan med 2–3 arbetsdagar. Det är exakt det glappet som onboardingagenten 007 ska stänga.

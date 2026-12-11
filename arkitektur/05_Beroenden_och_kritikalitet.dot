@@ -1,0 +1,56 @@
+digraph "05_Beroenden_och_kritikalitet" {
+graph [fontname="Inter", rankdir=BT, splines=spline, nodesep=0.35, ranksep=0.9, pad=0.4, newrank=true, compound=true,
+       label=<<font point-size="22"><b>Beroenden och kritikalitet</b></font><br/><font point-size="12" color="#5F5E5A">Vilka system som är beroende av vilka. Underlag för kontinuitetsplanering, NIS2-riskanalys och prioritering vid avbrott.</font><br/><font point-size="9" color="#A32D2D">Fiktiv testdata – SweDin Airports. Alla system, flöden och leverantörer är påhittade; kända produktnamn används bara som allmänna exempel.</font><br/><br/>>, labelloc=t, labeljust=l ];
+node [fontname="Inter", fontsize=11, margin="0.15,0.07"];
+edge [fontname="Inter", fontsize=9, arrowsize=0.7];
+subgraph cluster_base { label=<<b>Gemensam bas</b>>; style="rounded,filled"; fillcolor="#FCEBEB"; color="#A32D2D"; fontcolor="#A32D2D";
+"net5" [label=<<b>Nät, brandväggar och NAC</b><br/><font point-size='9' color='#5F5E5A'>SYS023–SYS026</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"dns5" [label=<<b>DNS, DHCP och tid</b><br/><font point-size='9' color='#5F5E5A'>del av AD</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"ad5" [label=<<b>Active Directory</b><br/><font point-size='9' color='#5F5E5A'>SYS008</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"entra5" [label=<<b>Entra ID</b><br/><font point-size='9' color='#5F5E5A'>SYS007</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"pki5" [label=<<b>PKI och Key Vault</b><br/><font point-size='9' color='#5F5E5A'>certifikat och nycklar</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"virt5" [label=<<b>Virtualisering och lagring</b><br/><font point-size='9' color='#5F5E5A'>SYS027, SYS030</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+}
+subgraph cluster_plat { label=<<b>Plattformar</b>>; style="rounded,filled"; fillcolor="#EEEDFE"; color="#534AB7"; fontcolor="#534AB7";
+"mule5" [label=<<b>MuleSoft</b><br/><font point-size='9' color='#5F5E5A'>SYS038</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"pam5" [label=<<b>CyberArk</b><br/><font point-size='9' color='#5F5E5A'>SYS010</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"log5" [label=<<b>Splunk och Sentinel</b><br/><font point-size='9' color='#5F5E5A'>SYS021, SYS032</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"bkp5" [label=<<b>Backup</b><br/><font point-size='9' color='#5F5E5A'>SYS029</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph cluster_app { label=<<b>Verksamhetssystem</b>>; style="rounded,filled"; fillcolor="#E1F5EE"; color="#0F6E56"; fontcolor="#0F6E56";
+"aodb5" [label=<<b>AODB</b><br/><font point-size='9' color='#5F5E5A'>SYS050 – Kritisk</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"cupps5" [label=<<b>CUPPS och BRS</b><br/><font point-size='9' color='#5F5E5A'>SYS054–SYS056 – Kritisk</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"bhs5" [label=<<b>Bagagestyrning</b><br/><font point-size='9' color='#5F5E5A'>SYS057 – Kritisk</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"pacs5" [label=<<b>Passersystem</b><br/><font point-size='9' color='#5F5E5A'>SYS058 – Kritisk</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"sap5" [label=<<b>SAP</b><br/><font point-size='9' color='#5F5E5A'>SYS043 – Stödjande</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"wd5" [label=<<b>Workday</b><br/><font point-size='9' color='#5F5E5A'>SYS044 – Stödjande</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"m365_5" [label=<<b>Microsoft 365</b><br/><font point-size='9' color='#5F5E5A'>Stödjande</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+"aodb5" -> "virt5" [color="#A32D2D", style=solid, penwidth=1.2];
+"aodb5" -> "net5" [color="#A32D2D", style=solid, penwidth=1.2];
+"aodb5" -> "ad5" [color="#A32D2D", style=solid, penwidth=1.2];
+"aodb5" -> "mule5" [color="#444441", style=solid, penwidth=1.2];
+"cupps5" -> "aodb5" [color="#444441", style=solid, penwidth=1.2];
+"cupps5" -> "net5" [color="#A32D2D", style=solid, penwidth=1.2];
+"bhs5" -> "cupps5" [color="#444441", style=solid, penwidth=1.2];
+"bhs5" -> "net5" [color="#A32D2D", style=solid, penwidth=1.2];
+"pacs5" -> "net5" [color="#A32D2D", style=solid, penwidth=1.2];
+"pacs5" -> "virt5" [color="#A32D2D", style=solid, penwidth=1.2];
+"sap5" -> "virt5" [color="#A32D2D", style=solid, penwidth=1.2];
+"sap5" -> "mule5" [color="#444441", style=solid, penwidth=1.2];
+"sap5" -> "ad5" [color="#A32D2D", style=solid, penwidth=1.2];
+"wd5" -> "entra5" [color="#A32D2D", style=solid, penwidth=1.2];
+"wd5" -> "mule5" [color="#444441", style=solid, penwidth=1.2];
+"m365_5" -> "entra5" [color="#A32D2D", style=solid, penwidth=1.2];
+"mule5" -> "pki5" [color="#A32D2D", style=solid, penwidth=1.2];
+"mule5" -> "virt5" [color="#A32D2D", style=solid, penwidth=1.2];
+"pam5" -> "ad5" [color="#A32D2D", style=solid, penwidth=1.2];
+"pam5" -> "net5" [color="#A32D2D", style=solid, penwidth=1.2];
+"log5" -> "net5" [color="#A32D2D", style=solid, penwidth=1.2];
+"bkp5" -> "virt5" [color="#A32D2D", style=solid, penwidth=1.2];
+"ad5" -> "dns5" [color="#A32D2D", style=solid, penwidth=1.2];
+"entra5" -> "ad5" [color="#A32D2D", style=solid, penwidth=1.2];
+"net5" -> "pki5" [color="#A32D2D", style=solid, penwidth=1.2];
+"dns5" -> "virt5" [color="#A32D2D", style=solid, penwidth=1.2];
+"legend5" [shape=note, style=filled, fillcolor="#FFFFFF", color="#888780", label=<<b>Läs pilarna som &quot;är beroende av&quot;</b><br/>Ett fel i den gemensamma basen påverkar<br/>allt ovanför. Kontinuitetskrav enligt LIS:<br/>T3 = RTO högst 1 timme, T2 = 8 timmar.>];
+}

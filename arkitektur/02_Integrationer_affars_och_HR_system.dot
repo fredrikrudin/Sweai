@@ -1,0 +1,64 @@
+digraph "02_Integrationer_affars_och_HR_system" {
+graph [fontname="Inter", rankdir=LR, splines=spline, nodesep=0.35, ranksep=0.9, pad=0.4, newrank=true, compound=true,
+       label=<<font point-size="22"><b>Integrationer mot affärssystem och HR-system</b></font><br/><font point-size="12" color="#5F5E5A">Tio externa API:er via API-gatewayen i DMZ och MuleSoft. All trafik är krypterad (TLS 1.3, mTLS för K3) och data krypteras vid lagring med kundhanterade nycklar.</font><br/><font point-size="9" color="#A32D2D">Fiktiv testdata – SweDin Airports. Alla system, flöden och leverantörer är påhittade; kända produktnamn används bara som allmänna exempel.</font><br/><br/>>, labelloc=t, labeljust=l ];
+node [fontname="Inter", fontsize=11, margin="0.15,0.07"];
+edge [fontname="Inter", fontsize=9, arrowsize=0.7];
+subgraph "cluster_INTERNET" { label=<<b>Externa tjänster (fiktiva)</b>>; fontsize=13; fontcolor="#888780"; style="rounded,filled"; fillcolor="#F1EFE8"; color="#888780"; penwidth=1.4; margin=14;
+"API001" [label=<<b>API001 Nordbanken</b><br/><font point-size='9' color='#5F5E5A'>betalningar, kontoutdrag</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"API002" [label=<<b>API002 FakturaNod</b><br/><font point-size='9' color='#5F5E5A'>Peppol e-faktura</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API003" [label=<<b>API003 AeroClear</b><br/><font point-size='9' color='#5F5E5A'>avgiftsclearing</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API004" [label=<<b>API004 CreditScope</b><br/><font point-size='9' color='#5F5E5A'>kredit och sanktioner</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API005" [label=<<b>API005 ExpenseJet</b><br/><font point-size='9' color='#5F5E5A'>utlägg och resor</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API006" [label=<<b>API006 TalentHarbor</b><br/><font point-size='9' color='#5F5E5A'>rekrytering</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API007" [label=<<b>API007 PensionsPortalen</b><br/><font point-size='9' color='#5F5E5A'>pension, PGP-fil</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API008" [label=<<b>API008 LearnRunway</b><br/><font point-size='9' color='#5F5E5A'>utbildning</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API009" [label=<<b>API009 HälsoPartner</b><br/><font point-size='9' color='#5F5E5A'>företagshälsovård</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"API010" [label=<<b>API010 LönePartner</b><br/><font point-size='9' color='#5F5E5A'>lön och AGI</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+}
+subgraph "cluster_DMZ" { label=<<b>DMZ – exponerade tjänster</b>>; fontsize=13; fontcolor="#BA7517"; style="rounded,filled"; fillcolor="#FAEEDA"; color="#BA7517"; penwidth=1.4; margin=14;
+"waf2" [label=<<b>WAF</b><br/><font point-size='9' color='#5F5E5A'>TLS avslutas, ny session inåt</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"apim" [label=<<b>API-gateway</b><br/><font point-size='9' color='#5F5E5A'>OAuth 2.0, mTLS, schema, kvoter</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"proxy" [label=<<b>Utgående proxy</b><br/><font point-size='9' color='#5F5E5A'>tillåtlista per leverantör</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_SERVER" { label=<<b>SERVER – datacenter</b>>; fontsize=13; fontcolor="#534AB7"; style="rounded,filled"; fillcolor="#EEEDFE"; color="#534AB7"; penwidth=1.4; margin=14;
+"mule2" [label=<<b>MuleSoft</b><br/><font point-size='9' color='#5F5E5A'>SYS038 – inga meddelanden sparas</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"sap2" [label=<<b>SAP S/4HANA</b><br/><font point-size='9' color='#5F5E5A'>SYS043 – krypterade volymer</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"aerobill" [label=<<b>Flygplatsavgifter</b><br/><font point-size='9' color='#5F5E5A'>FLY027</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_MOLN" { label=<<b>MOLN – Microsoft 365, Azure och SaaS</b>>; fontsize=13; fontcolor="#185FA5"; style="rounded,filled"; fillcolor="#E6F1FB"; color="#185FA5"; penwidth=1.4; margin=14;
+"kv" [label=<<b>Key Vault (HSM)</b><br/><font point-size='9' color='#5F5E5A'>nycklar, certifikat, hemligheter</font>>, shape=cylinder, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"lz" [label=<<b>Landningszon</b><br/><font point-size='9' color='#5F5E5A'>CMK, WORM 30 dagar</font>>, shape=cylinder, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"la" [label=<<b>Logic Apps</b><br/><font point-size='9' color='#5F5E5A'>SYS039</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"wd2" [label=<<b>Workday HCM</b><br/><font point-size='9' color='#5F5E5A'>SYS044</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"flex" [label=<<b>Flex HRM</b><br/><font point-size='9' color='#5F5E5A'>SYS045</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"proc" [label=<<b>Proceedo</b><br/><font point-size='9' color='#5F5E5A'>SYS046</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"entra2" [label=<<b>Entra ID</b><br/><font point-size='9' color='#5F5E5A'>SYS007</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"sent2" [label=<<b>Sentinel och Splunk</b><br/><font point-size='9' color='#5F5E5A'>SYS032, SYS021</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+"API001" -> "waf2" [color="#185FA5", style=solid, penwidth=1.2, dir=both];
+"API002" -> "waf2" [color="#185FA5", style=solid, penwidth=1.2, dir=both];
+"API003" -> "waf2" [color="#185FA5", style=solid, penwidth=1.2, dir=both];
+"API006" -> "waf2" [color="#185FA5", style=solid, penwidth=1.2];
+"waf2" -> "apim" [color="#444441", style=solid, penwidth=1.2];
+"apim" -> "mule2" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">443 mTLS</font>>];
+"mule2" -> "proxy" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">utgående</font>>];
+"mule2" -> "sap2" [color="#444441", style=solid, penwidth=1.8, label=<<font point-size="9">OData, Cloud Connector</font>>];
+"mule2" -> "wd2" [color="#444441", style=solid, penwidth=1.8, label=<<font point-size="9">REST</font>>];
+"proxy" -> "API004" [color="#185FA5", style=solid, penwidth=1.2];
+"proxy" -> "API005" [color="#185FA5", style=solid, penwidth=1.2, dir=both];
+"proxy" -> "API007" [color="#185FA5", style=solid, penwidth=1.2];
+"proxy" -> "API008" [color="#185FA5", style=solid, penwidth=1.2, dir=both];
+"proxy" -> "API009" [color="#185FA5", style=solid, penwidth=1.2];
+"proxy" -> "API010" [color="#185FA5", style=solid, penwidth=1.2, dir=both];
+"la" -> "lz" [color="#444441", style=solid, penwidth=1.2];
+"mule2" -> "la" [color="#444441", style=solid, penwidth=1.2];
+"aerobill" -> "sap2" [color="#444441", style=solid, penwidth=1.2];
+"proc" -> "mule2" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">INT004</font>>];
+"flex" -> "mule2" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">INT003</font>>];
+"wd2" -> "entra2" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">INT001 SCIM</font>>];
+"wd2" -> "mule2" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">INT005</font>>];
+"kv" -> "apim" [color="#993556", style=dashed, penwidth=1.2, label=<<font point-size="9">certifikat</font>>];
+"kv" -> "mule2" [color="#993556", style=dashed, penwidth=1.2];
+"apim" -> "sent2" [color="#888780", style=dotted, penwidth=1.2, label=<<font point-size="9">loggar, larm</font>>];
+"mule2" -> "sent2" [color="#888780", style=dotted, penwidth=1.2];
+}

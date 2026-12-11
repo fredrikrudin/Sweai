@@ -1,0 +1,46 @@
+digraph "03_Identitet_och_behorighet" {
+graph [fontname="Inter", rankdir=LR, splines=spline, nodesep=0.35, ranksep=0.9, pad=0.4, newrank=true, compound=true,
+       label=<<font point-size="22"><b>Identitet, behörighet och åtkomst</b></font><br/><font point-size="12" color="#5F5E5A">Från HR-systemet till konto, behörighetspaket, adminkonto, nätverksåtkomst och passerkort.</font><br/><font point-size="9" color="#A32D2D">Fiktiv testdata – SweDin Airports. Alla system, flöden och leverantörer är påhittade; kända produktnamn används bara som allmänna exempel.</font><br/><br/>>, labelloc=t, labeljust=l ];
+node [fontname="Inter", fontsize=11, margin="0.15,0.07"];
+edge [fontname="Inter", fontsize=9, arrowsize=0.7];
+subgraph "cluster_MOLN" { label=<<b>MOLN – Microsoft 365, Azure och SaaS</b>>; fontsize=13; fontcolor="#185FA5"; style="rounded,filled"; fillcolor="#E6F1FB"; color="#185FA5"; penwidth=1.4; margin=14;
+"wd3" [label=<<b>Workday HCM</b><br/><font point-size='9' color='#5F5E5A'>SYS044 – källa för anställda</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"en3" [label=<<b>Entra ID</b><br/><font point-size='9' color='#5F5E5A'>SYS007 – konton, grupper, CA</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"in3" [label=<<b>Intune</b><br/><font point-size='9' color='#5F5E5A'>SYS011 – efterlevnad, certifikat</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"m3" [label=<<b>Microsoft 365</b><br/><font point-size='9' color='#5F5E5A'>SYS001–SYS006</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"saas3" [label=<<b>SaaS och externa appar</b><br/><font point-size='9' color='#5F5E5A'>SCIM och SSO</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"sn3" [label=<<b>ServiceNow</b><br/><font point-size='9' color='#5F5E5A'>SYS015 – beställning, ärenden</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_SERVER" { label=<<b>SERVER – datacenter</b>>; fontsize=13; fontcolor="#534AB7"; style="rounded,filled"; fillcolor="#EEEDFE"; color="#534AB7"; penwidth=1.4; margin=14;
+"om3" [label=<<b>Omada IGA</b><br/><font point-size='9' color='#5F5E5A'>SYS009 – paket, attest, omprövning</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"ad3" [label=<<b>Active Directory</b><br/><font point-size='9' color='#5F5E5A'>SYS008</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"aero3" [label=<<b>Flygsystem</b><br/><font point-size='9' color='#5F5E5A'>AODB, CUPPS m.fl.</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_MGMT" { label=<<b>MGMT – administration</b>>; fontsize=13; fontcolor="#993556"; style="rounded,filled"; fillcolor="#FBEAF0"; color="#993556"; penwidth=1.4; margin=14;
+"ca3" [label=<<b>CyberArk PAM</b><br/><font point-size='9' color='#5F5E5A'>SYS010 – adminkonton, hoppserver</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"nac3" [label=<<b>PortWarden NAC</b><br/><font point-size='9' color='#5F5E5A'>SYS024 – nivå 0–5</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"pki" [label=<<b>SweDin PKI</b><br/><font point-size='9' color='#5F5E5A'>dator- och användarcertifikat</font>>, shape=cylinder, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_OT" { label=<<b>OT – styrsystem och säkerhetsskydd</b>>; fontsize=13; fontcolor="#993C1D"; style="rounded,filled"; fillcolor="#FAECE7"; color="#993C1D"; penwidth=1.4; margin=14;
+"pacs3" [label=<<b>Passersystem</b><br/><font point-size='9' color='#5F5E5A'>SYS058 – passerkort</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_CLIENT" { label=<<b>CLIENT, VPN och MOBIL – användare</b>>; fontsize=13; fontcolor="#5F5E5A"; style="rounded,filled"; fillcolor="#F1EFE8"; color="#5F5E5A"; penwidth=1.4; margin=14;
+"u3" [label=<<b>Användare och enheter</b><br/><font point-size='9' color='#5F5E5A'>MFA: Authenticator, FIDO2, passkey</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+"wd3" -> "en3" [color="#444441", style=solid, penwidth=1.8, label=<<font point-size="9">1. Ny anställd (SCIM)</font>>];
+"wd3" -> "om3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">2. Roll och chef</font>>];
+"om3" -> "ad3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">3. Grupper</font>>];
+"om3" -> "en3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">3. Grupper</font>>];
+"ad3" -> "en3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">Synk</font>>];
+"om3" -> "aero3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">3. Systemroller</font>>];
+"om3" -> "ca3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">Adminkonton</font>>];
+"sn3" -> "om3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">Beställning</font>>];
+"en3" -> "m3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">SSO och CA</font>>];
+"en3" -> "saas3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">SSO, SCIM</font>>];
+"in3" -> "pki" [color="#444441", style=dashed, penwidth=1.2, label=<<font point-size="9">SCEP/PKCS</font>>];
+"pki" -> "nac3" [color="#444441", style=dashed, penwidth=1.2];
+"in3" -> "en3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">Efterlevnad</font>>];
+"u3" -> "nac3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">802.1X, EAP-TEAP</font>>];
+"u3" -> "en3" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">MFA</font>>];
+"om3" -> "pacs3" [color="#993C1D", style=solid, penwidth=1.2, label=<<font point-size="9">Passerbehörighet, kräver registerkontroll</font>>];
+}

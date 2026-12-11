@@ -1,0 +1,68 @@
+digraph "04_Flygplatsdrift" {
+graph [fontname="Inter", rankdir=LR, splines=spline, nodesep=0.35, ranksep=0.9, pad=0.4, newrank=true, compound=true,
+       label=<<font point-size="22"><b>Flygplatsdrift: AODB och operativa beroenden</b></font><br/><font point-size="12" color="#5F5E5A">AODB är navet. Fel i AODB eller MuleSoft påverkar skyltning, incheckning, bagage, debitering och statistik.</font><br/><font point-size="9" color="#A32D2D">Fiktiv testdata – SweDin Airports. Alla system, flöden och leverantörer är påhittade; kända produktnamn används bara som allmänna exempel.</font><br/><br/>>, labelloc=t, labeljust=l ];
+node [fontname="Inter", fontsize=11, margin="0.15,0.07"];
+edge [fontname="Inter", fontsize=9, arrowsize=0.7];
+subgraph "cluster_INTERNET" { label=<<b>INTERNET – externa tjänster</b>>; fontsize=13; fontcolor="#888780"; style="rounded,filled"; fillcolor="#F1EFE8"; color="#888780"; penwidth=1.4; margin=14;
+"air4" [label=<<b>Flygbolag och handling</b><br/><font point-size='9' color='#5F5E5A'>meddelanden (MVT, LDM)</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"nm4" [label=<<b>Europeisk flödesportal</b><br/><font point-size='9' color='#5F5E5A'>EXT004</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"met4" [label=<<b>Väderleverantör</b><br/><font point-size='9' color='#5F5E5A'>EXT006</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_DMZ" { label=<<b>DMZ – exponerade tjänster</b>>; fontsize=13; fontcolor="#BA7517"; style="rounded,filled"; fillcolor="#FAEEDA"; color="#BA7517"; penwidth=1.4; margin=14;
+"hub4" [label=<<b>Flygbolagsportal</b><br/><font point-size='9' color='#5F5E5A'>EXT003</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_OP" { label=<<b>OP – flygplatsdrift</b>>; fontsize=13; fontcolor="#0F6E56"; style="rounded,filled"; fillcolor="#E1F5EE"; color="#0F6E56"; penwidth=1.4; margin=14;
+"aodb4" [label=<<b>AODB</b><br/><font point-size='9' color='#5F5E5A'>SYS050 – navet</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#A32D2D", penwidth=2.2];
+"rms4" [label=<<b>Resursplanering</b><br/><font point-size='9' color='#5F5E5A'>SYS052</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"acdm4" [label=<<b>A-CDM</b><br/><font point-size='9' color='#5F5E5A'>SYS053</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"apoc4" [label=<<b>APOC</b><br/><font point-size='9' color='#5F5E5A'>FLY020</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"fids4" [label=<<b>FIDS</b><br/><font point-size='9' color='#5F5E5A'>SYS051</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"cupps4" [label=<<b>CUPPS</b><br/><font point-size='9' color='#5F5E5A'>SYS054</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"ss4" [label=<<b>Självincheckning</b><br/><font point-size='9' color='#5F5E5A'>SYS055</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"bgr4" [label=<<b>Boardingkortsläsare</b><br/><font point-size='9' color='#5F5E5A'>FLY013</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"brs4" [label=<<b>BRS</b><br/><font point-size='9' color='#5F5E5A'>SYS056</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"turn4" [label=<<b>Turnaround och avisning</b><br/><font point-size='9' color='#5F5E5A'>FLY005–FLY006</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"met5" [label=<<b>Väder och NOTAM</b><br/><font point-size='9' color='#5F5E5A'>FLY018–FLY019</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"pa4" [label=<<b>Utrop</b><br/><font point-size='9' color='#5F5E5A'>FLY014</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_OT" { label=<<b>OT – styrsystem och säkerhetsskydd</b>>; fontsize=13; fontcolor="#993C1D"; style="rounded,filled"; fillcolor="#FAECE7"; color="#993C1D"; penwidth=1.4; margin=14;
+"bhs4" [label=<<b>Bagagestyrning</b><br/><font point-size='9' color='#5F5E5A'>SYS057</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"brg4" [label=<<b>Bryggor och VDGS</b><br/><font point-size='9' color='#5F5E5A'>FLY003–FLY004</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"agl4" [label=<<b>Banbelysning</b><br/><font point-size='9' color='#5F5E5A'>FLY002</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"scr4" [label=<<b>Säkerhetskontroll</b><br/><font point-size='9' color='#5F5E5A'>FLY011</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_SERVER" { label=<<b>SERVER – datacenter</b>>; fontsize=13; fontcolor="#534AB7"; style="rounded,filled"; fillcolor="#EEEDFE"; color="#534AB7"; penwidth=1.4; margin=14;
+"mule4" [label=<<b>MuleSoft</b><br/><font point-size='9' color='#5F5E5A'>SYS038</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"bill4" [label=<<b>Avgifter</b><br/><font point-size='9' color='#5F5E5A'>FLY027</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"stat4" [label=<<b>Statistik</b><br/><font point-size='9' color='#5F5E5A'>FLY030</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+subgraph "cluster_IOT" { label=<<b>IOT – sensorer och enheter</b>>; fontsize=13; fontcolor="#3B6D11"; style="rounded,filled"; fillcolor="#EAF3DE"; color="#3B6D11"; penwidth=1.4; margin=14;
+"q4" [label=<<b>Kömätning</b><br/><font point-size='9' color='#5F5E5A'>FLY012</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+"veh4" [label=<<b>Fordonsspårning</b><br/><font point-size='9' color='#5F5E5A'>FLY008</font>>, shape=box, style="rounded,filled", fillcolor="white", color="#5F5E5A", penwidth=1];
+}
+"air4" -> "hub4" [color="#444441", style=solid, penwidth=1.2];
+"hub4" -> "aodb4" [color="#444441", style=solid, penwidth=1.8];
+"nm4" -> "acdm4" [color="#444441", style=solid, penwidth=1.2];
+"met4" -> "met5" [color="#444441", style=solid, penwidth=1.2];
+"aodb4" -> "rms4" [color="#444441", style=solid, penwidth=1.2, dir=both];
+"aodb4" -> "acdm4" [color="#444441", style=solid, penwidth=1.2, dir=both];
+"acdm4" -> "apoc4" [color="#444441", style=solid, penwidth=1.2];
+"aodb4" -> "fids4" [color="#444441", style=solid, penwidth=1.8];
+"aodb4" -> "cupps4" [color="#444441", style=solid, penwidth=1.2];
+"cupps4" -> "ss4" [color="#444441", style=solid, penwidth=1.2];
+"cupps4" -> "brs4" [color="#444441", style=solid, penwidth=1.2];
+"ss4" -> "brs4" [color="#444441", style=solid, penwidth=1.2];
+"brs4" -> "bhs4" [color="#444441", style=solid, penwidth=1.8, label=<<font point-size="9">sorteringsbesked</font>>];
+"bgr4" -> "aodb4" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">boardad</font>>];
+"aodb4" -> "turn4" [color="#444441", style=solid, penwidth=1.2];
+"rms4" -> "brg4" [color="#444441", style=solid, penwidth=1.2, label=<<font point-size="9">gate</font>>];
+"aodb4" -> "mule4" [color="#444441", style=solid, penwidth=1.2];
+"mule4" -> "bill4" [color="#444441", style=solid, penwidth=1.2];
+"mule4" -> "stat4" [color="#444441", style=solid, penwidth=1.2];
+"met5" -> "apoc4" [color="#444441", style=solid, penwidth=1.2];
+"q4" -> "apoc4" [color="#444441", style=solid, penwidth=1.2];
+"veh4" -> "apoc4" [color="#444441", style=solid, penwidth=1.2];
+"apoc4" -> "pa4" [color="#444441", style=solid, penwidth=1.2];
+"scr4" -> "q4" [color="#444441", style=dashed, penwidth=1.2];
+"apoc4" -> "agl4" [color="#444441", style=dashed, penwidth=1.2, label=<<font point-size="9">manuellt</font>>];
+}

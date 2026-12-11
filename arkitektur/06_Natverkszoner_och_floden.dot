@@ -1,0 +1,29 @@
+digraph "06_Natverkszoner_och_floden" {
+graph [fontname="Inter", rankdir=TB, splines=spline, nodesep=0.35, ranksep=0.9, pad=0.4, newrank=true, compound=true,
+       label=<<font point-size="22"><b>Nätverkszoner och tillåtna flöden</b></font><br/><font point-size="12" color="#5F5E5A">Förenklad bild av flödesmatrisen. Tjockare kant runt zonen betyder högre skyddsnivå.</font><br/><font point-size="9" color="#A32D2D">Fiktiv testdata – SweDin Airports. Alla system, flöden och leverantörer är påhittade; kända produktnamn används bara som allmänna exempel.</font><br/><br/>>, labelloc=t, labeljust=l ];
+node [fontname="Inter", fontsize=11, margin="0.15,0.07"];
+edge [fontname="Inter", fontsize=9, arrowsize=0.7];
+"z_INTERNET" [shape=box, style="rounded,filled", fillcolor="#F1EFE8", color="#888780", penwidth=1, label=<<b>INTERNET – externa tjänster</b>>];
+"z_DMZ" [shape=box, style="rounded,filled", fillcolor="#FAEEDA", color="#BA7517", penwidth=1.5, label=<<b>DMZ – exponerade tjänster</b>>];
+"z_MOLN" [shape=box, style="rounded,filled", fillcolor="#E6F1FB", color="#185FA5", penwidth=2, label=<<b>MOLN – Microsoft 365, Azure och SaaS</b>>];
+"z_CLIENT" [shape=box, style="rounded,filled", fillcolor="#F1EFE8", color="#5F5E5A", penwidth=2, label=<<b>CLIENT, VPN och MOBIL – användare</b>>];
+"z_SERVER" [shape=box, style="rounded,filled", fillcolor="#EEEDFE", color="#534AB7", penwidth=3, label=<<b>SERVER – datacenter</b>>];
+"z_OP" [shape=box, style="rounded,filled", fillcolor="#E1F5EE", color="#0F6E56", penwidth=3, label=<<b>OP – flygplatsdrift</b>>];
+"z_OT" [shape=box, style="rounded,filled", fillcolor="#FAECE7", color="#993C1D", penwidth=4.5, label=<<b>OT – styrsystem och säkerhetsskydd</b>>];
+"z_IOT" [shape=box, style="rounded,filled", fillcolor="#EAF3DE", color="#3B6D11", penwidth=2, label=<<b>IOT – sensorer och enheter</b>>];
+"z_MGMT" [shape=box, style="rounded,filled", fillcolor="#FBEAF0", color="#993556", penwidth=4.5, label=<<b>MGMT – administration</b>>];
+"z_INTERNET" -> "z_DMZ" [color="#444441", style=solid, penwidth=1.5, label=<<font point-size="9">443 via WAF</font>>];
+"z_DMZ" -> "z_SERVER" [color="#444441", style=solid, penwidth=1.5, label=<<font point-size="9">Begränsat: API-gateway → MuleSoft</font>>];
+"z_DMZ" -> "z_OP" [color="#444441", style=solid, penwidth=1.5, label=<<font point-size="9">Begränsat: flygbolagsportal → AODB</font>>];
+"z_CLIENT" -> "z_MOLN" [color="#185FA5", style=solid, penwidth=1.5, label=<<font point-size="9">Villkorlig åtkomst</font>>];
+"z_CLIENT" -> "z_SERVER" [color="#444441", style=solid, penwidth=1.5, label=<<font point-size="9">Verksamhetssystem</font>>];
+"z_CLIENT" -> "z_OP" [color="#0F6E56", style=solid, penwidth=1.5, label=<<font point-size="9">Bara OP-roller, NAC-02</font>>];
+"z_SERVER" -> "z_OP" [color="#444441", style=solid, penwidth=1.5, label=<<font point-size="9">Integration</font>>];
+"z_OP" -> "z_OT" [color="#993C1D", style=solid, penwidth=1.5, label=<<font point-size="9">Bara definierade flöden (BRS → bagage)</font>>];
+"z_IOT" -> "z_SERVER" [color="#3B6D11", style=solid, penwidth=1.5, label=<<font point-size="9">Bara egen server</font>>];
+"z_MGMT" -> "z_SERVER" [color="#993556", style=solid, penwidth=1.5, label=<<font point-size="9">Via CyberArk, NAC-nivå 5</font>>];
+"z_MGMT" -> "z_OT" [color="#993556", style=solid, penwidth=1.5, label=<<font point-size="9">Via CyberArk, NAC-nivå 5</font>>];
+"z_MGMT" -> "z_OP" [color="#993556", style=solid, penwidth=1.5, label=<<font point-size="9">Via CyberArk</font>>];
+"z_SERVER" -> "z_MOLN" [color="#185FA5", style=solid, penwidth=1.5, label=<<font point-size="9">Synk och integration</font>>];
+"legend6" [shape=note, style=filled, fillcolor="#FFFFFF", color="#888780", label=<Alla flöden som inte visas är <b>nekade</b>.<br/>Fullständig matris: sakerhet/Flodesmatris.csv>];
+}

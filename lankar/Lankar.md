@@ -1,5 +1,7 @@
 # Länkar och kontaktvägar – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Alla adresser är påhittade och använder den påhittade domänen `swedin.flyg`. Eftersom `.flyg` inte är en riktig toppdomän ser länkarna riktiga ut men kan aldrig leda till en verklig sida eller brevlåda. Kontakter anges som funktionsbrevlådor, aldrig som personer.
 
 ## Portaler

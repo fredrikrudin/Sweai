@@ -1,5 +1,7 @@
 # Flygplatser och flygbolag – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 SweDin Airports är ett påhittat flygplatsbolag med huvudkontor i Edsbyn. Bolaget driver tre flygplatser och trafikeras av tre påhittade flygbolag. Alla systemägare och systemförvaltare sitter på huvudkontoret.
 
 ## Flygplatser

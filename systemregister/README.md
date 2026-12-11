@@ -1,5 +1,7 @@
 # Systemregister – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 59 påhittade IT-system med ägande grupp, systemförvaltare, zon, klassning enligt LIS, behörighetsroller, beställningsväg och ledtid. Produktnamnen är exempel på typiska verktyg; NAC-systemet är det fiktiva PortWarden. Fler system finns i [flygsystem](../flygsystem/Flygsystem.md) (30), [externa appar](../externa_appar/README.md) (15) och [SaaS](../saas/README.md) (5). Detaljerad dokumentation av fem system finns i `03_Systemdokumentation.docx`.
 
 - `Systemregister.csv`: alla 59 system.

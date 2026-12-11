@@ -1,5 +1,7 @@
 # Använda SweDin Airports testdata i en test-tenant
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Guiden beskriver hur testdatan i [fredrikrudin/Sweai](https://github.com/fredrikrudin/Sweai) kan läsas in och användas i en separat test-tenant för Entra ID och Microsoft 365. All data är fiktiv. Läs aldrig in den i produktionsmiljön.
 
 ## 1. Skaffa en test-tenant

@@ -1,5 +1,7 @@
 # Behörighet per roll – flygsystem
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Vilka av de 30 flygsystemen varje IT-grupp behöver, utöver behörigheterna i `02_Organisation_och_system.xlsx`. Grupper som inte finns med här behöver bara grundbehörigheterna.
 
 Samma data finns som `Behorighet_per_roll_flygsystem.csv`.

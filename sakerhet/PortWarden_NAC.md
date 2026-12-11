@@ -1,5 +1,7 @@
 # PortWarden NAC – nätverksåtkomst för SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 PortWarden NAC är ett påhittat system för nätverksåtkomstkontroll, i stil med Cisco ISE. Det avgör vilken nivå av åtkomst en enhet får när den ansluts till det trådbundna nätet eller till wifi, utifrån certifikat, efterlevnad i Intune, användarens grupper och MFA. PortWarden ersätter produktnamnet för SYS024 Nätverksåtkomstkontroll i systemregistret. Systemet ligger i zonen MGMT och förvaltas av gruppen Nätverk och kommunikation.
 
 ## Nivåer

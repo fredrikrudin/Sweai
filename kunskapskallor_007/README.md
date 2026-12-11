@@ -1,5 +1,7 @@
 # Kunskapskällor för onboardingagenten 007
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Mappen innehåller färdiga filer att ladda upp i Copilot Studio när man bygger exempelagenten 007. Filerna är exporter av datan i resten av repot, så uppdatera dem om datan ändras.
 
 - `007_instruktioner.txt` klistras in i fältet **Instructions**. Den laddas inte upp som kunskapskälla.

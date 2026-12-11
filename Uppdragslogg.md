@@ -1,5 +1,7 @@
 # Uppdragslogg – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](README.md#om-datan--allt-är-fiktivt).
+
 Sammanställning av uppgifterna jag har fått i den här konversationen och vad jag har gjort, i tidsordning. Allt material är fiktivt. Det mesta finns i GitHub-repot [fredrikrudin/Sweai](https://github.com/fredrikrudin/Sweai).
 
 ## 8 december 2026 – användningsfall och grundmaterial
@@ -59,6 +61,7 @@ Sammanställning av uppgifterna jag har fått i den här konversationen och vad 
 | 46 | Dataskyddsombud och 2 biträden inom IT | Lade till gruppen Dataskydd i staben med rollpaketet PKG-R-DPO |
 | 47 | Minska IT till 80 personer och flytta övriga till verksamheten | Flyttade 76 personer: enheterna Flygplatssystem och Verksamhetssystem, Driftcentral 24/7, Teknisk support i terminal, Styrning och leverantörer och en arkitekt. Verksamheten har nu 176 personer och kolumnerna Grupp och Sys-adm-adress |
 | 48 | Fiktiva API:er för externa system som integrerar mot affärssystem och HR-system, med säker trafik under överföring och vid lagring | Lade till `integrationer/` med tio API:er, sex interna flöden, krav på TLS 1.3, mTLS, OAuth 2.0, signering och kryptering med kundhanterade nycklar, samt säkerhetstesterna ST29–ST34 |
+| 49 | Förtydliga överallt att data och system är fiktiva och att kända produktnamn bara används för att de är allmänt använda | Lade till avsnittet Om datan i README, en notis överst i alla md- och Word-filer, bladet Om datan i alla Excelfiler och en rad i 007:s instruktioner |
 
 ## Var materialet finns
 

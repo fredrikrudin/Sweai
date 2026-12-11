@@ -1,5 +1,7 @@
 # Flygsystem – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 30 påhittade system som används i flygplatsdriften. De kompletterar de 59 IT-systemen i `02_Organisation_och_system.xlsx`. Produktnamnen är fiktiva. Klassningen följer LIS (K/R/T 0–3), och alla systemförvaltare sitter på huvudkontoret i Edsbyn.
 
 9 av 30 system kräver säkerhetsprövning med 15–20 dagars ledtid. Beställ dem dag 1.

@@ -1,5 +1,7 @@
 # Externa applikationer – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 15 påhittade externa applikationer, till exempel leverantörsportaler, flygbolagsportaler och myndighetstjänster. De ligger utanför SweDin Airports nät och kräver alltid MFA. Leverantörerna och adresserna är fiktiva; adresserna använder domänen `.example` och leder aldrig någonstans.
 
 Det finns två slags inloggning:

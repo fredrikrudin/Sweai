@@ -1,5 +1,7 @@
 # Säkerhetsprövning och registerkontroll – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 SweDin Airports bedriver säkerhetskänslig verksamhet, eftersom flygplatserna är samhällsviktiga. Vissa befattningar placeras därför i säkerhetsklass och kräver registerkontroll. Rutinen nedan är påhittad och är testdata för införande av nya system inom flyget. Lagstiftningen den hänvisar till finns på riktigt. Adresserna använder den påhittade domänen `swedin.flyg` och leder aldrig någonstans.
 
 **Kortversion:** Har din befattning en säkerhetsklass måste säkerhetsprövningen vara klar innan du får tillgång till system med säkerhetsskydd. Det tar ungefär 15–20 arbetsdagar. Fram till dess arbetar du med allt annat, och din chef planerar vad du gör under tiden.

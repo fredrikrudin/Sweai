@@ -1,5 +1,7 @@
 # Förslag på säkerhetstester – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 34 förslag på säkerhetstester som använder testdatan i projektet. Testerna är tänkta att köras i en test-tenant och ett testnät, se [Test-tenant.md](../testdata/Test-tenant.md). Kör aldrig attacker, skanningar eller tester av nätverksåtkomst mot produktion utan skriftligt godkännande från systemägaren och IT-säkerhet.
 
 Varje test anger vilken testdata det använder, vilket resultat som förväntas och vilken kontroll i ISO/IEC 27001:2022 Annex A det prövar. Där testdatan innehåller avsiktliga fel anger det förväntade resultatet hur många som ska hittas.

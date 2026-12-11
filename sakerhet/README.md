@@ -1,5 +1,7 @@
 # Nätverkszoner och säkerhet – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Påhittad nätverksarkitektur för SweDin Airports: vilka zoner som finns, vilka system som ligger i vilken zon, vilka flöden som är tillåtna mellan zonerna, ett fiktivt NAC-system och förslag på säkerhetstester. VLAN, IP-nät och MAC-adresser är påhittade.
 
 - [PortWarden NAC – nätverksåtkomst och nivåer](PortWarden_NAC.md)

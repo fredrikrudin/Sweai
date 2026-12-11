@@ -1,5 +1,7 @@
 # Utökad testdata – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Sju tillägg som gör testdatan användbar för att testa nya system: identitets- och behörighetshantering, HR-integration, enhetshantering, utbildningsportaler och ärendehantering. Allt är fiktivt och bygger på samma personer och system som resten av projektet.
 
 Hur datan läses in i en test-tenant beskrivs i [Test-tenant.md](Test-tenant.md).

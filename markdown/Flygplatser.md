@@ -1,5 +1,7 @@
 # Flygplatser – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Fiktiva uppgifter som är testdata för införande av nya system inom flyget. Alla systemägare och systemförvaltare sitter på huvudkontoret i Edsbyn.
 
 | Flygplats | Trafik | IT på plats | Passerkort | Bra att veta första dagen |

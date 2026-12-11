@@ -1,5 +1,7 @@
 # Mall: klassning av applikationer enligt LIS, säkerhetsskyddslagen och NIS2
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 `Mall_klassning_LIS_SSL_NIS2.xlsx` är en matris där varje applikation eller system bedöms på tre sätt samtidigt:
 
 - **LIS:** Informationsklassning av konfidentialitet, riktighet och tillgänglighet (K/R/T, 0–3), enligt MSB:s metodstöd.

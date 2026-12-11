@@ -1,5 +1,7 @@
 # Agentbeskrivning – 007
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 | Agent | Datum | Användningsfall |
 | --- | --- | --- |
 | 007 | 2026-12-08 | Onboarding på IT hos SweDin Airports, fram till startbanan |

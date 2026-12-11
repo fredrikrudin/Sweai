@@ -1,5 +1,7 @@
 # Gäster – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 40 påhittade externa personer med konto hos SweDin Airports: 15 leverantörstekniker, 15 konsulter, 8 från flygbolagen och 2 revisorer. Varje gäst har bolag, roll, e-post på bolagets domän, mobil, mobiltyp, MFA, värd på SweDin, gästpaket och giltighetstid. Bolag, personer och adresser är fiktiva; bolagens domäner slutar på `.example` och leder aldrig någonstans.
 
 ## Så fungerar gästkonton (fiktivt)

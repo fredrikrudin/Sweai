@@ -1,5 +1,7 @@
 # SaaS-tjänster – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 5 påhittade molntjänster (SaaS) som verksamheten använder. Till skillnad från de [externa applikationerna](../externa_appar/README.md) är de upphandlade av SweDin Airports och används av egen personal. Leverantörer, adresser och belopp är fiktiva; adresserna slutar på `.example` och leder aldrig någonstans.
 
 Gemensamt för alla fem:

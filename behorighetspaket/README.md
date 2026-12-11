@@ -1,5 +1,7 @@
 # Behörighetspaket – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 En nyanställd beställer **paket** i Omada i stället för enskilda behörigheter. Ett paket samlar behörigheter i flera system och attesteras i ett steg. Paketen bygger på systemregistret (SYS) och flygsystemen (FLY), och alla är påhittade.
 
 Varje nyanställd på IT får fyra slags paket:

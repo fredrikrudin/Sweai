@@ -1,6 +1,6 @@
 # Rollbeskrivning – Gruppchef – Flyginformation och skyltning
 
-> Fiktiv rollbeskrivning för SweDin Airports. Allt är påhittat och används som testdata.
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../../README.md#om-datan--allt-är-fiktivt).
 
 ## Om rollen
 

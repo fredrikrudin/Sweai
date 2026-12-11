@@ -1,5 +1,7 @@
 # Kontaktkatalog – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Påhittade e-postadresser och mobilnummer för alla 140 personer i e-postkatalogen: 80 medarbetare på IT och 60 nyanställda. Personalen i verksamheten, 176 personer, finns på bladet Verksamhet i `Kontaktkatalog.xlsx`. Formatet är `förnamn.efternamn@swedin.flyg`. Å, ä och ö skrivs som a, a och o, och andra specialtecken utan accent, till exempel `pawel.wojcik@swedin.flyg`.
 
 Funktionsbrevlådor, till exempel servicedesk och säkerhetsenheten, finns i [länkar och kontaktvägar](../lankar/Lankar.md).

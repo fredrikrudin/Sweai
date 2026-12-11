@@ -1,5 +1,7 @@
 # Verksamhet – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 176 påhittade medarbetare som arbetar på flygplatserna men inte på IT-avdelningen, till exempel inom säkerhetskontroll, räddningstjänst, terminal, ramp, teknik, ledningscentral, flygplatssystem, digitalisering och stödfunktioner. De har samma kolumner som IT-personalen: e-post, mobil, mobiltyp, MFA, chef, placering, distansarbete, säkerhetsklass, registerkontroll, säkerhetskontroll med datum och badgenummer. Kolumnen *Grupp* visar gruppen inom avdelningen.
 
 76 av dem flyttades från IT-avdelningen, som minskades till 80 medarbetare. De behåller sina ID (P-nummer), titlar, grupper, licenser och behörighetspaket:

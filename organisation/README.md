@@ -1,5 +1,7 @@
 # Organisation och medarbetare på IT – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 IT-avdelningen på det påhittade bolaget SweDin Airports har 80 medarbetare, ledda av en IT-chef, med stab och tre enheter. Alla sitter på huvudkontoret i Edsbyn. Enheterna Flygplatssystem och Verksamhetssystem samt grupperna Driftcentral 24/7, Teknisk support i terminal och Styrning och leverantörer har flyttats till verksamheten, se [verksamhet](../verksamhet/README.md). Namn och uppgifter är fiktiva.
 
 - `Medarbetare.csv` innehåller alla 80 med samtliga kolumner. Samma data finns som bladet Medarbetare i `02_Organisation_och_system.xlsx`.

@@ -1,5 +1,7 @@
 # Rollbeskrivningar – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 Fiktiva rollbeskrivningar för alla roller i testdatan: 40 roller på IT-avdelningen (80 medarbetare) och 81 i verksamheten, en Markdown-fil per roll. Varje beskrivning innehåller:
 
 - **Om rollen:** grupp, chef, antal, placering och kostnadsställe

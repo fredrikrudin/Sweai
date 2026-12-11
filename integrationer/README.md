@@ -1,6 +1,6 @@
 # Integrationer och API:er mot affärssystem och HR-system – SweDin Airports
 
-> Fiktiv beskrivning som används som testdata. Alla system, leverantörer, adresser och nycklar är påhittade. Domänerna `*.example` finns inte.
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
 
 SweDins affärssystem (SYS043 SAP S/4HANA) och HR-system (SYS044 Workday HCM) utbyter data med tio externa tjänster via API:er. All trafik går genom SweDins API-gateway och integrationsplattformen (SYS038 MuleSoft och SYS039 Azure Logic Apps). Integrationerna förvaltas av gruppen Integration i avdelningen Digitalisering och verksamhetssystem, med Dilan Barzani som systemförvaltare (dilan.barzani@swedin.flyg). Systemförvaltare för SAP är Gustav Sjöberg och för Workday Karl Holm.
 

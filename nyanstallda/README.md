@@ -1,5 +1,7 @@
 # Nyanställda – SweDin Airports
 
+> **Fiktiv testdata.** Allt i det här dokumentet är påhittat: företaget SweDin Airports, personer, kontaktuppgifter, organisation, system, leverantörer, adresser, nätverk och säkerhetsuppgifter. Kända produktnamn förekommer bara för att produkterna används allmänt, inte för att beskriva någon verklig organisation. Se [Om datan](../README.md#om-datan--allt-är-fiktivt).
+
 60 påhittade nyanställda (28 på IT-avdelningen och 32 i grupper som har flyttats till verksamheten) med start mellan 14 december 2026 och 22 mars 2027. Varje person är kopplad till en roll, en närmaste chef från `02_Organisation_och_system.xlsx`, en placering, distansarbete och de behörighetspaket som ska beställas. Alla namn är påhittade.
 
 Läget den 8 december 2026:

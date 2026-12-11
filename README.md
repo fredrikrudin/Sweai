@@ -2,7 +2,18 @@
 
 Det här projektet är **testdata för införande av nya system inom flyget**. Det beskriver ett påhittat flygplatsbolag, SweDin Airports, med organisation, personal, gäster, system, behörigheter, säkerhetsrutiner och kontaktuppgifter. Datan kan användas för att testa och demonstrera nya system, till exempel behörighetshantering, identitet och MFA, onboarding, systemregister och AI-agenter, utan att använda riktiga uppgifter. Onboardingagenten 007 är ett exempel på hur datan kan användas.
 
-**Allt är påhittat.** Alla adresser, länkar och e-post använder den påhittade domänen `swedin.flyg`. Personliga adresser har formatet `förnamn.efternamn@swedin.flyg`. Eftersom `.flyg` inte är en riktig toppdomän kan adresserna aldrig nå en verklig sida eller brevlåda. Bolaget, personerna, klassningarna, ledtiderna och flygbolagen är fiktiva. Om något liknar verkliga personer eller förhållanden är det en slump. Produktnamnen (ServiceNow, Intune, SITA, Amadeus med flera) är bara exempel på typiska verktyg.
+**Allt är påhittat**, se [Om datan](#om-datan--allt-är-fiktivt) nedan. Alla adresser, länkar och e-post använder den påhittade domänen `swedin.flyg`, som inte är en riktig toppdomän, så adresserna kan aldrig nå en verklig sida eller brevlåda.
+
+## Om datan – allt är fiktivt
+
+Allt innehåll i det här repositoryt är **påhittad testdata**:
+
+- **Företaget och verksamheten:** SweDin Airports, flygplatserna i Edsbyn, Öregrund och Bohus och flygbolagen finns inte. Materialet beskriver inte någon verklig flygplatsoperatör eller myndighet.
+- **Personer:** namn, titlar, e-postadresser, mobilnummer, badgenummer, anställningsdatum, säkerhetsklasser och registerkontroller är påhittade. Om något liknar en verklig person är det en slump. Mobilnumren är slumpade och kan råka tillhöra någon, så ring dem inte.
+- **System och leverantörer:** systemregister, klassningar, behörigheter, ledtider, integrationer, API:er, nätverkszoner, IP-nät, NAC-regler och säkerhetstester är påhittade. Leverantörer med "(fiktiv)" i namnet finns inte, och domänerna `swedin.flyg`, `swedin.onmicro.flyg` och `*.example` går inte att nå.
+- **Kända produktnamn:** produkter som Microsoft 365, Entra ID, Intune, SAP S/4HANA, Workday, ServiceNow, CyberArk, Omada, MuleSoft, Splunk och SITA nämns bara för att de är allmänt använda inom IT och flyg. Att en produkt nämns säger inget om vilka system någon verklig organisation använder, och beskrivningarna av hur de är konfigurerade är påhittade. Varumärkena tillhör sina respektive ägare.
+- **Lagar och standarder** (säkerhetsskyddslagen, cybersäkerhetslagen/NIS2, dataskyddsförordningen, ISO/IEC 27001 och MCF:s metodstöd) är verkliga, men hur de tillämpas här är ett exempel och inte juridisk rådgivning.
+
 
 ## Exempel: onboardingagenten 007
 

@@ -58,6 +58,7 @@ Sammanställning av uppgifterna jag har fått i den här konversationen och vad 
 | 45 | En grupp för cybersäkerhet med 3 personer | Lade till gruppen Cybersäkerhet i staben (teamledare, cybersäkerhetsspecialist och OT-säkerhetsspecialist) med rollpaketet PKG-R-CYB, konton, enheter och utbildningar |
 | 46 | Dataskyddsombud och 2 biträden inom IT | Lade till gruppen Dataskydd i staben med rollpaketet PKG-R-DPO |
 | 47 | Minska IT till 80 personer och flytta övriga till verksamheten | Flyttade 76 personer: enheterna Flygplatssystem och Verksamhetssystem, Driftcentral 24/7, Teknisk support i terminal, Styrning och leverantörer och en arkitekt. Verksamheten har nu 176 personer och kolumnerna Grupp och Sys-adm-adress |
+| 48 | Fiktiva API:er för externa system som integrerar mot affärssystem och HR-system, med säker trafik under överföring och vid lagring | Lade till `integrationer/` med tio API:er, sex interna flöden, krav på TLS 1.3, mTLS, OAuth 2.0, signering och kryptering med kundhanterade nycklar, samt säkerhetstesterna ST29–ST34 |
 
 ## Var materialet finns
 

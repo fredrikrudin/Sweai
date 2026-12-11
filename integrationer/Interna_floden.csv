@@ -1,0 +1,7 @@
+﻿ID;Flöde;Innehåll;Teknik;Frekvens;Skydd
+INT001;Workday → Entra ID;Användarprovisionering: nya, ändrade och avslutade anställda;SCIM via Entra ID inbound provisioning;Var 40:e minut;Entra-appens hanterade identitet, TLS 1.3
+INT002;Workday → Omada;Underlag för roller och behörighetspaket;REST via MuleSoft;Varje timme;OAuth 2.0 och mTLS mellan MuleSoft och Omada
+INT003;Flex HRM → Workday och LönePartner;Tid och frånvaro;REST via MuleSoft;Dagligen 01:00;OAuth 2.0, TLS 1.3
+INT004;Proceedo → SAP;Inköpsordrar och leverantörsregister;SAP OData via MuleSoft;Var 15:e minut;OAuth 2.0 och mTLS, SAP Cloud Connector
+INT005;Workday → SAP;Kostnadsställen, organisation och chefer;SAP OData via MuleSoft;Dagligen 03:00;OAuth 2.0 och mTLS
+INT006;SAP och Workday → Splunk;Säkerhets- och åtkomstloggar;Syslog över TLS och HTTP Event Collector;Löpande;TLS 1.3, token i Key Vault

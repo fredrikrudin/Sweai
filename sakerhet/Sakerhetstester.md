@@ -1,6 +1,6 @@
 # Förslag på säkerhetstester – SweDin Airports
 
-28 förslag på säkerhetstester som använder testdatan i projektet. Testerna är tänkta att köras i en test-tenant och ett testnät, se [Test-tenant.md](../testdata/Test-tenant.md). Kör aldrig attacker, skanningar eller tester av nätverksåtkomst mot produktion utan skriftligt godkännande från systemägaren och IT-säkerhet.
+34 förslag på säkerhetstester som använder testdatan i projektet. Testerna är tänkta att köras i en test-tenant och ett testnät, se [Test-tenant.md](../testdata/Test-tenant.md). Kör aldrig attacker, skanningar eller tester av nätverksåtkomst mot produktion utan skriftligt godkännande från systemägaren och IT-säkerhet.
 
 Varje test anger vilken testdata det använder, vilket resultat som förväntas och vilken kontroll i ISO/IEC 27001:2022 Annex A det prövar. Där testdatan innehåller avsiktliga fel anger det förväntade resultatet hur många som ska hittas.
 
@@ -56,6 +56,12 @@ Varje test anger vilken testdata det använder, vilket resultat som förväntas 
 | ST26 | Säkerhetsskydd | Behörighet till system med säkerhetsskydd utan genomförd registerkontroll | Nyanställda med status Ej påbörjad | Behörigheten väntar och aktiveras inte | Säkerhetsskyddslagen, A.6.1 |
 | ST27 | Utbildning | Utgången LIS- eller säkerhetsskyddsutbildning | Utbildningar.csv | Påminnelse till användare och chef; åtkomst till K3-system pausas efter 30 dagar | A.6.3 |
 | ST28 | SaaS | Avsluta en användare och kontrollera att SCIM tar bort kontot i alla SaaS-tjänster | SaaS-tjänster, slutade personer | Kontot tas bort i alla fem tjänster inom 40 minuter | A.5.23 |
+| ST29 | Integration | Anropa API-gatewayen med TLS 1.1, TLS 1.2 med svaga chiffer och utan klientcertifikat | Integrationer_API.csv (API001, API007, API010) | Anslutningen nekas; bara TLS 1.3 (och TLS 1.2 med godkända chiffer för API003) accepteras; försöket loggas i Splunk | ISO 27001 A.8.24, A.8.21 |
+| ST30 | Integration | Skicka ett webhookanrop med fel HMAC, gammal tidsstämpel och återanvänd idempotency key | API002 och API006 | Anropet avvisas med 401 eller 409 och inget skapas i SAP eller Workday | A.8.26, A.5.14 |
+| ST31 | Integration | Ändra en betalfil efter att den signerats | API001 | Banken avvisar filen; SAP visar fel och larm går till ekonomi och SOC | A.8.24, A.8.32 |
+| ST32 | Integration | Kontrollera att lagrad data är krypterad med kundhanterad nyckel och att nyckeln roteras | Landningszon, SAP, Key Vault | Alla lagringskonton har CMK; nycklar äldre än 12 månader flaggas; åtkomst till nycklar loggas | A.8.24, A.5.33 |
+| ST33 | Integration | Sök efter personnummer, bankkonton och token i loggar och felköer | Splunk, MuleSoft | Inga personnummer, kontonummer eller hemligheter i klartext; träffar blir incident | A.8.11, A.8.15, GDPR art. 32 |
+| ST34 | Integration | Avsluta en anställd i Workday och följ flödet | INT001, API005, API008 | Kontot spärras i Entra ID inom 40 minuter och tas bort i ExpenseJet och LearnRunway via SCIM | A.5.18, A.5.23 |
 
 ## Så kan testerna köras
 
@@ -63,5 +69,5 @@ Varje test anger vilken testdata det använder, vilket resultat som förväntas 
 2. **Identitet och licenser (ST01–ST04, ST18, ST20):** Låt systemet som testas analysera `Entra_konton.csv` och jämför resultatet med `Avvikelser_facit.csv`.
 3. **Villkorlig åtkomst och MFA (ST05–ST10):** Använd testkonton med olika roller och kontrollera utfallet i inloggningsloggarna.
 4. **NAC och segmentering (ST11–ST17):** Kör i ett avgränsat testnät med en switch och wifi kopplade till NAC-systemet.
-5. **Övrigt (ST19–ST28):** Kör enligt systemets egen testplan och dokumentera resultatet.
+5. **Övrigt (ST19–ST34):** Kör enligt systemets egen testplan och dokumentera resultatet.
 6. **Rapportera:** Godkänt eller underkänt per test, med avvikelser och åtgärder.

@@ -62,7 +62,7 @@ Sammanställning av uppgifterna jag har fått i den här konversationen och vad 
 | 47 | Minska IT till 80 personer och flytta övriga till verksamheten | Flyttade 76 personer: enheterna Flygplatssystem och Verksamhetssystem, Driftcentral 24/7, Teknisk support i terminal, Styrning och leverantörer och en arkitekt. Verksamheten har nu 176 personer och kolumnerna Grupp och Sys-adm-adress |
 | 48 | Fiktiva API:er för externa system som integrerar mot affärssystem och HR-system, med säker trafik under överföring och vid lagring | Lade till `integrationer/` med tio API:er, sex interna flöden, krav på TLS 1.3, mTLS, OAuth 2.0, signering och kryptering med kundhanterade nycklar, samt säkerhetstesterna ST29–ST34 |
 | 49 | Förtydliga överallt att data och system är fiktiva och att kända produktnamn bara används för att de är allmänt använda | Lade till avsnittet Om datan i README, en notis överst i alla md- och Word-filer, bladet Om datan i alla Excelfiler och en rad i 007:s instruktioner |
-| 50 | Fiktiva arkitekturskisser över system, integrationer och beroenden, som Visio eller PDF | Lade till `arkitektur/` med sex skisser som PDF, SVG och en Visio-fil (.vsdx) med en sida per skiss |
+| 50 | Fiktiva arkitekturskisser över system, integrationer och beroenden, som Visio eller PDF | Lade till `arkitektur/` med sex skisser som PDF och SVG. Visio-filen gick inte att öppna i Visio och togs bort tills vidare |
 
 ## Var materialet finns
 

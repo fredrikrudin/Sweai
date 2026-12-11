@@ -9,8 +9,7 @@ Sex fiktiva arkitekturskisser över SweDins system, integrationer och beroenden.
 | Fil | Innehåll |
 | --- | --- |
 | `SweDin_Airports_arkitekturskisser.pdf` | Alla sex skisser i en PDF, en skiss per sida |
-| `SweDin_Airports_arkitekturskisser.vsdx` | Alla sex skisser i en Visio-fil, en skiss per sida. Former, ramar och pilar kan flyttas och redigeras i Visio. |
-| `0x_*.pdf` och `0x_*.svg` | Varje skiss för sig som PDF och SVG |
+| `0x_*.pdf` och `0x_*.svg` | Varje skiss för sig som PDF och SVG. SVG-filerna kan importeras i Visio och andra ritverktyg. |
 | `0x_*.dot` | Källfiler i Graphviz-format, för den som vill ändra och skapa skisserna igen |
 
 ## Skisserna
